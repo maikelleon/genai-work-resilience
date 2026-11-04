@@ -167,7 +167,7 @@ def flow_figure(c):
                                     mutation_scale=7))
 
     names = {"E1": "not generative AI", "E2": "no work outcome", "E3": "education setting",
-             "E4": "not empirical", "E5": "HR technology", "E6": "attitudes only",
+             "E4": "not empirical", "E5": "recruiting tools", "E6": "attitudes only",
              "E7": "model accuracy", "E8": "other reason", "E9": "no abstract"}
 
     def reasons(d):
