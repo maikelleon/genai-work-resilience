@@ -1,0 +1,439 @@
+id,title,year,type,venue
+W4315606663,Gpt as Knowledge Worker: A Zero-Shot Evaluation of (AI)CPA Capabilities,2023,preprint,SSRN Electronic Journal
+W4362721098,Analysing the Role of ChatGPT in Improving Student Productivity in Higher Education,2023,article,Journal on Education
+W4366731897,The Future of ChatGPT-enabled Labor Market: A Preliminary Study in China,2023,preprint,arXiv (Cornell University)
+W4376527610,ChatGPT and the Labor Market: Unraveling the Effect of AI Discussions on Students’ Earnings Expectations,2023,preprint,SSRN Electronic Journal
+W4378942245,Mapping ChatGPT in Mainstream Media to Unravel Jobs and Diversity Challenges: Early Quantitative Insights through Sentiment Analysis and Word Frequency Analysis,2023,preprint,arXiv (Cornell University)
+W4380993124,ChatGPT vs. Lightweight Security: First Work Implementing the NIST Cryptographic Standard ASCON,2023,preprint,arXiv (Cornell University)
+W4383033453,Transforming boundaries: how does ChatGPT change knowledge work?,2023,article,Journal of Business Strategy
+W4384662964,ChatGPT outperforms crowd workers for text-annotation tasks,2023,article,Proceedings of the National Academy of Sciences
+W4385711176,The Dual Impact of Generative Artificial Intelligence on Corporate Employment and Valuations,2023,preprint,SSRN Electronic Journal
+W4386150291,From Mundane to Meaningful: AI's Influence on Work Dynamics -- evidence from ChatGPT and Stack Overflow,2023,preprint,RePEc: Research Papers in Economics
+W4386846615,Research on the Impact and Countermeasures of ChatGPT on Graduate Ideological and Political Education Work,2023,article,Advances in Educational Technology and Psychology
+W4387369597,"Learning, teaching, and assessment with generative artificial intelligence: towards a plateau of productivity",2023,article,Learning Research and Practice
+W4387815371,Artificial intelligence in social work practice education. The potential use of Generative AI for learning,2023,article,The Journal of Practice Teaching in Health and Social Work
+W4387995959,INVESTIGATING THE RELIABILITY OF CHATGPT IN ASSESSING JOB SATISFACTION,2023,article,DergiPark (Istanbul University)
+W4388240551,No Great Equalizer: Experimental Evidence on Productivity Effects of Generative AI Use in the UK Labor Market,2023,preprint,SSRN Electronic Journal
+W4388718744,The End of the World as We Know It? ChatGPT and Social Work,2023,article,Social Work
+W4389334067,Professionally Ethical Ways to Harness an Art-Making Generative AI to Support Innovative Instructional Design Work,2023,book-chapter,Advances in educational technologies and instructional design book series
+W4389565842,Event Extraction and Semantic Representation from Spanish Workers’ Statute Using Large Language Models,2023,book-chapter,Frontiers in artificial intelligence and applications
+W4389989173,Leveraging ChatGPT and Amazon Alexa to Empower Healthcare Workers in Sierra Leone,2023,conference-paper,IEEE Global Humanitarian Technology Conference (GHTC)
+W4390242008,High-touch and high-tech with generative AI and Metaverse: Focusing on human teacher-AI role model and job preparation platform,2023,article,The English Teachers Association in Korea
+W4390493721,“How Does ChatGPT Work” Examining Functionality To The Creative AI CHATGPT on X's (Twitter) Platform,2023,conference-paper,"International Conference on Social Networks Analysis, Management and Security (SNAMS)"
+W4390621530,Work-in-Progress: Integrating Generative AI with Evidence-based Learning Strategies in Computer Science and Engineering Education,2023,conference-paper,IEEE Frontiers in Education Conference (FIE)
+W4390833375,Development in times of hype: How freelancers explore Generative AI?,2024,conference-paper,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+W4391150159,"Remote Collaboration and Virtual Team Performance Tools, Generative Artificial Intelligence and Adaptive Self-Organizing Systems, and Wearable Augmented Reality Devices in Immersive Work Environments",2023,article,Analysis and Metaphysics
+W4391361874,Enhancing Work Productivity through Generative Artificial Intelligence: A Comprehensive Literature Review,2024,article,Sustainability
+W4391988175,Shallow Synthesis of Knowledge in GPT-Generated Texts: A Case Study in Automatic Related Work Composition,2024,preprint,arXiv (Cornell University)
+W4392488894,The Heterogeneous Productivity Effects of Generative AI *,2024,preprint,SSRN Electronic Journal
+W4392708785,PREPARING FACULTY TO USE GENERATIVE ARTIFICIAL INTELLIGENCE IN THEIR WORK AND CLASSROOM,2024,conference-paper,INTED proceedings
+W4393039833,THE USE OF GENERATIVE ARTIFICIAL INTELLIGENCE IN THE LABOR MARKET IN THE REPUBLIC OF KAZAKHSTAN,2024,article,
+W4393268654,The Impact of ChatGPT on Ideological and Political Work in Chinese Universities: A Comprehensive Study,2024,article,International Journal of Education and Humanities
+W4393399493,Enhancing Education Through Thoughtful Integration of Large Language Models in Assigned Work,2024,conference-paper,ASEE Gulf Southwest Section Conference
+W4393934962,The advent of ChatGPT: Job Made Easy or Job Loss to Data Analysts,2024,article,WSEAS Transactions on Computers archive
+W4394805530,Research on Ideation Process and Design Productivity of ChatGPT Based on LASSO and Linkography,2023,conference-paper,International Symposium on Computational Intelligence and Design
+W4394862672,GPTs in the Developing Economy: Impact on the Labor Market and the Role of Geography and Policy,2024,preprint,SSRN Electronic Journal
+W4396542759,"‘Hey ChatGPT, Finish This Building …’: A Worker‐Led AI Agenda for the Construction Industry",2024,article,Architectural Design
+W4396699325,HOW TO USE CHATGPT IN THE WORK OF CONTENT MARKETERS,2024,article,Zeszyty Naukowe Wyższej Szkoły Humanitas Zarządzanie
+W4396831706,Exploring the Use of Large Language Model-Driven Chatbots in Virtual Reality to Train Autistic Individuals in Job Communication Skills,2024,conference-paper,CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)
+W4396885258,The Valuation of Generative AI in Content Creation: Evidence from Gig Workers,2024,preprint,SSRN Electronic Journal
+W4398174550,The Impact of ChatGPT on Healthcare Professionals: Addressing Job Security Concerns,2023,article,Epidemiology and Public Health
+W4399340511,On the Identification of the Work Nature of Generative Artificial Intelligence Creation,2023,article,Journal of intelligence and knowledge engineering.
+W4399397087,Leveraging Large Language Models to Boost Dafny’s Developers Productivity,2024,conference-paper,IEEE/ACM International Conference on Formal Methods in Software Engineering (FormaliSE)
+W4399626905,"The integration of Natural Language Processing (NLP) in Human-Robot Interaction (HRI) represents a significant advancement towards achieving more natural and effective communication between humans and robots. This research explores the application of state-of-the-art NLP techniques to enhance HRI, focusing on improving robots' abilities to understand and generate human language. Key components of our approach include advanced speech recognition, natural language understanding (NLU), dialogue management, and natural language generation (NLG). We designed and implemented an HRI system that leverages models such as BERT for language understanding and GPT-3 for generating contextually appropriate responses. Our methodology involves integrating these NLP models with a robotics platform, ensuring real-time interaction capabilities while maintaining a high level of accuracy and context awareness. The system was evaluated through a series of user studies, measuring performance metrics such as accuracy, latency, and user satisfaction. Results indicate that our NLP-enhanced HRI system significantly improves the quality of interactions, demonstrating superior understanding and responsiveness compared to traditional systems. This paper discusses the implementation challenges, including computational constraints and ambiguity resolution, and provides insights into user feedback and system performance. Future work will focus on enhancing context management, exploring multimodal interaction, and addressing ethical considerations in deploying advanced HRI systems. Our findings underscore the potential of NLP to transform human-robot communication, paving the way for more intuitive and effective robotic assistants in various domains. Keywords: Human-Robot Interaction (HRI), Natural Language Processing (NLP), Conversational AI, Speech Recognition, Natural Language Understanding (NLU), Natural Language Generation (NLG), Multimodal Interaction, Dialogue Systems, Context Awareness, Emotion Recognition, Machine Learning in HRI, Personalized Interaction, User Experience (UX) in HRI, Human-Centered Design, Collaborative Robots (Cobots)",2024,article,INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT
+W4399816789,A Study of the Impact of Artificial Intelligence Such As ChatGPT on the Total Factor Productivity of Firms,2024,book-chapter,"Advances in economics, business and management research/Advances in Economics, Business and Management Research"
+W4399969696,"ChatGPT, can you take my job interview? Examining artificial intelligence cheating in the asynchronous video interview",2024,article,International Journal of Selection and Assessment
+W4400112488,Generative AI and Firm-level Productivity: Evidence from Startup Funding Dynamics,2024,preprint,SSRN Electronic Journal
+W4400411665,Work in Progress: Empowering Engineering Education With ChatGPT: A Dive into the Potential and Challenges of Using AI for Tutoring,2024,conference-paper,IEEE Global Engineering Education Conference (EDUCON)
+W4400526042,GPTs or Grim Position Threats? The Potential Impacts of Large Language Models on Non-Managerial Jobs and Certifications in Cybersecurity,2024,article,Informatics
+W4400912966,The First Generative AI Prompt-A-Thon in Healthcare: A Novel Approach to Workforce Engagement with a Private Instance of ChatGPT,2024,article,PLOS Digital Health
+W4400980754,Do Generative AI Tools Foster Positive Experiences in Knowledge Work? A NeuroIS Research Proposal,2024,conference-paper,Lecture notes in information systems and organisation
+W4401202692,Making LLMs Work for Enterprise Data Tasks,2024,preprint,arXiv (Cornell University)
+W4401285701,Board 40: Work in Progress: Generative AI to Support Critical Thinking in Water Resources Students,2024,conference-paper,ASEE Annual Conference & Exposition
+W4401313899,Faculty Perspectives on Undergraduate Use of Generative Artificial Intelligence (GAI) Assistance: A Work-in-Progress,2024,conference-paper,ASEE Annual Conference & Exposition
+W4401520913,Productivity evaluation method of offshore fractured reservoir based on artificial intelligence ChatGPT,2024,conference-paper,Journal of Physics Conference Series
+W4401783754,"ChatGPT: Job-Killer, Flash in the Pan, or a Statistician’s Best Friend?",2023,conference-paper,
+W4401975290,Human-Robot Collaboration in Business Environments: Leveraging GPU-Accelerated Computer Vision and Generative AI for Enhanced Productivity and Safety,2024,preprint,Preprints.org
+W4402221136,Generative AI and the temporary upskilling of knowledge workers,2026,article,Nature Human Behaviour
+W4402393776,ERG-AI: enhancing occupational ergonomics with uncertainty-aware ML and LLM feedback,2024,article,Applied Intelligence
+W4402782630,Words that Work: Using Large Language Models to Generate and Refine Hypotheses from Text,2024,preprint,SSRN Electronic Journal
+W4402960095,Generative AI and Future of Work: Enhancing Customer’s Experience of a Ridehailing Application,2024,article,Communications of the Association for Information Systems
+W4403023441,Boosting Productivity of Hardware Documentation Using Large Language Models,2024,conference-paper,IEEE LLM Aided Design Workshop (LAD)
+W4403212792,Role of Generative Artificial Intelligence and Work Environment on the Motivation of Workers,2024,conference-paper,International Conference on Creative Communication and Innovative Technology (ICCIT)
+W4403429068,Large Language Model in Creative Work: The Role of Collaboration Modality and User Expertise,2024,article,Management Science
+W4403576912,Exploring the Potential of Generative AI in DIY Assistive Technology Design by Occupational Therapists,2024,conference-paper,International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)
+W4403674520,Generative AI at Work: Survey Evidence from Three Central Banks,2024,preprint,SSRN Electronic Journal
+W4403802075,A Study of how LLM-based generative AI response data quality affects impact on job satisfaction,2024,article,Jouranl of Information and Security
+W4403945049,Using the generative Artificial Intelligence (AI) chatbots of Perplexity and ChatGPT as a teaching and learning tool for practice teachers and students within social work placement,2024,article,The Journal of Practice Teaching in Health and Social Work
+W4404014436,Innovating Oil and Gas Field Operations - Harnessing the Power of Generative Ai for Supporting Workforce Towards Achieving Autonomous Operations,2024,conference-paper,Abu Dhabi International Petroleum Exhibition & Conference (ADIPEC)
+W4404238787,Defect interpretations and worker training copilot using YOLOR and ChatGPT-turbo,2024,conference-paper,"International Conference on System Theory, Control and Computing (ICSTCC)"
+W4404329137,A Study on the Automatic Generation Methodology of NCS-based Job Competency Assessment Items Using Generative AI : Focused on GPT4-o based Information Security Analysis Competency Unit,2024,article,The Journal of Korean Association of Computer Education
+W4404486687,Leveraging Generative Artificial Intelligence (AI) for Human Resource Management: The AI Job Description Assignment,2024,article,Organizational Behavior Teaching Review
+W4404620810,Design and Evaluation Strategies for Undergraduate Engineering Curricula Based on Large Language Models for Semiconductor Workforce Development and Selection - Focusing on the Analysis of KAIST Engineering Curricula Using ChatGPT-4o -,2024,article,인적자원관리연구
+W4404783304,"“You Gotta be a Doctor, Lin” : An Investigation of Name-Based Bias of Large Language Models in Employment Recommendations",2024,conference-paper,Conference on Empirical Methods in Natural Language Processing (EMNLP)
+W4404916120,Analysis of the Impact of ChatGPT Utilization on the Levels of Laziness and Productivity,2024,conference-paper,International Conference on Technology Innovation and Its Applications (ICTIIA)
+W4404958152,Value Alignment in the Generative AI Augmented Workforce,2024,preprint,SSRN Electronic Journal
+W4405155119,Integrating Generative AI into Work: A Case Study of Changes to Core Job Characteristics,2024,conference-paper,HAL
+W4405622643,Generative AI: Ransomware Attack Simulation and Workforce Education for IT Enterprises and Small Businesses,2024,article,International Journal For Multidisciplinary Research
+W4405699289,FRUITFUL AND FRUITLESS WORK OF CHATGPT ON UNIVERSITY STUDENTS IN TANZANIA,2024,article,IPEM JOURNAL FOR INNOVATIONS IN TEACHER EDUCATION
+W4405890418,Generative AI in the Work of a Tax Advisor - Perception and Usage: The Example of Poland,2024,article,EUROPEAN RESEARCH STUDIES JOURNAL
+W4405999141,Trickle-down effects of person-organization fit and person-job fit on social media operators towards generative AI services,2025,article,Journal of Infrastructure Policy and Development
+W4406101160,What impacts endure: A technologist’s notes on GPT’s impact on expert work.,2024,article,Journal of Applied Research in Memory and Cognition
+W4406524727,"Optimizing Job Search: A Multi-Model Approach with DRNN-BES, Collaborative Filtering, and LLM-NER Resume Analysis",2024,conference-paper,IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)
+W4406870054,Rapid Graph Generation from Job Descriptions: Combining Taxonomies and LLMs,2025,conference-paper,Lecture notes in computer science
+W4407045381,Analysis the Impact of ChatGPT Usage on Student Learning Productivity in Surakarta City,2025,article,PEDAGOGIA Jurnal Pendidikan
+W4407182250,Analysis of Research Trends in Job Stress Art Therapy Using Generative AI and Keyword Network Analysis,2025,article,Korean Association For Learner-Centered Curriculum And Instruction
+W4407211712,Integrating Generative AI and digital tools to Augment Student Creativity and productivity: A Case Study,2025,preprint,
+W4407363649,Demystifying Application Programming Interfaces (APIs): Unlocking the Power of Large Language Models and Other Web-Based AI Services in Social Work Research,2025,article,Journal of the Society for Social Work and Research
+W4407681334,Building AI-Powered Responsible Workforce by Integrating Large Language Models into Computer Science Curriculum,2025,conference-paper,ACM Technical Symposium on Computer Science Education (SIGCSE)
+W4407831708,LLM-Powered Low-Code/No-Code Data Analytics in Education and Workforce Development,2025,article,Computer
+W4407950334,Leveraging Large Language Models to Automatically Investigate Core Tasks Within Undergraduate Engineering Work-Integrated Learning Experiences,2024,conference-paper,IEEE Frontiers in Education Conference (FIE)
+W4408086370,How Generative-AI-Assistance Impacts Cognitive Load During Knowledge Work: A Study Proposal,2025,conference-paper,Lecture notes in information systems and organisation
+W4408123567,Scientific Productivity on ChatGPT: A Bibliometric Analysis,2025,article,Annals of Library and Information Studies
+W4408410029,A Hybrid SEM-Artificial Neural Network Study on Students’ Usage and Perceptions of ChatGPT: Exploring Academic Work Engagement,2025,conference-paper,Asian Conference on Education official conference proceedings/ACE
+W4408522056,ChatGPT and academic work: new psychological phenomena,2025,article,AI & Society
+W4408670462,The Role of Burnout and Health Beliefs in COVID-19 Vaccine Decisions Among Healthcare Workers: A Large Language Model-Based Text Analysis (Preprint),2025,preprint,
+W4408795268,MaxMind: A Memory Loop Network to Enhance Software Productivity Based on LLMs,2024,conference-paper,IEEE Smart World Congress (SWC)
+W4408861463,Assessing ChatGPT’s Influence on Productivity and Learning Outcomes in Higher Education: A Comprehensive Analysis,2025,conference-paper,"International Conference on Computational Intelligence, Communication Technology and Networking (CICTN)"
+W4408985956,Who owns AI-generated artwork? Revisiting the work of generative AI based on human-AI co-creation,2025,article,Telematics and Informatics
+W4409140602,Benchmarking Large Language Models in Evaluating Workforce Risk of Robotization: Insights from Agriculture,2025,article,AgriEngineering
+W4409235610,"Wearable Augmented Reality and 3D Virtual Simulation Technologies, Contextual Awareness and Spatial Data Mining Tools, and Generative Artificial Intelligence and Workplace Tracking Systems in Immersive Work Environments",2024,article,Psychosociological Issues in Human Resource Management
+W4409365901,"Leveraging Generative AI Models to Improve Software Engineering Productivity: A Comparative Study of OpenAI's Codex, Google's Gemini, and China's DeepSeek",2025,article,International Journal of Science and Research (IJSR)
+W4409523018,"Large Language Models, Small Labor Market Effects",2025,preprint,SSRN Electronic Journal
+W4409736028,Think Together and Work Better: Combining Humans' and LLMs' Think-Aloud Outcomes for Effective Text Evaluation,2025,conference-paper,CHI Conference on Human Factors in Computing Systems
+W4409746147,To Use or Not to Use: Impatience and Overreliance When Using Generative AI Productivity Support Tools,2025,conference-paper,CHI Conference on Human Factors in Computing Systems
+W4409766592,Generative AI Uses and Risks for Knowledge Workers in a Science Organization,2025,conference-paper,CHI Conference on Human Factors in Computing Systems
+W4409884298,How the Role of Generative AI Shapes Perceptions of Value in Human-AI Collaborative Work,2025,conference-paper,CHI Conference on Human Factors in Computing Systems
+W4410015324,Large language models at work in China’s labor market,2025,article,China Economic Review
+W4410087441,Work in Progress: Investigating ChatGPT for Grading Algebra Problems,2025,conference-paper,IEEE World Engineering Education Conference (EDUNINE)
+W4410153891,Using Large Language Models to Assess Burnout Among Health Care Workers in the Context of COVID-19 Vaccine Decisions and Health Beliefs: Retrospective Cohort Study,2025,article,JMIR Nursing
+W4410247679,ChatGPT and Occupational Therapy: A Study of Generated Program Feasibility,2025,article,Cureus
+W4410353656,"Generative AI, perceived job displacement, and policy preferences: Experimental evidence from China",2026,article,Journal of Economic Behavior & Organization
+W4410531793,Comparison of ChatGPT and Internet Research for Clinical Research and Decision-Making in Occupational Medicine: Randomized Controlled Trial,2025,article,JMIR Formative Research
+W4410783850,AI for Data Quality Auditing: Detecting Mislabeled Work Zone Crashes Using Large Language Models,2025,article,Algorithms
+W4410827305,The Impact of New Productivity on Library and Information Science—Taking ChatGPT as an Example,2025,article,Modern Management
+W4410950639,Early detection of occupational stress: Enhancing workplace safety with machine learning and large language models,2025,article,PLoS ONE
+W4411015731,Shifting Work Patterns with Generative AI,2025,report,National Bureau of Economic Research
+W4411093987,Case Study on Intelligent Factory Systems for Improving Productivity and Capability in Industry 4.0 with Generative AI,2025,conference-paper,Global Conference on AI Research and Emerging Developments (G-CARED)
+W4411125070,Generative AI and Digital Twins: A Win-Win Integration for Maximum Productivity in the Steel Industry,2025,conference-paper,Iron & Steel Technology Conference and Exposition (AISTech)
+W4411190812,"The Age of Generative AI: Redefining Work, Leisure, and Society in the Metaverse",2025,article,Innovative Teaching and Learning
+W4411243997,Ethical perceptions of generative AI use and employee work outcomes: Role of moral rumination and AI-supported autonomy,2025,article,Tourism Management
+W4411288934,ChatGPT as a rising force: Can AI bridge information gaps in Occupational Risk Prevention?,2025,article,Work
+W4411357625,LLM-Driven Evaluation of Text Embedding Similarities for Job Posting Deduplication,2025,preprint,Preprints.org
+W4411471220,A TAM-Based Analysis of Hong Kong Undergraduate Students’ Attitudes Toward Generative AI in Higher Education and Employment,2025,article,Education Sciences
+W4411549916,A Day in Their Shoes: Using LLM-Based Perspective-Taking Interactive Fiction to Reduce Stigma Toward Dirty Work,2025,conference-paper,"ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
+W4411629119,Generative AI as a Global Productivity Equalizer: Evidence from Cross-Country Experiments,2025,preprint,SSRN Electronic Journal
+W4411799595,A Survey on the Scheduling of DL and LLM Training Jobs in GPU Clusters,2025,article,Chinese Journal of Electronics
+W4411894482,Strategising with generative AI: Productivity gains in social media marketing,2025,article,Journal of Marketing Communications
+W4411995808,Policy Mining: Putting LLMs to Work [Keynote Abstract],2025,conference-paper,ACM Symposium on Access Control Models and Technologies (SACMAT)
+W4412045607,Artificial Intelligence and ChatGPT as Tools in Classroom Work,2025,article,EthAIca
+W4412151028,Future Arabic Translator and Chat Gpt-3 Change Work Dynamics in The Translation Profession: Students' Voices,2025,article,Al-Ta rib Jurnal Ilmiah Program Studi Pendidikan Bahasa Arab IAIN Palangka Raya
+W4412357824,CHALLENGES AND OPPORTUNITIES INTEGRATING GENERATIVE AI TOOLS IN K-12 TEACHERS’ WORK: CASE STUDY OF LATVIAN TEACHERS’ EXPERIENCE,2025,conference-paper,EDULEARN proceedings
+W4412423122,Leveraging Large Language Models (LLMs) to Match Job Offers with Candidate CVs,2025,conference-paper,Communications in computer and information science
+W4412484800,Occupational Therapy Students’ Perceptions of Using ChatGPT for an Academic Course Assignment,2025,article,The Open Journal of Occupational Therapy
+W4412560314,"Mental load, ChatGPT, and work-study balance: A TAM-based study of AI adoption by employees in non-traditional education",2025,article,Telematics and Informatics Reports
+W4412647175,When the prompting stops: exploring teachers’ work around the educational frailties of generative AI tools,2025,article,Learning Media and Technology
+W4412692530,"Enhancing Work-Integrated Learning with Generative AI: Opportunities, Challenges, and Frameworks",2025,conference-paper,Lecture notes in networks and systems
+W4412800640,"Large-Language-Model Copilots on the Trading Floor: Impacts on Price Discovery, Conduct Governance, and Desk Productivity",2025,article,International Journal of Innovative Research in Engineering & Multidisciplinary Physical Sciences
+W4412886791,On the Mutual Influence of Gender and Occupation in LLM Representations,2025,conference-paper,Proceedings of the conference - Association for Computational Linguistics. Meeting
+W4412944380,Colombian Waitresses y Jueces canadienses: Gender and Country Biases in Occupation Recommendations from LLMs,2025,conference-paper,Workshop on Gender Bias in Natural Language Processing (GeBNLP)
+W4413023012,Why should statisticians who primarily work with structured data learn to use large language models?,2025,article,Teaching Statistics
+W4413081211,Job Interview Training with RAG-LLM: An Experimental Study with the Furhat Robot,2025,conference-paper,Lecture notes in computer science
+W4413188698,Measuring New Quality Productivity with Large Language Model-based Agents: Evidence on Government Subsidies from China,2025,preprint,SSRN Electronic Journal
+W4413324592,Instructor–Worker large language model system for policy recommendation: A case study on air quality analysis of the January 2025 Los Angeles wildfires,2025,article,International Journal of Applied Earth Observation and Geoinformation
+W4413386068,Work-In-Progress: Optimizing Student Mental Health Support through Biomarker-Driven Machine Learning and Large Language Models,2025,conference-paper,ASEE Annual Conference & Exposition
+W4413390398,BOARD # 215: Role of Generative AI in Enhancing Pre-College Engineering Design Thinking (Work in Progress),2025,conference-paper,ASEE Annual Conference & Exposition
+W4413449452,In Search of Digital Talent: Evidence from Public Sector Job Advertisements in Germany Using LLM-Enabled Competence Classification,2025,conference-paper,Lecture notes in computer science
+W4413756862,Large Language Model Powered Well Productivity,2025,conference-paper,Unconventional Resources Technology Conference (URTeC)
+W4413853907,Large Language Model-based Resume-Job Intelligent Matching Algorithm and Its Adaptability Case Study Across Different Positions in the Hotel Industry,2025,article,International Journal of Emerging Technologies and Advanced Applications
+W4413966726,Caste And Occupational Identity In Large Language Models,2025,preprint,SSRN Electronic Journal
+W4414116272,Reconfiguring Teachers’ Instructional Work in the Era of Generative Artificial Intelligence: A Systematic Review of Human–AI Collaboration in K–12 Classroom Teaching,2025,preprint,
+W4414359645,Towards the Terminator Economy: Assessing Job Exposure to AI Through LLMs,2025,conference-paper,International Joint Conference on Artificial Intelligence
+W4414450976,Can Multi-modal (reasoning) LLMs work as deepfake detectors?,2025,preprint,arXiv (Cornell University)
+W4414581856,Beyond Replacement or Augmentation: How Creative Workers Reconfigure Division of Labor with Generative AI,2025,preprint,arXiv (Cornell University)
+W4414783208,The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work,2025,article,Information Systems Research
+W4414814413,How can AI agents support journalists' work? An experiment with designing an LLM-driven intelligent reporting system,2025,preprint,arXiv (Cornell University)
+W4414855846,Work-in-Progress: Exploring Generative AI in Social Robots for Children with Autism Spectrum Disorder,2025,conference-paper,European Conference on Cognitive Ergonomics
+W4414977068,LANTERN: Scalable Distillation of Large Language Models for Job-Person Fit and Explanation,2025,preprint,arXiv (Cornell University)
+W4415031908,Critical Reflections on the Use of ChatGPT for Professional Work: Systemic Limitations and Opportunities for Improvement,2025,preprint,SSRN Electronic Journal
+W4415139151,How university students work on assessment tasks with generative artificial intelligence: matters of judgement,2025,article,Assessment & Evaluation in Higher Education
+W4415223164,Smart Assistance for the Disabled: Design and Implementation of an Accessible Employment Service Platform Based on GPT Technology,2025,conference-paper,International Conference on Information Technology in Asia (CITA)
+W4415243946,"Assessing the potential utility of large language models for assisting community health workers: protocol for a prospective, observational study in Rwanda",2025,article,BMJ Open
+W4415279024,Artificial intelligence in occupational therapy: Comparing ChatGPT and occupational therapist approaches in assessment and intervention,2025,article,British Journal of Occupational Therapy
+W4415316193,DPCheatSheet: Using Worked and Erroneous LLM-usage Examples to Scaffold Differential Privacy Implementation,2025,preprint,arXiv (Cornell University)
+W4415398528,Worker Hand Recognition and Operation Guidance System Based on Machine Vision and Large Language Models,2025,conference-paper,IEEE International Conference on Signal Processing and Machine Learning (SPML)
+W4415469906,"Occupational Gender Bias in Large Language Models: Reproduction of Stereotypes, Paradoxical Analysis, and a Path Towards Algorithmic Justice",2025,article,Communications in Humanities Research
+W4415665180,Who's at Risk? Stratified Cognitive Exposure to Generative AI across the Mexican Workforce,2026,article,Technology in Society
+W4415780860,Comparative Analysis of Perplexity AI and ChatGPT in Enhancing Academic Research and Professional Productivity,2025,article,INTERNATIONAL JOURNAL OF RESEARCH AND ANALYTICAL REVIEWS
+W4415950057,Confiding in ChatGPT? Emotional Communication Among Digital Agency Workers with Mobile-AI,2025,article,Jurnal Locus Penelitian dan Pengabdian
+W4416032042,"Complementarity, Augmentation, or Substitutivity? The Impact of Generative Artificial Intelligence on the U.S. Federal Workforce",2025,preprint,RePEc: Research Papers in Economics
+W4416037542,Enhancing Talent Search Ranking with Role-Aware Expert Mixtures and LLM-based Fine-Grained Job Descriptions,2025,conference-paper,Conference on Empirical Methods in Natural Language Processing (EMNLP)
+W4416156402,Using LLMs to support assessment of student work in higher education: a viva voce simulator,2025,preprint,arXiv (Cornell University)
+W4416194271,"Generative AI and the Future of Software Engineering in Saudi Arabia: Governance, Innovation, and Workforce Transformation",2025,article,International Journal of Theoretical & Applied Computational Intelligence
+W4416368797,Product Manager Practices for Delegating Work to Generative AI: “Accountability must not be delegated to non-human actors”,2026,conference-paper,IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+W4416409554,The future of white collar-jobs in the age of generative AI,2025,article,International Journal For Multidisciplinary Research
+W4416571169,Intelligent Modeling of Educational Curricula Based on Labor Market Vacancy Analysis Using Semantic and Generative AI,2025,article,Modeling Control and Information Technologies
+W4416816113,Generative Artificial Intelligence Use Among Social Work Students: The Role of Perceived Utility and Knowledge,2025,article,Journal of Evidence-Based Social Work
+W4416885736,Beyond Automation: Redesigning Jobs with LLMs to Enhance Productivity,2025,preprint,SSRN Electronic Journal
+W4417006772,The Invisible Hand: Characterizing Generative AI Adoption and its Effects on An Online Freelancing Market,2025,preprint,arXiv (Cornell University)
+W4417056942,Augmenting Expert Cognition in the Age of Generative AI: Insights from Document-Centric Knowledge Work,2025,preprint,arXiv (Cornell University)
+W4417147045,GenWorkBalanceNet: A Hybrid Generative AI-Deep Learning Model for Work-Life Balance-Driven Productivity Prediction in IT Workforces,2025,article,Engineering Technology & Applied Science Research
+W4417229373,ChatGPT-Based Multimodal Virtual Reality Interface to Support Collaborative Human-Robot Construction Work,2025,conference-paper,ASCE International Conference on Computing in Civil Engineering (i3CE)
+W4417322845,Generating the Modal Worker: A Cross-Model Audit of Race and Gender in LLM-Generated Personas Across 41 Occupations,2026,conference-paper,"ACM Conference on Fairness, Accountability, and Transparency (FAccT)"
+W4417455063,"Generative AI, productivity, and inequality in the Global South",2025,article,Open Journal of AI Ethics & Society
+W7104691291,Artificial intimacy at work: how digital nomads build trust in generative AI companions and implications for remote corporate communication,2025,article,Corporate Communications An International Journal
+W7105701980,Generative AI and Changes to Knowledge Work,2025,article,Weizenbaum Journal of the Digital Society
+W7106366738,Generative AI for Smarter Workforce Planning and Enterprise Resource Decisions,2023,article,Journal of Information Systems Engineering & Management
+W7107943883,An Empirical Study of the Role of Generative Artificial Intelligence (Gen AI) Applications in Enhancing Employee Productivity during Digital Transformation in Indian Private Sector Organizations,2025,article,Zenodo (CERN European Organization for Nuclear Research)
+W7110484943,Findings from a survey of leading firms on labour market trends and the adoption of generative AI,2024,article,RePEc: Research Papers in Economics
+W7111485806,ChatGPT at work,2023,preprint,OSF Preprints (OSF Preprints)
+W7112366578,What If You See It? Workers’ perceptions of and reactions to LLMs',2025,preprint,OSF Preprints (OSF Preprints)
+W7113015184,"A Crash Course in Algorithms, AI, & LLMs for Library Workers",2024,preprint,OSF Preprints (OSF Preprints)
+W7114911720,"Generative AI Guided Workforce Intelligence Graphs For Role, Skill, And Mobility Forecasting In SAP SuccessFactors Landscapes",2025,article,International Journal of Science Engineering and Technology
+W7115590617,A Methodological Framework for Auditing Norm-Sensitive Behaviour in Large Language Models: Research Design for Employment Contexts,2026,preprint,SSRN Electronic Journal
+W7116860036,"Coupled ""Work-Mate"" Markets Under Inverted Automation A research-synthesized framework for how generative AI, embodied labor scarcity, and platform dating could reshape gender relations",2025,article,
+W7117316011,"Scaling Laws for Economic Productivity: Experimental Evidence in LLM-Assisted Consulting, Data Analyst, and Management Tasks",2025,preprint,arXiv (Cornell University)
+W7117376754,Cautious integration of large language models in diabetes care: An occupational therapy perspective,2025,article,Intelligent Medicine
+W7117654025,"Identifying Barriers Hindering the Acceptance of Generative AI as a Work Associate, measured with the new AGAWA scale",2025,preprint,arXiv (Cornell University)
+W7117987221,"‘When You Think It is Simple Enough, Make It Ten Times Simpler’: Co-Designing a Generative AI Chatbot to Empower Foreign-Born Job Seekers in Sweden",2026,conference-paper,Lecture notes in computer science
+W7118165134,From Tabular Maintenance Work Orders to Ontology-Guided Knowledge Graph via LLM: Prioritizing Content Over Structure,2026,preprint,SSRN Electronic Journal
+W7118987523,How different prompts affect GPT-5's Chinese-to-English translation performance of government work reports,2026,article,Advances in Humanities Research
+W7119563576,Discovering Melodies or Discovering Lawsuits? Why the Discovery Rule Is Increasingly Inapplicable to Copyright Infringement as the War Over Generative AI Wages On,2026,preprint,
+W7123344029,The Smart Shift: Generative AI and the Rise of Human AI Productivity,2025,conference-paper,International Conference on Computational Intelligence and Knowledge Economy (ICCIKE)
+W7123672233,Use of Generative AI Tools in Software Quality Assurance Work,2025,conference-paper,IEEE Frontiers in Education Conference (FIE)
+W7124241248,Generative AI in hospitality and tourism: a dual-stakeholder perspective on tourist and workforce experience dynamics,2026,article,Tourism Review
+W7124450910,ChatGPT in Social Work? Insights from MSW Students,2026,article,Journal of Social Work Education
+W7125220591,Innovating social work pedagogy: generative AI for critical competency development in evidence-based practice,2026,article,Social Work Education
+W7125391887,"When Generative AI Is Intimate, Sexy, and Violent: Examining Not-Safe-For-Work (NSFW) Chatbots on FlowGPT",2026,conference-paper,CHI Conference on Human Factors in Computing Systems
+W7125509174,HARNESSING GENERATIVE AI TO BRIDGE OCCUPATIONAL SAFETY AND BUSINESS ANALYTICS: A PEDAGOGICAL AND ECONOMIC PERSPECTIVE,2026,preprint,
+W7125582670,Large Language Models and Innovative Work Behavior in Higher Education Curriculum Development,2026,article,Administrative Sciences
+W7125677342,Dark Sides of Generative Artificial Intelligence’s Cognitive Benefits The Dual Mediation Mechanism of Psychological Dependency and GenAI insecurity on Job Stress,2026,preprint,SSRN Electronic Journal
+W7125911506,Leveraging Large Language Models and Deep Learning for Construction Work Zone Intrusion Risk Assessment,2026,conference-paper,ASCE International Conference on Computing in Civil Engineering (i3CE)
+W7125956772,"Socio-technical assessment of generative AI integration in architecture, engineering, and construction (AEC) workflows: An empirical study using O*NET occupational taxonomy",2026,article,Advanced Engineering Informatics
+W7126077845,Combining Large Language Model Embeddings and Graph Neural Networks for Accurate Job Recommendations,2026,conference-paper,Lecture notes in computer science
+W7126220791,The Role of Generative AI in Economic Research: Enhancing Productivity and Cognitive Automation,2026,article,Al lnnovations and Applications
+W7127073708,Jurisdictions in Jeopardy – professionals between hybrid work and generative AI,2026,book-chapter,Routledge eBooks
+W7127238203,Tensions of Occupational Identity and Patterns of Identity Protection: Preliminary Insights on Generative AI in the Software Engineering Domain,2025,article,Journal of the Association for Information Systems
+W7127742570,The Impact of Generative Artificial Intelligence Technologies on Software Developer Employment,2025,article,DergiPark (Istanbul University)
+W7128052105,Enhancing Job Hazard Analysis Knowledge Retrieval Through Knowledge Graphs and Large Language Models,2025,conference-paper,
+W7128409321,Lost in Transcreation: LLM Performance in Multicultural Creative Work,2025,article,Digital Kenyon (Kenyon College)
+W7128687123,"Perceptions of Generative Artificial Intelligence Integration in Clinical Training Among Occupational Therapy Interns in Manila, Philippines: A Qualitative Study Protocol",2026,article,
+W7129107627,"Intelligence and Labor Market Transformation: A Critical Analysis of Skill-Biased Technological Change, Task Displacement, and Economic Inequality in the Age of Generative AI",2026,article,International Journal For Multidisciplinary Research
+W7130407658,A memory-augmented LLM-driven method for autonomous merging of 3D printing work orders,2026,article,Procedia CIRP
+W7131085703,Preparing Graduates for the Impact of Generative Artificial Intelligence in Future Work,2026,book-chapter,Springer eBooks
+W7131377468,A critical discourse analysis of Gender and Occupations in Generative Artificial Intelligence (A.I.)’s Monologues,2025,article,
+W7131638708,Positioning public sector practitioners as ‘moral crumple zones’: Mechanisms in the early use of generative AI work support tools,2026,article,Government Information Quarterly
+W7131799987,"Exploring Job Satisfaction in Pakistan’s IT Industry: Impact of Generative AI (ChatGPT), Low Self-Esteem, and Job Crafting Within JD-R Theory",2026,article,International Journal of Applied Research in Business and Management
+W7133124280,On the Task of Job Posting Deduplication Using Embedding-Based Filtering and LLM Validation,2026,article,Information
+W7133223898,The role of generative artificial intelligence on labor market: literature review,2026,article,Central Asian Economic Review
+W7133495983,Igniting HR effectiveness and explorative and exploitative learning: role of work-related generative AI use and market turbulence,2026,article,EuroMed Journal of Business
+W7134102770,"Generative AI in Academic Research: Database on Usage, Perception and Productivity Variables (Latin America, 2022-2025)",2026,preprint,OSF Preprints (OSF Preprints)
+W7134251824,The missing link for AI at work: Towards an organization-centered approach to large language models’ explainability,2026,article,Technology in Society
+W7134286537,Generative AI as a conditional job resource under job demands in academic knowledge work: directed content analysis using the job demands–resources framework,2026,article,Frontiers in Artificial Intelligence
+W7134981086,Construction of a Work Order Knowledge Graph Based on a Large Language Model,2025,conference-paper,International Academic Exchange Conference on Science and Technology Innovation (IAECST)
+W7135169006,Analysis the impact of using artificial intelligence (AI) ChatGPT on student productivity and creativity,2026,conference-paper,AIP conference proceedings
+W7135242384,Generative Artificial Intelligence and Its Impact on Business Productivity and Innovation,2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7136145306,"Towards Reliable LLM Grading Through Self-Consistency and Selective Human Review: Higher Accuracy, Less Work",2026,article,Machine Learning and Knowledge Extraction
+W7138857179,Structuring large language models for chemical health risk reasoning in environmental and occupational exposure,2026,article,Journal of Hazardous Materials
+W7139013655,Leveraging LLMs for Structured Information Extraction and Analysis from Cloud Incident Reports (Work In Progress Paper),2026,conference-paper,ACM/SPEC International Conference on Performance Engineering (ICPE)
+W7139948827,"Large Language Models, Artificial General Intelligence, and the Transformation of Labour Markets",2026,preprint,
+W7140082986,"Generative Artificial Intelligence as a Collaborative Thought Partner: Rethinking Cognitive Partnership, Creativity, and Knowledge Work in the Age of Intelligent Systems",2026,article,International Journal of AI in Pedagogy Innovation and Learning Futures
+W7140231009,Utilization of Large Language Models for Enhancing PSS Design Productivity,2025,article,The Proceedings of Mechanical Engineering Congress Japan
+W7140568106,Last Place in the AI-First Economy: How Generative AI Feeds on Worker Disempowerment,2026,report,
+W7141907945,"Artificial Intelligence and Automation in Indian Human Resource Practices: Ethical Recruitment, Generative AI Integration, Predictive Workforce Planning, and AI-Enabled Leadership Succession",2026,article,International journal of research and scientific innovation
+W7143393640,How Do Interactions With Generative Artificial Intelligence Impact Employees' Creative Performance? Mediating Role of Work Passion and Moderating Role of AI Knowledge,2026,article,Asia Pacific Journal of Human Resources
+W7144316716,From Single Prompts to Conversations: Enhancing Student Work Quality and Engagement with Generative AI in Construction Education,2026,conference-paper,ASEE Southeast Section Conference
+W7147003473,Occupational Exposure to AI: A Patent-Based Approach Using Large Language Models,2025,conference-paper,International Conference on Advanced Research Methods and Analytics (CARMA)
+W7147656113,How Does Role Complexity Affect Knowledge Worker Adoption and Use of Generative AI Tooling?,2026,conference-paper,Lecture notes in business information processing
+W7148746251,Work-in-Progress: Pre–Mid–Post Assessment Outcomes in a First-Year Engineering Python Course Pilot of an LLM-Enabled LMS With and Without an AI Tutor,2026,conference-paper,ASEE Gulf Southwest Section Conference
+W7150809689,Fake Job Posting Detection using Open-Source Large Language Models with Heuristic Pre-Screening: A Hybrid Approach,2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7151451218,How Well Does The Numbers of Steps Work in LLM performance? A Comprehensive Analysis,2026,article,
+W7151948153,Entry Barriers to the Labor Market in the Era of Generative Artificial Intelligence: A Critical Review of the Impact on Junior Profiles (2022–2026),2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7153023707,Generative AI at Work: Mundane and Productive Articulation,2026,conference-paper,CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)
+W7153574751,mLLM-CRD: multi-modal LLM based context-aware rule detection using LoRA-integrated attention for worker safety monitoring,2026,article,Journal of King Saud University - Computer and Information Sciences
+W7153911592,StreAM: An LLM-Based System for Stress-Adaptive Meditation at Work,2026,conference-paper,CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)
+W7154124472,A dual-enhancement framework for constraint-aware job shop scheduling with large language models,2026,article,Journal of Manufacturing Systems
+W7154254423,Time to Close the Gender Gap? Field Experimental Evidence on Generative AI and Gender Gaps in IT Job Applications,2026,conference-paper,Hawaii International Conference on System Sciences (HICSS)
+W7154436095,Using Large Language Models to Identify Core Competencies in Entry-Level Chemical and Mechanical Engineering Job,2026,conference-paper,Rowan Digitals Works (Rowan University)
+W7154691056,Generative-AI and the transformation of workforce. A job postings-driven analysis,2026,preprint,arXiv (Cornell University)
+W7154824962,When Generative AI Is Appraised as a Challenge: Effects on Work Withdrawal and Innovative Job Performance,2026,preprint,
+W7154897123,AI-Powered Career Guidance: Enhancing Student Workforce Readiness through Machine Learning and Large Language Models,2026,conference-paper,Lecture notes in networks and systems
+W7154997968,Gendered Work and Sales Differentials in Microenterprises: Using Large Language Models to Systematize Mechanism Discovery,2026,preprint,SSRN Electronic Journal
+W7155489494,Investigating the relationship between generative AI usage and wellbeing: a multi-dimensional analysis of work and private life,2026,preprint,SSRN Electronic Journal
+W7155764603,The Gen AI Workforce Shift: Mapping Generative AI Exposure Across HR Occupations,2026,preprint,SSRN Electronic Journal
+W7156054945,How (un)Stable Are LLM Occupational Exposure Scores? Evidence from Multi-Model Replication,2026,report,National Bureau of Economic Research
+W7158955166,Patents Reveal the Reality: Large Language Models Are Reshaping the Landscape of High-Skilled Occupations,2025,conference-paper,China Automation Congress (CAC)
+W7159957271,"Generative AI and student collaboration: a scoping review of group work processes, outcomes, and risks",2026,article,International Journal for Educational Integrity
+W7160175519,Exploring the Impact of Generative AI in Detecting Biases and Discrimination in Job Advertisements,2026,article,Corporate Social Responsibility and Environmental Management
+W7160302721,LEXAI: AN LLM-POWERED PERSONALIZED LEGAL CAREER ADVISOR USING PSYCHOMETRIC TRAIT MAPPING AND JOB INTELLIGENCE,2025,article,Contemporary Journal of Social Science Review
+W7160419772,Industrial mechanism-aware multi-agent collaboration of large language models for job shop scheduling optimization,2026,article,Computers & Industrial Engineering
+W7160617243,The Effects of Self-Efficacy on Job Burnout and Organizational Commitment in an LLM-Based AI Adoption Environment,2026,article,The Journal of Internet Electronic Commerce Resarch
+W7160829794,The Production-to-Orchestration Shift: How Generative AI Reorganizes Knowledge Work,2026,preprint,SSRN Electronic Journal
+W7160869437,Generative AI and Firm-Candidate Dynamics in the Labor Market,2026,preprint,SSRN Electronic Journal
+W7160954253,ConFit v3: Improving Resume-Job Matching with LLM-based Re-Ranking,2026,preprint,arXiv (Cornell University)
+W7161111796,Beyond Productivity: Exploring the Cognitive Cost of Using ChatGPT,2025,conference-paper,International Arab Conference on Information Technology (ACIT)
+W7161192872,Rethinking Business Education in the Age of Generative AI: Advancing Skill-Based Learning for Workforce Readiness,2026,preprint,SSRN Electronic Journal
+W7161409978,The Evolution of Artificial Intelligence: From Large Language Models to Superintelligence and the Transformation of Work,2026,article,Human capital leadership.
+W7161537211,Between automation and authenticity: The hidden emotional costs of generative AI in service work,2026,article,Journal of Retailing and Consumer Services
+W7161706146,Generative AI and the Productivity Divide: Human-AI Complementarities in Education,2026,preprint,arXiv (Cornell University)
+W7162072043,ChatGPT Got the Job?,2026,book-chapter,Advances in computational intelligence and robotics book series
+W7162109225,Generative AI and the Return of the Generalist Worker,2026,preprint,SSRN Electronic Journal
+W7162230543,From Tasks to Skills: How Generative AI Transforms Occupational Skill Portfolios,2026,article,Journal of the Association for Information Systems
+W7162315073,Chapter 15. Generative AI Does All the Work for the Writer ✨ Writing with AI Requires Human Rhetorical Agency,2026,book-chapter,The WAC Clearinghouse; University Press of Colorado eBooks
+W7162608884,From Blank Page To Blueprint: Generative AI Scaffolding In Innovation Work,2026,article,Journal of the Association for Information Systems
+W7162764973,Productivity Innovation in the Context of Digital Transformation – A Study of ChatGPT in Outpatient Satisfaction Follow-up,2026,article,Proceedings of the Bulgarian Academy of Sciences
+W7162935758,Social Penalties of Generative AI Use at Work,2026,preprint,
+W7163083080,Translation Analytics for Freelancers II: Benchmarking Local LLMs for Confidential Translation Workflows,2026,preprint,arXiv (Cornell University)
+W7163207642,Accelerating LLM Training in Optical AI Clusters with Asynchronously-Invoked Hitless In-Job Partial TPE,2026,conference-paper,Optical Fiber Communication Conference
+W7163382127,Generative AI-Enabled Refund Fraud in Chinese E-Commerce: Investigation on Merchants and Platform Workers,2026,preprint,arXiv (Cornell University)
+W7163557883,Surfacing Clinical Reasoning Failures in Large Language Models: An Introductory Adversarial Case Analysis from an Occupational Therapy Perspective,2026,preprint,
+W7163639667,Who fears ChatGPT? Perceptions of occupational replacement in South Korea,2026,article,Applied Economics Letters
+W7163768392,Generative Artificial Intelligence and Overtime Work,2026,preprint,SSRN Electronic Journal
+W7163849724,Generative AI In Knowledge Work – A Breeding Ground For The Illusion Of Expertise and The Erosion Of Responsibility?,2026,article,Journal of the Association for Information Systems
+W7164015332,LLM Meets Job Advertisements: Unmasking Skill Premia in the UK,2026,report,
+W7164184220,Concerns and Strategic Responses of Older Workers Navigating Generative AI in Bridge Employment,2026,conference-paper,Annual Symposium on Human-Computer Interaction for Work (CHIWORK)
+W7164384283,SOCbot: Using Large Language Models to Dynamically Measure and Classify Occupations in Surveys,2026,article,Sociological Methods & Research
+W7164531913,"The Silver Surfer Paradox: Exploratory Evidence on Age, Occupational Seniority, and Generative AI Use in Indonesian Pre-Purchase Information Search",2026,preprint,Zenodo (CERN European Organization for Nuclear Research)
+W7164709781,Task Heterogeneity and the Income Effects of Generative AI in Online Freelancing Markets,2026,article,Journal of the Association for Information Systems
+W7164825729,Generative-AI exposure of Russian occupations: a task-based labor-market measurement engine and validation (Wave 1).,2026,preprint,
+W7164989351,AIP (AI-Interpretation-Protocol): A Brutalist Method for Enhancing the Reliability of LLM Reasoning in Scientific Work,2026,preprint,Zenodo (CERN European Organization for Nuclear Research)
+W7165193576,"Generative AI, Job Transition and The Future of Work in Nigeria : Towards a Decent Work Response",2026,preprint,SSRN Electronic Journal
+W7165525151,Generative Artificial Intelligence as an aid for the assessment of Early Modern History student work in higher education,2026,article,Texto Livre Linguagem e Tecnologia
+W7165617728,Organising Flexibility in Generative AI-Mediated Work: Evidence from B2B Sales–Procurement,2026,article,Global Journal of Flexible Systems Management
+W7165759191,"""ChatGPT"" Interaction and its Relationship with Loneliness and Social Connection in Young Adult Workers",2026,article,Journal of Islamic Psychology and Behavioral Sciences
+W7165848289,Generative AI and Social Work Pedagogy in Pakistan: Challenges to Traditional Teaching Methods and Academic Integrity,2026,article,Research Journal for Social Affairs
+W7166094484,A Dynamic Modeling Framework for Assessing the Impact of Generative AI on Occupational Evolution and Curriculum Adaptation,2026,article,Scientific Journal of Intelligent Systems Research
+W7166268854,"A Multi-Agent LLM Framework for Occupational Psychological Profiling: Reliability and Validity Evidence From 1,636 Chinese Occupations",2026,preprint,OSF Preprints (OSF Preprints)
+W7166539883,Work-in-Progress: LOGIA—A Proposal for a Learning Framework Supported by Generative AI for Logical Reasoning in Programming,2026,conference-paper,IEEE Global Engineering Education Conference (EDUCON)
+W7166567754,Social Penalties of Generative AI Use at Work: Transparency and Output Quality and Time Use,2026,preprint,
+W7166802770,Semantic reconfiguration of AI skill taxonomies after ChatGPT: Evidence from Latin American job postings,2026,article,Social Sciences & Humanities Open
+W7166836956,Check Your Work: Structured Checklist Feedback for Improving Large Language Models,2026,conference-paper,Proceedings of the conference - Association for Computational Linguistics. Meeting
+W7167073983,Using Generative AI to Reduce Self-Exclusion in the Labor Market,2026,book-chapter,Frontiers in artificial intelligence and applications
+W7167352981,An LLM-Based Interview System for Extracting Operational Resilience in Everyday Work: A Field Study in Chemical Plants,2026,conference-paper,Communications in computer and information science
+W7167516164,Beyond Memory: A Templated Substrate for Heterogeneous Collaborative Knowledge Work with LLM Agents,2026,preprint,arXiv (Cornell University)
+W7167696701,ChatGPT Enterprise Adjustment Trajectories Through a Dynamic Job Demands-Resources Perspective,2026,preprint,SSRN Electronic Journal
+W7167735759,A Virtual Agent for Talent-Job Alignment Using Generative AI and Hybrid Retrieval Mechanisms,2026,conference-paper,"IEEE International Conference on Computing, Power and Communication Technologies (IC2PCT)"
+W7167790240,"Clustering generative AI usage among university students based on productivity, verification, and integrity",2026,article,JISTecS Journal of Information Systems Technology and Security
+W7167805912,From literacy to behavioral intention: A survey of soon-to-graduate students’ intention to use generative AI for job search through the technology acceptance model,2026,article,Computers in Human Behavior Reports
+W7167832126,Stop Blaming the AI: How Disciplined Engineering Makes Generative AI Work,2026,article,IEEE Software
+W7168047612,Rule-Based vs. LLM-Based Red-Flag Detection in Severance Letters: A Comparative Analysis Grounded in Indian and US Employment Law,2026,preprint,Zenodo (CERN European Organization for Nuclear Research)
+W7168141894,"Generative AI and the Future of Freelancing in Bangladesh: Challenges, Adaptation, and Policy Directions",2026,article,IUBAT Review
+W7168171420,"Human–AI Collaboration in Decision-Making: Investigating the Impact of Generative AI on Managerial Creativity, Productivity, and Strategic Innovation",2025,article,
+W7168298375,"Adopting generative AI in emerging economies: organizational change, work process transformation, and employee adaptation",2026,article,Journal of Organizational Change Management
+W7168854989,DGEvo: Automatic heuristic design via dual-feature-guided evolution with large language models for job shop scheduling problem with fixed preventive maintenance,2026,article,Swarm and Evolutionary Computation
+W7169602217,"Model Tier, Reasoning Effort, and Verifiability An exploratory single-account benchmark of GPT-5.6 Work and Chat configurations",2026,article,
+W7169761667,Generative AI and the Evolution of Skill Requirements in Job Postings across Labor Markets,2026,article,"Computers, materials & continua/Computers, materials & continua (Print)"
+W7169839230,Impacts of Generative AI on Agile Teams' Productivity: A Multi-Case Longitudinal Study,2026,conference-paper,IEEE/ACM International Conference on AI Foundation Models and Software Engineering (FORGE)
+W7170094325,Gendered representations of occupations in large language model generated images and texts,2026,article,Social Semiotics
+W7171166934,"LLM-Driven Predictive Data Mesh Architecture for Unified Workforce and CRM Intelligence across SAP Success Factors, Oracle HCM, and Salesforce Platforms",2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7171317434,Perception of the use of ChatGPT in academic work among undergraduate students in Obafemi Awolowo University,2026,article,
+W7171496804,Avoiding a Generative‐ AI Divide: Global Interdependencies and Governance Challenges for Labor Markets in Developing Countries,2026,article,Global Policy
+W7171619153,Does Generative AI Coding Assistance Widen the Productivity Distribution Among Developers? Protocol for a Systematic Review and Meta-Analysis of Variability,2026,preprint,
+W7171646381,Towards Intelligent Project Management: Adoption of AI Chatbots and Generative AI Tools for Remote and Hybrid Work Environments,2026,preprint,SSRN Electronic Journal
+W7171687288,Economic Implications of Generative AI on Higher Education: An Economic Perspective on Productivity Costs Employability and Human Capital Development,2026,article,JOURNAL OF NOVEL RESEARCH AND INNOVATIVE DEVELOPMENT
+W7171717920,Generative AI and Labor Demand: Evidence from Online Job Markets,2026,preprint,SSRN Electronic Journal
+W7171834057,The Cognitive Sovereignty Threshold: An Interdisciplinary Humanities and Sciences Framework for Human Agency in Generative AI-Assisted Knowledge Work,2026,article,International Journal of Research Publication and Reviews
+W7171944846,Retrieval-Augmented Multimodal Large Language Models for Visual Question Answering of Construction Occupational Health and Safety Hazards,2026,article,Journal of Management in Engineering
+W7172113368,"Resume Builder, Analyzer and Job Recommender using Generative AI and ML",2026,article,International Journal of Scientific Research in Artificial Intelligence and Machine Learning
+W7172217129,Exploring occupational prestige through large language models: A multi-dimensional approach,2026,article,Research in Social Stratification and Mobility
+W7172318278,A robust association between LLM use and scientific productivity: Assessing stopping-time selection,2026,preprint,arXiv (Cornell University)
+W7172495114,Companionship and Control: Experiencing ChatGPT as Writer-Identity Work in L2 Academic Writing,2026,article,Digital studies in language and literature
+W7172536451,"What Do Firm-Level AI Measures Measure? Disclosure, Selection, and the Employment Effects of Generative AI",2026,preprint,SSRN Electronic Journal
+W7201867620,ChatGPT Work for University Faculty En Edition,2026,article,
+W7201998246,From Automation to Augmentation: How Generative AI is Reshaping Human Resource Management and Workforce Readiness,2026,article,INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT
+W7202118768,The Effects of Career Interest and Academic Self-Efficacy on Postdoctoral Job Satisfaction: The Mediating Role of Career Expectations and the Moderating Role of Generative Artificial Intelligence Use,2026,article,NRCT Data Center
+W7202179458,"The Politician, the Liar, and the Obedient Worker: Emerging Behavior of LLM Agents in Hierarchical Games",2026,preprint,arXiv (Cornell University)
+W7202202627,A Method for Generating Safety Measures of Hydropower Plant Work Tickets Integrating Knowledge Graph and Large Language Models,2026,article,Journal of Dynamics Monitoring and Diagnostics
+W7202347050,"How Large Language Models Work: Architecture, Training, and Applications",2026,preprint,SSRN Electronic Journal
+W7203442473,Perceived Impact of Generative AI Tools on Software Development Productivity: An Exploratory Survey Study,2026,article,
+W7203564577,The LLM Effect: AI Exposure and Wage Growth Across U.S. Occupations Since 2019/2022,2026,preprint,SSRN Electronic Journal
+W7203647580,The Effect of Artificial Intelligence (AI) Chat GPT and Hard Work Character on College Students' Critical Thinking Skill,2025,article,Proceeding ISETH (International Summit on Science Technology and Humanity)
+W7203745422,"Generative artificial intelligence (GenAI) use, work outcomes, and the moderating role of GenAI literacy in early organizational adoption",2026,article,Computers in Human Behavior Artificial Humans
+W7203828170,"The First Draft Problem: Productivity, Quality, and Physiological Strain in LLM-Assisted Writing",2026,preprint,SSRN Electronic Journal
+W7203892061,Integrating Generative Artificial Intelligence as a Learning Assistant in Software Engineering: Evaluating Developer Productivity with Cost-Benefit Analysis,2026,conference-paper,EAI/Springer Innovations in Communication and Computing
+W7203954765,Work in Progress - Beyond LLMs: Introducing AI and ML engineering tools in the curriculum,2026,conference-paper,ASEE Annual Conference & Exposition
+W7204082626,"Chat First, Worry Later: Understanding Individuals' Privacy Perceptions Using ChatGPT in a Work Context",2026,preprint,arXiv (Cornell University)
+W7204215838,What Work Does Generative AI Do?,2026,report,
+W7204279390,"AN EMPIRICAL COMPARATIVE STUDY OF GENERATIVE AI CODING ASSISTANTS ON SOFTWARE DEVELOPMENT EFFICIENCY, CODE QUALITY, AND DEVELOPER PRODUCTIVITY",2026,conference-paper,Zenodo (CERN European Organization for Nuclear Research)
+W7204549825,AI-Use Dependency and Career Search Self-Efficacy among University Students: Serial Mediation by Employment Anxiety and Generative AI Acceptance,2026,preprint,Research Square
+W7204833087,Recovering Software Architecture Intent from Historical Work Items using Generative AI: A Mixed-Methods Industry Case Study,2026,conference-paper,
+W7204871436,"Generative AI, Net Productivity, and Firm Valuation: Evidence from Firm-Level Data",2026,preprint,SSRN Electronic Journal
+W7204948753,Searching Without Moving: Generative AI and Worker Mobility,2026,preprint,SSRN Electronic Journal
+W7206162781,Student Profile Construction via Transcript and Career Dia-logue Integration for LLM-Based Job Recommendation,2026,article,IIAI Letters on Informatics and Interdisciplinary Research
+W7207829583,"From Task Efficiency to Firm Value: Generative AI, Net Productivity, and Organizational Frictions",2026,preprint,SSRN Electronic Journal
+W7208366764,Leveraging Generative AI in Enterprise Contexts: Towards a Paradox Theory and Organizational Boundary Work Approach Short Paper,2024,conference-paper,Alexandria (UniSG) (University of St.Gallen)
+W7208762660,"Screening Is Two Jobs: Ranking to Cut Volume, a Multi-Model LLM Ensemble to Decide Eligibility, and Knowing When to Stop",2026,preprint,SSRN Electronic Journal
+W7208834468,Validation of a Secure Large Language Model for Structured Data Extraction from Unstructured Cancer Records: A Clinicianchecked Framework with A Worked Example in a Sarcoma,2026,preprint,SSRN Electronic Journal
+W7211894052,"Firm Size, Skills, and the Conversion of Generative AI into Productivity: Evidence for Spanish Manufacturing — pre-specified design lodged before data access",2026,preprint,Zenodo (CERN European Organization for Nuclear Research)
+W7211946984,The Dual-Edged Sword of LLMs in Programming Education: Boosting Productivity While Impeding Algorithmic Thinking : A Mixed-Methods Study,2026,article,Journal of Applied Technical and Educational Sciences
+W7212016182,"Individual competencies driving innovative work behavior in generative AI–enabled environments: AI literacy, expertise and metacognition",2026,article,Asia-Pacific Journal of Business Administration
+W7212127724,GradPath: An End-to-End LLM-NLP Architecture for Job-Aligned Resume Generation from Academic Transcripts,2026,conference-paper,National Conference on Technical Education and International Conference on Technical Education (NCTechEd & ICTechEd)
+W7212156191,Stratified evaluation and rights allocation of work utilization in generative AI training,2026,article,Advances in Social Behavior Research
+W7212231563,Making Alternative Data Work: Context-Augmented LLMs for Financial Forecasting,2026,preprint,arXiv (Cornell University)
+W7212387800,"When Occupational Generative AI Exposure Becomes Replacement Threat: Worker Appraisal and Strain in Finland,Evidence from the Finnish ISSP 2025 Work Orientations Survey",2026,preprint,SSRN Electronic Journal
+W7212423824,Labour Market Implications of Generative AI in an Emerging Economy: The Case of Türkiye,2026,article,Science Technology and Society
+W7212748751,"Reconfiguring Creative Labour: Generative AI, Work Practice, and the Ethics of Distributed Agency",2026,article,The Paris Journal on AI & Digital Ethics
+W7213243595,DA-CL: A Disability-Aware Job Recommendation Framework via Contrastive Learning and LLM Pseudo-Labeling,2026,conference-paper,
+W7213310711,Agentic Autoscaling through Worker-Pool Orchestration for LLM-driven Text Classification in Cloud Computing Environments,2026,preprint,arXiv (Cornell University)
+W7213435901,"Beyond ""ChatGPT Can Make Mistakes"": Designing Interventions to Support Metacognitive Monitoring in AI-Assisted Work",2026,preprint,arXiv (Cornell University)
+W7213543496,Governing Delegated Work with Generative Artificial Intelligence: Progress-Signal Reliability and Artifact-Based Verification,2026,preprint,SSRN Electronic Journal
+W7213599258,AI-Driven Workforce Retention: A Reinforcement-Learning Enhanced HR Analytics Framework Using LLMs and Sentiment Fusion,2026,conference-paper,Lecture notes in electrical engineering
+W7213772427,"The Person Initiates, the Environment Scales:,Occupational Antecedents of Generative AI Diffusion",2026,preprint,SSRN Electronic Journal
+W7213964307,Anticipating the Ethical Implications of Automation: A Cross-Country Study Using Generative Artificial Intelligence to Visualize Future Work Scenarios,2026,article,Journal of the Association for Information Systems
+W7214036712,"LLMs for bioinformaticians: what they are useful for, how to work with them and where they can fail",2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7214138077,Recalibrating Sociotechnical Principles for Generative AI: Participatory Refinement in Interdisciplinary Professional Work,2026,conference-paper,Journal of the Association for Information Systems
+W7214325741,Generative AI and the Limits of Productivity Measurement in the System of National Accounts,2026,article,IMF Working Paper
+W7214477964,"GPT-6 and the New ChatGPT Architecture New capabilities, user tools, the agentic model of work, and OpenAI's direction",2026,conference-paper,Zenodo (CERN European Organization for Nuclear Research)
+W7214596259,Why humans use generative AI at work (WHAI-w): Scale development and validation of a needs-based measure.,2026,article,Technology Mind and Behavior
+W7214683678,Turn ChatGPT Into a Ruthless Job Interview Coach: Roleplay the 10 Questions That Actually Get Asked in 2026,2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7214731793,CertiGATE: A Guard Benchmark and Quality-Certificate Protocol for Large Language Model-Based Work-Order Scheduling in Facility Management,2026,preprint,SSRN Electronic Journal
+W7214799133,EmailBench: A Benchmark for Evaluating LLM Agents on Enterprise Email and Productivity Tasks,2026,preprint,arXiv (Cornell University)
+W7214914715,"MEASURING THE IMPACT OF GENERATIVE AI CODING ASSISTANTS ON SOFTWARE QUALITY, DEVELOPER PRODUCTIVITY, AND TECHNICAL DEBT",2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7214946571,Evaluating LLM Performance in Semantic Matching of Curriculum Vitae and Job Descriptions,2026,conference-paper,International Electronics Symposium (IES)
+W7215043020,"Interdisciplinary Colloquium on Digitalisation of Research: ""Why so serious? Generative AI (genAI) in Knowledge-Work from a Text-Workers' Perspective"" 2026.10.01 with Janine Gondolf and Clemens Ackerl",2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7215083958,"Generative AI in Interdisciplinary STEM Capstone Projects: How students leverage AI for ideation, simulation, and documentation while retaining ownership of intellectual work (with particular attention to biomedical engineering applications)",2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7215390218,The Rising Penetration of Generative AI: Effects for Knowledge Work and Education,2025,article,Vidyapith (વિદ્યાપીઠ)
+W7216058617,"ChatGPT and the digital humanities: A cross-domain review of human-AI collaboration in education, work, and culture, and the question of trust for advancing SDG 4",2026,article,Research Journal in Advanced Humanities
+W7216431214,Do Defenses Against LLM Extraction Work Across Attacks? A Lifecycle Benchmark of Black-Box Model Extraction,2026,preprint,arXiv (Cornell University)
+W7216802299,"Beyond Plagiarism: ChatGPT and the Changing Meanings of Knowledge, Learning, and Academic Work in Pakistani Higher Education",2026,article,Policy Journal of Social Science Review
+W7217631941,Enhancing Software Development through Prompt Engineering A Study on Large Language Models for Code Generation and Developer Productivity,2024,article,International Journal of Intelligent Systems and Applications in Engineering
+W7217837316,The Impact Of Generative AI Tools on Research Productivity and Scholarly Writing among University Faculty and Students,2025,article,International Journal of Advanced and Innovative Research (IJAIR)
+W7217964175,Large Language Model (LLM) Integrations for Enhancing Developer Productivity in Platform-as-a-Service (PaaS),2023,article,Journal of Science & Technology
+W7218284497,PREDICTIVE ANALYTICS & GENERATIVE AI FOR WORKFORCE PERFORMANCE: ENHANCING PRODUCTIVITY IN THE POST-DIGITAL ERA,2025,article,"TPM Testing, psychometrics, methodology in applied psychology"
+W7219941863,"Generative AI and Financial Planning & Analysis: Empirical Evidence on Productivity Gains, Forecast Accuracy, and Implementation Success Factors",2026,article,PROMESTRE Journal of Management and Innovation
+W7220261405,EXPLORING THE AWARENESS AND UTILIZATION OF CHATGPT ARTIFICIAL INTELLIGENCE BY ACADEMIC STAFF FOR ENHANCING JOB PERFORMANCE IN COLLEGES OF EDUCATION IN DELTA STATE,2025,article,"Scientific Journal of Educational Management, Research and law"
+W7220369975,UPSKILL-SCANNER: AN OPEN-SOURCE LLM PIPELINE FOR CURRICULUM ALIGNMENT WITH LABOR MARKET DEMAND,2026,article,Issues in Information Systems
+W7220470579,Beyond AI Literacy: Understanding Health Care Workforce AI Enablement in the Generative AI Era,2026,article,Journal of Medical Internet Research
+W7220744242,Job-Person Knowledge Extraction Method Based on Large Language Models,2026,conference-paper,International Conference on Computer Science and Blockchain (CCSB)
+W7220860533,Adapting to Artificial Intelligence: Worker Skill Investment after ChatGPT,2026,preprint,SSRN Electronic Journal
+W7221050495,Unethical Use of Generative AI in Academic Work and Its Association With Academic Performance Among Undergraduate Nursing Students in KP Pakistan,2026,article,Journal of Health Wellness and Community Research
+W7221153160,Self-programmable creative labour: Generative AI and the reorganisation of work in the UK creative industries,2026,article,Media Culture & Society
+W7221215575,Smart enough to mislead: the functional shortcomings and ethical dilemmas of generative AI use in metadata work,2025,article,Catalogue and Index
+W7221357240,7.2 How Large Language Models Work: A Non-Technical Primer for Clinicians,2026,article,Journal of the American Academy of Child & Adolescent Psychiatry
+W7221454191,When LLM Governance Falls to Employees: Informal Practices of Responsible AI Use at Work,2026,conference-paper,Proceedings of the AAAI/ACM Conference on AI Ethics and Society
+W7221542431,The Effect of Generative AI Technostress on Public Kindergarten Teachers’ Job Performance: Focused on the Mediating Effect of Play Support Competency,2026,article,
+W7221647818,Parenting Through Digital Information Work: Online Health Information-Seeking and Generative Artificial Intelligence Use Among Parents of Children With Chronic Illness in Singapore,2026,article,Journal of Family Nursing
+W7221773257,Use Of ChatGPT by Mumbai Students for Project Work: Help or Misuse,2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7222165661,"ChatGPT Usage and Its Perceived Contribution to Study Habits and Academic Productivity Among Management Students: A Study at a Private University in Vijayawada, India",2026,article,Journal of Frontiers in Multidisciplinary Research
+W7222497803,"Generative AI for Work, Democracy, and Gender",2026,book-chapter,Springer eBooks
+W7222847259,Analysis of ChatGPT Usage Intensity Patterns on Student Creativity and Productivity Using a Data Analytics and SEM-PLS Approach,2026,article,Al adzkiya International of Computer Science and Information Technology (AIoCSIT) Journal
+W7222935549,"Same Job, Lower Pay? Post-Retirement Reemployment Wage Cuts in Japan Simulated with LLM Agents",2026,preprint,OSF Preprints (OSF Preprints)
+W7222976939,A Four Stage Evidence Based Assessment Protocol for Student Work with Large Language Model Assistance and Offline Verification of Rubric Scoring and Critical Error Gates,2026,article,Irish Interdisciplinary Journal of Science & Research
+W7222998530,Automated Job Matching using Large Language Models: A Case Study for the Region of Western Macedonia,2026,conference-paper,Pan-Hellenic Conference on Progress in Computing and Informatics (PCI)
+W7223112078,生成AIプロジェクトリード職求人票のC4モデル構造解析 ――PlantUMLによる業務コンテナ分解と人材適合度の可視化―― A C4 Model Structural Analysis of a Generative-AI Project Lead Job Posting: Container Decomposition and Competency-Fit Visualization with PlantUML,2026,article,
+W7223171226,How LLMs Work Efficiently? A Comprehensive Study,2026,book-chapter,Frontiers in artificial intelligence and applications
+W7223212052,Envisioning and Co-Creating Generative AI for Future Creative Workers in Gaming: A CHI PLAY 2026 Workshop,2026,conference-paper,Annual Symposium on Computer-Human Interaction in Play
+W7223287849,"Making Generative AI Workable at Work: Accountability, Localization, and Representation in Kenyan and Nigerian Small Businesses",2026,preprint,arXiv (Cornell University)
+W7223408418,Beyond Permitted Use: Governing Generative AI and Human Work in Student Software Teams,2026,preprint,SSRN Electronic Journal
+W7223673621,"The double-edged sword of generative AI: How value perceptions drive creativity, job enhancement, and security",2026,article,Acta Psychologica
+W7223772106,Out of Place in My Own Work: How Generative AI Displaces Software Engineers,2026,conference-paper,VBN Forskningsportal (Aalborg Universitet)
+W7224046453,Use of generative AI by PHD students: impact on productivity and skills development,2025,conference-paper,"Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)"
+W7224237360,Generative AI and the Skill Architecture of Digital Media Occupations,2026,article,Zenodo (CERN European Organization for Nuclear Research)
+W7224627543,Generative Artificial Intelligence (GenAI) in Social Work Education and Accreditation Standards: From Recognition to Curriculum Authorisation,2026,article,Australian Social Work
+W7224936338,Generative AI and Transformer-based Models for Intelligent Workforce Planning and Payroll Risk Forecasting in Large Enterprises,2026,conference-paper,"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)"
+W7225042715,"The Externalities of ChatGPT in Labor Markets, Productivity, and Resource Allocation",2026,article,International Journal of Finance Insurance and Risk Management
+W7225095873,Expression Divergence in LLM-Based Chinese-to-English Translation of International Publicity Texts: A Case Study of the Government Work Report,2026,conference-paper,International Conference on Culture-oriented Science & Technology (ICCST)
+W7225123112,Occupational Entropy as a Framework for Syntegrative Education: Curriculum Redesign and Adaptability in the Generative AI Era,2026,conference-paper,
+W7225154934,The dark side of nurse–generative AI collaboration in the workplace: unveiling work alienation and nurse expediency,2026,article,BMC Nursing
+W7225189684,"Harvesting Idle GPU Cycles: Preemptible Batch Work Behind Interactive LLM Serving, and Co-located RL Rollout and Training",2026,preprint,Zenodo (CERN European Organization for Nuclear Research)
+W7225223038,AWARENESS AND UTILIZATION OF GENERATIVE ARTIFICIAL INTELLIGENCE TOOLS FOR ENHANCED RESEARCH PRODUCTIVITY AMONG POLYTECHNICS ACADEMICS IN NIGER STATE,2026,article,Nigerian Journal of Business Education (NIGJBED)

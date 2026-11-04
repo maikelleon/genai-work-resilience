@@ -1,0 +1,73 @@
+{
+  "n_items": 60,
+  "pairs": {
+    "Coder A vs primary": {
+      "kappa": 0.7291666666666667,
+      "lo": 0.5989974634482974,
+      "hi": 0.8510215372391572,
+      "agreement": 0.7833333333333333,
+      "borderline": {
+        "n": 14,
+        "agreement": 0.7857142857142857
+      },
+      "clear": {
+        "n": 46,
+        "agreement": 0.782608695652174
+      }
+    },
+    "Coder B vs primary": {
+      "kappa": 0.7916666666666666,
+      "lo": 0.6719950060035752,
+      "hi": 0.8945536972597183,
+      "agreement": 0.8333333333333334,
+      "borderline": {
+        "n": 14,
+        "agreement": 0.8571428571428571
+      },
+      "clear": {
+        "n": 46,
+        "agreement": 0.8260869565217391
+      }
+    },
+    "Coder A vs coder B": {
+      "kappa": 0.9342825848849945,
+      "lo": 0.8463718954586504,
+      "hi": 1.0,
+      "agreement": 0.95,
+      "borderline": {
+        "n": 14,
+        "agreement": 0.9285714285714286
+      },
+      "clear": {
+        "n": 46,
+        "agreement": 0.9565217391304348
+      }
+    }
+  },
+  "fleiss_three": 0.8153263357272514,
+  "all_three_agree": 0.7833333333333333,
+  "humans_agree_against_primary": 10,
+  "per_category_primary_agreement": {
+    "P": {
+      "coder_a": 1.0,
+      "coder_b": 1.0
+    },
+    "J": {
+      "coder_a": 1.0,
+      "coder_b": 1.0
+    },
+    "S": {
+      "coder_a": 0.5,
+      "coder_b": 0.75
+    },
+    "C": {
+      "coder_a": 1.0,
+      "coder_b": 1.0
+    },
+    "R": {
+      "coder_a": 0.4166666666666667,
+      "coder_b": 0.4166666666666667
+    }
+  },
+  "n_adjudicated_changes": 10
+}

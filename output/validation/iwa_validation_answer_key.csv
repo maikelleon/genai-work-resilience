@@ -1,0 +1,61 @@
+IWA,title,code,alt_code,borderline,item
+4.A.4.a.7.I01,Mediate disputes.,S,S,0,1
+4.A.4.c.2.I01,Perform recruiting or hiring activities.,J,J,0,2
+4.A.2.b.5.I01,Prepare schedules for services or facilities.,R,R,0,3
+4.A.2.b.1.I05,Make legal decisions.,J,J,0,4
+4.A.3.a.1.I08,"Clean workpieces, finished products, or other objects.",P,P,0,5
+4.A.2.b.2.I22,"Develop news, entertainment, or artistic content.",C,C,0,6
+4.A.4.a.2.I12,"Discuss legal matters with clients, disputants, or legal professionals or staff.",S,S,0,7
+4.A.2.a.1.I08,Evaluate scholarly work.,J,R,1,8
+4.A.2.a.1.I03,"Assess student capabilities, needs, or performance.",J,S,1,9
+4.A.4.a.1.I05,Explain medical information to patients or family members.,S,S,0,10
+4.A.2.b.2.I14,Design industrial systems or equipment.,C,C,0,11
+4.A.3.b.6.I16,Write material for artistic or commercial purposes.,C,C,0,12
+4.A.4.b.6.I08,Advise others on legal or regulatory matters.,J,R,1,13
+4.A.2.a.3.I02,Assess compliance with environmental standards or regulations.,J,J,0,14
+4.A.4.a.6.I02,Sell products or services.,S,S,0,15
+4.A.2.a.1.I10,Evaluate project feasibility.,J,R,1,16
+4.A.4.b.4.I02,Serve on organizational committees.,S,R,1,17
+4.A.3.a.1.I07,Perform general construction or extraction activities.,P,P,0,18
+4.A.4.b.6.I11,Advise others on financial matters.,J,J,0,19
+4.A.4.b.4.I07,Manage human resources activities.,S,S,0,20
+4.A.2.b.2.I27,Develop organizational or program goals or objectives.,C,C,0,21
+4.A.2.b.1.I01,Determine values or prices of goods or services.,J,J,0,22
+4.A.2.a.4.I03,Analyze business or financial risks.,R,R,0,23
+4.A.4.b.6.I03,Advise others on environmental sustainability or green practices.,R,R,0,24
+4.A.4.a.7.I03,Resolve personnel or operational problems.,S,S,0,25
+4.A.2.b.1.I08,Determine resource needs of projects or operations.,R,R,0,26
+4.A.2.b.2.I17,Develop public or community health programs.,C,C,0,27
+4.A.2.b.2.I06,Design databases.,C,R,1,28
+4.A.1.a.1.I12,Collect information about patients or clients.,R,S,1,29
+4.A.4.a.5.I07,Administer emergency medical treatment.,P,P,0,30
+4.A.4.a.5.I09,Assist individuals with special needs.,S,P,1,31
+4.A.3.a.2.I24,Adjust medical equipment to ensure adequate performance.,P,P,0,32
+4.A.2.b.2.I21,"Develop models of systems, processes, or products.",C,C,0,33
+4.A.1.a.1.I23,Interview people to obtain information.,S,R,1,34
+4.A.3.a.1.I01,Prepare mixtures or solutions.,P,P,0,35
+4.A.3.b.1.I03,"Set up computer systems, networks, or other information systems.",R,R,0,36
+4.A.3.a.1.I16,"Perform athletic activities for fitness, competition, or artistic purposes.",P,P,0,37
+4.A.3.a.2.I28,Create decorative objects or parts of objects.,P,P,0,38
+4.A.1.a.2.I01,Monitor equipment operation.,P,R,1,39
+4.A.1.b.2.I10,Inspect characteristics or conditions of materials or products.,P,P,0,40
+4.A.1.a.1.I09,"Research organizational behavior, processes, or performance.",R,R,0,41
+4.A.2.b.2.I11,Design structures or facilities.,C,C,0,42
+4.A.2.a.2.I01,Evaluate the quality or accuracy of data.,R,R,0,43
+4.A.1.a.1.I01,Study details of artistic productions.,R,R,0,44
+4.A.4.a.3.I01,Present information in legal proceedings.,S,S,0,45
+4.A.2.b.2.I10,Develop health assessment methods or programs.,C,C,0,46
+4.A.2.b.2.I09,Develop financial or business plans.,C,C,0,47
+4.A.4.a.8.I03,Respond to customer problems or inquiries.,R,S,1,48
+4.A.3.a.1.I02,Protect people or property from threats such as fires or flooding.,P,P,0,49
+4.A.1.a.1.I11,Gather information for news stories.,R,R,0,50
+4.A.4.c.3.I06,Prescribe medical treatments or devices.,J,J,0,51
+4.A.4.a.6.I01,Advocate for individual or community needs.,S,S,0,52
+4.A.2.b.4.I01,"Develop organizational policies, systems, or processes.",C,C,0,53
+4.A.2.a.3.I03,"Examine financial activities, operations, or systems.",J,R,1,54
+4.A.1.a.2.I11,Monitor operations to ensure compliance with regulations or standards.,J,R,1,55
+4.A.3.a.2.I32,"Set up classrooms, facilities, educational materials, or equipment.",P,P,0,56
+4.A.1.a.1.I22,Investigate organizational or operational problems.,R,R,0,57
+4.A.4.b.4.I12,"Direct organizational operations, activities, or procedures.",S,J,1,58
+4.A.3.a.2.I04,Assemble equipment or components.,P,P,0,59
+4.A.2.b.2.I26,Develop scientific or mathematical theories or models.,C,C,0,60

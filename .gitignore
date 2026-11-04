@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+output/logs/
+# created by code/00_get_data.py
+data_raw/aioe/
+data_raw/dn/
+data_raw/onet/db_31_0_csv/
+data_raw/bls/oesm19/
+data_raw/bls/oesm20/
+data_raw/bls/oesm21/
+data_raw/bls/oesm22/
+data_raw/bls/oesm23/
+data_raw/bls/oesm24/
+data_raw/bls/oesm25/
+data_raw/openalex/*_rerun.json
+# returned workbooks are kept by the author; their codes are in output/validation/returned/*.csv
+output/validation/returned/*.xlsx

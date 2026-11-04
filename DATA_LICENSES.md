@@ -1,0 +1,17 @@
+# Data licenses and attribution
+
+The code in this repository is MIT-licensed. The data in `data_raw/` keep the licenses of their sources, listed here with the attribution each license asks for.
+
+## Redistributed in this repository
+
+- `data_raw/gpts/` (files from `data/` and `LICENSE`): Eloundou, T., Manning, S., Mishkin, P., and Rock, D. (2024). GPTs are GPTs: Labor market impact potential of LLMs. Science 384(6702), 1306 to 1308. Data from https://github.com/openai/GPTs-are-GPTs, MIT License, copyright 2024 OpenAI. The license text is in `data_raw/gpts/LICENSE`.
+- `data_raw/msft/`: Tomlinson, K., Jaffe, S., Wang, W., Counts, S., and Suri, S. Working with AI: Measuring the applicability of generative AI to occupations. Data from https://github.com/microsoft/working-with-ai, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). License and notice files are in `data_raw/msft/`. Only the five files the pipeline reads are included; they are unmodified.
+- `data_raw/aei/`: Anthropic Economic Index, https://huggingface.co/datasets/Anthropic/EconomicIndex (dataset revision 4e5f69f). The dataset README states that the data are released under CC-BY and the code under the MIT License. Files are unmodified and renamed with an `aei_` prefix: `labor_market_impacts/job_exposure.csv` (Massenkoff, M. and McCrory, P. (2026), Labor market impacts of AI: A new measure and early evidence), `labor_market_impacts/task_penetration.csv`, `release_2025_03_27/automation_vs_augmentation_by_task.csv`, `release_2025_03_27/task_pct_v2.csv`, and `robot_exposure/robot_exposure_occupations.csv` (What work can robots do?, Anthropic 2026; ratings by Claude Opus 5). The automation and augmentation files belong to the release documented in Handa et al. (2025), Which economic tasks are performed with AI? Evidence from millions of Claude conversations, arXiv:2503.04761.
+- `data_raw/onet/onet_db_31_0_csv.zip`: O\*NET 31.0 Database, U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), https://www.onetcenter.org/database.html, licensed under CC BY 4.0. O\*NET is a trademark of USDOL/ETA. The file is unmodified.
+- `data_raw/bls/`: U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics national files (May 2019 to May 2025), Current Population Survey Table 11b (annual averages, 2019 to 2025), the 2010 to 2018 SOC crosswalk, and the OEWS 2019 hybrid structure. Public domain (U.S. government works).
+- `data_raw/openalex/`: record metadata from OpenAlex (https://openalex.org), CC0.
+
+## Fetched at run time, not redistributed
+
+- AIOE and language-modeling AIOE: Felten, E., Raj, M., and Seamans, R. (2021), Occupational, industry, and geographic exposure to artificial intelligence, Strategic Management Journal 42(12), 2195 to 2217; and Felten, Raj, and Seamans (2023), How will language modelers like ChatGPT affect occupations and industries? The repository https://github.com/AIOE-Data/AIOE has no license file, so the two spreadsheets are downloaded by `code/00_get_data.py` at commit adca5fc2cd0e9a659ff05278b7fa7a53f4f324c1.
+- Teleworkability: Dingel, J. I. and Neiman, B. (2020), How many jobs can be done at home? Journal of Public Economics 189, 104235. The repository https://github.com/jdingel/DingelNeiman-workathome is GPL-3.0, so `onet_teleworkable_blscodes.csv` is downloaded by `code/00_get_data.py` at commit 3ebab4f646ed45b01162ecd7794f00a518932c53.

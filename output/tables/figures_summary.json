@@ -1,0 +1,134 @@
+{
+  "exposure_fig_n_occupations": 772,
+  "spearman_occupation_level": {
+    "beta_human": {
+      "beta_human": 1.0,
+      "automation": 0.892,
+      "copilot_applic": 0.76
+    },
+    "automation": {
+      "beta_human": 0.892,
+      "automation": 1.0,
+      "copilot_applic": 0.722
+    },
+    "copilot_applic": {
+      "beta_human": 0.76,
+      "automation": 0.722,
+      "copilot_applic": 1.0
+    }
+  },
+  "spearman_group_level": {
+    "beta_human": {
+      "beta_human": 1.0,
+      "automation": 0.965,
+      "copilot_applic": 0.798
+    },
+    "automation": {
+      "beta_human": 0.965,
+      "automation": 1.0,
+      "copilot_applic": 0.814
+    },
+    "copilot_applic": {
+      "beta_human": 0.798,
+      "automation": 0.814,
+      "copilot_applic": 1.0
+    }
+  },
+  "kendall_W_groups": 0.906,
+  "activity_usage": {
+    "work_share": {
+      "P": 0.3455,
+      "S": 0.1327,
+      "C": 0.0519,
+      "J": 0.0936,
+      "R": 0.3763
+    },
+    "conv_user": {
+      "P": 0.048,
+      "S": 0.1131,
+      "C": 0.0748,
+      "J": 0.0206,
+      "R": 0.7434
+    },
+    "conv_ai": {
+      "P": 0.1226,
+      "S": 0.2629,
+      "C": 0.0434,
+      "J": 0.0141,
+      "R": 0.557
+    },
+    "completion_user": {
+      "P": 0.8749,
+      "S": 0.8769,
+      "C": 0.6144,
+      "J": 0.8904,
+      "R": 0.88
+    },
+    "ratio_user": {
+      "P": 0.1391,
+      "S": 0.8523,
+      "C": 1.4422,
+      "J": 0.2201,
+      "R": 1.9754
+    },
+    "completion_ai": {
+      "P": 0.825,
+      "S": 0.8424,
+      "C": 0.6609,
+      "J": 0.8999,
+      "R": 0.8771
+    },
+    "ratio_ai": {
+      "P": 0.355,
+      "S": 1.9806,
+      "C": 0.8362,
+      "J": 0.1506,
+      "R": 1.4801
+    },
+    "ratio_user_without_inquiries": {
+      "S": 0.2162
+    },
+    "conv_user_inquiries_item": {
+      "S": 0.0879
+    },
+    "ratio_ai_without_inquiries": {
+      "S": 0.9118
+    },
+    "conv_ai_inquiries_item": {
+      "S": 0.1565
+    },
+    "work_share_inquiries_item": {
+      "S": 0.0161
+    }
+  },
+  "cross_source_validation": {
+    "weights_from_beta": {
+      "P": 0.6534602678838156,
+      "S": 0.39176423990108666,
+      "C": 0.009319442650469906,
+      "J": 0.23797492325706676
+    },
+    "copilot_applic": {
+      "rho_R_index": -0.7437160726041474,
+      "rho_nonroutine": -0.6826852984232548,
+      "rho_P_only": -0.7245822824377758
+    },
+    "copilot_applic_ai": {
+      "rho_R_index": -0.8102898613943448,
+      "rho_nonroutine": -0.7056886028104145,
+      "rho_P_only": -0.8235297201345635
+    },
+    "copilot_applic_user": {
+      "rho_R_index": -0.6632015590367055,
+      "rho_nonroutine": -0.6301453170989457,
+      "rho_P_only": -0.6289359959311579
+    },
+    "copilot_on_index_and_nonroutine": {
+      "b_index": -3.4202937802395947,
+      "p_index": 1.6668493117850163e-06,
+      "b_nonroutine": -0.44634961482317664,
+      "p_nonroutine": 0.379363704927264,
+      "n": 767
+    }
+  }
+}

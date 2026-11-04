@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the paper and the package."
+title: "Replication package for: Which Work Resists Generative AI? Estimating Task-Based Resilience from Exposure, Usage, and Employment Data"
+type: software
+authors:
+  - family-names: Leon
+    given-names: Maikel
+    affiliation: "University of Miami Business School, Department of Business Technology"
+version: 1.0.0
+date-released: 2026-11-04
+license: MIT
+repository-code: "https://github.com/maikelleon/genai-work-resilience"
+keywords:
+  - generative AI
+  - labor markets
+  - occupational exposure
+  - task-based approach
+  - O*NET

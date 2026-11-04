@@ -1,0 +1,649 @@
+cps_title,soc,score,how,soc_title
+Chief executives,11-1011,100.0,exact,Chief Executives
+General and operations managers,11-1021,100.0,exact,General and Operations Managers
+Legislators,11-1031,100.0,exact,Legislators
+Advertising and promotions managers,11-2011,100.0,exact,Advertising and Promotions Managers
+Marketing managers,11-2021,100.0,exact,Marketing Managers
+Sales managers,11-2022,100.0,exact,Sales Managers
+Public relations and fundraising managers,11-2032,100.0,broad group,Public Relations Managers
+Public relations and fundraising managers,11-2033,100.0,broad group,Fundraising Managers
+Administrative services managers,11-3012,100.0,exact,Administrative Services Managers
+Facilities managers,11-3013,100.0,exact,Facilities Managers
+Computer and information systems managers,11-3021,100.0,exact,Computer and Information Systems Managers
+Financial managers,11-3031,100.0,exact,Financial Managers
+Compensation and benefits managers,11-3111,100.0,exact,Compensation and Benefits Managers
+Human resources managers,11-3121,100.0,exact,Human Resources Managers
+Training and development managers,11-3131,100.0,exact,Training and Development Managers
+Industrial production managers,11-3051,100.0,exact,Industrial Production Managers
+Purchasing managers,11-3061,100.0,exact,Purchasing Managers
+"Transportation, storage, and distribution managers",11-3071,100.0,exact,"Transportation, Storage, and Distribution Managers"
+"Farmers, ranchers, and other agricultural managers",11-9013,100.0,exact,"Farmers, Ranchers, and Other Agricultural Managers"
+Construction managers,11-9021,100.0,exact,Construction Managers
+Education and childcare administrators,11-9031,100.0,broad group,"Education and Childcare Administrators, Preschool and Daycare"
+Education and childcare administrators,11-9032,100.0,broad group,"Education Administrators, Kindergarten through Secondary"
+Education and childcare administrators,11-9033,100.0,broad group,"Education Administrators, Postsecondary"
+Architectural and engineering managers,11-9041,100.0,exact,Architectural and Engineering Managers
+Food service managers,11-9051,100.0,exact,Food Service Managers
+Funeral home managers,11-9171,100.0,exact,Funeral Home Managers
+Entertainment and recreation managers,11-9071,100.0,broad group,Gambling Managers
+Entertainment and recreation managers,11-9072,100.0,broad group,"Entertainment and Recreation Managers, Except Gambling"
+Lodging managers,11-9081,100.0,exact,Lodging Managers
+Medical and health services managers,11-9111,100.0,exact,Medical and Health Services Managers
+Natural sciences managers,11-9121,100.0,exact,Natural Sciences Managers
+Postmasters and mail superintendents,11-9131,100.0,exact,Postmasters and Mail Superintendents
+"Property, real estate, and community association managers",11-9141,100.0,exact,"Property, Real Estate, and Community Association Managers"
+Social and community service managers,11-9151,100.0,exact,Social and Community Service Managers
+Emergency management directors,11-9161,100.0,exact,Emergency Management Directors
+"Personal service managers, all other",11-9179,100.0,exact,"Personal Service Managers, All Other"
+"Managers, all other",11-9199,100.0,exact,"Managers, All Other"
+"Agents and business managers of artists, performers, and athletes",13-1011,100.0,exact,"Agents and Business Managers of Artists, Performers, and Athletes"
+"Claims adjusters, appraisers, examiners, and investigators",13-1031,100.0,broad group,"Claims Adjusters, Examiners, and Investigators"
+"Claims adjusters, appraisers, examiners, and investigators",13-1032,100.0,broad group,"Insurance Appraisers, Auto Damage"
+Compliance officers,13-1041,100.0,exact,Compliance Officers
+Cost estimators,13-1051,100.0,exact,Cost Estimators
+Human resources workers,13-1071,100.0,broad group,Human Resources Specialists
+Human resources workers,13-1074,100.0,broad group,Farm Labor Contractors
+Human resources workers,13-1075,100.0,broad group,Labor Relations Specialists
+"Compensation, benefits, and job analysis specialists",13-1141,100.0,exact,"Compensation, Benefits, and Job Analysis Specialists"
+Training and development specialists,13-1151,100.0,exact,Training and Development Specialists
+Logisticians,13-1081,100.0,exact,Logisticians
+Project management specialists,13-1082,100.0,exact,Project Management Specialists
+Management analysts,13-1111,100.0,exact,Management Analysts
+"Meeting, convention, and event planners",13-1121,100.0,exact,"Meeting, Convention, and Event Planners"
+Fundraisers,13-1131,100.0,exact,Fundraisers
+Market research analysts and marketing specialists,13-1161,100.0,exact,Market Research Analysts and Marketing Specialists
+"Business operations specialists, all other",13-1199,100.0,exact,"Business Operations Specialists, All Other"
+Accountants and auditors,13-2011,100.0,exact,Accountants and Auditors
+Property appraisers and assessors,13-2020,100.0,exact,Property Appraisers and Assessors
+Budget analysts,13-2031,100.0,exact,Budget Analysts
+Credit analysts,13-2041,100.0,exact,Credit Analysts
+Financial and investment analysts,13-2051,100.0,exact,Financial and Investment Analysts
+Personal financial advisors,13-2052,100.0,exact,Personal Financial Advisors
+Insurance underwriters,13-2053,100.0,exact,Insurance Underwriters
+Financial examiners,13-2061,100.0,exact,Financial Examiners
+Credit counselors and loan officers,13-2071,100.0,broad group,Credit Counselors
+Credit counselors and loan officers,13-2072,100.0,broad group,Loan Officers
+"Tax examiners and collectors, and revenue agents",13-2081,100.0,exact,"Tax Examiners and Collectors, and Revenue Agents"
+Tax preparers,13-2082,100.0,exact,Tax Preparers
+Other financial specialists,13-2099,100.0,other -> all other,"Financial Specialists, All Other"
+Computer and information research scientists,15-1221,100.0,exact,Computer and Information Research Scientists
+Computer systems analysts,15-1211,100.0,exact,Computer Systems Analysts
+Information security analysts,15-1212,100.0,exact,Information Security Analysts
+Computer programmers,15-1251,100.0,exact,Computer Programmers
+Software developers,15-1252,100.0,exact,Software Developers
+Software quality assurance analysts and testers,15-1253,100.0,exact,Software Quality Assurance Analysts and Testers
+Web developers,15-1254,100.0,exact,Web Developers
+Web and digital interface designers,15-1255,100.0,exact,Web and Digital Interface Designers
+Computer support specialists,15-1231,100.0,broad group,Computer Network Support Specialists
+Computer support specialists,15-1232,100.0,broad group,Computer User Support Specialists
+Network and computer systems administrators,15-1244,100.0,exact,Network and Computer Systems Administrators
+Computer network architects,15-1241,100.0,exact,Computer Network Architects
+"Computer occupations, all other",15-1299,100.0,exact,"Computer Occupations, All Other"
+Actuaries,15-2011,100.0,exact,Actuaries
+Mathematicians,15-2021,100.0,exact,Mathematicians
+Operations research analysts,15-2031,100.0,exact,Operations Research Analysts
+Statisticians,15-2041,100.0,exact,Statisticians
+"Architects, except landscape and naval",17-1011,100.0,exact,"Architects, Except Landscape and Naval"
+Landscape architects,17-1012,100.0,exact,Landscape Architects
+"Surveyors, cartographers, and photogrammetrists",17-1021,100.0,broad group,Cartographers and Photogrammetrists
+"Surveyors, cartographers, and photogrammetrists",17-1022,100.0,broad group,Surveyors
+Aerospace engineers,17-2011,100.0,exact,Aerospace Engineers
+Agricultural engineers,17-2021,100.0,exact,Agricultural Engineers
+Bioengineers and biomedical engineers,17-2031,100.0,exact,Bioengineers and Biomedical Engineers
+Chemical engineers,17-2041,100.0,exact,Chemical Engineers
+Civil engineers,17-2051,100.0,exact,Civil Engineers
+Computer hardware engineers,17-2061,100.0,exact,Computer Hardware Engineers
+Electrical and electronics engineers,17-2071,100.0,broad group,Electrical Engineers
+Electrical and electronics engineers,17-2072,100.0,broad group,"Electronics Engineers, Except Computer"
+Environmental engineers,17-2081,100.0,exact,Environmental Engineers
+"Industrial engineers, including health and safety",17-2111,100.0,broad group,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors"
+"Industrial engineers, including health and safety",17-2112,100.0,broad group,Industrial Engineers
+Marine engineers and naval architects,17-2121,100.0,exact,Marine Engineers and Naval Architects
+Materials engineers,17-2131,100.0,exact,Materials Engineers
+Mechanical engineers,17-2141,100.0,exact,Mechanical Engineers
+"Mining and geological engineers, including mining safety engineers",17-2151,100.0,exact,"Mining and Geological Engineers, Including Mining Safety Engineers"
+Nuclear engineers,17-2161,100.0,exact,Nuclear Engineers
+Petroleum engineers,17-2171,100.0,exact,Petroleum Engineers
+"Engineers, all other",17-2199,100.0,exact,"Engineers, All Other"
+Architectural and civil drafters,17-3011,100.0,exact,Architectural and Civil Drafters
+Electrical and electronic engineering technologists and technicians,17-3023,100.0,exact,Electrical and Electronic Engineering Technologists and Technicians
+"Other engineering technologists and technicians, except drafters",17-3029,100.0,other -> all other,"Engineering Technologists and Technicians, Except Drafters, All Other"
+Surveying and mapping technicians,17-3031,100.0,exact,Surveying and Mapping Technicians
+Agricultural and food scientists,19-1011,100.0,broad group,Animal Scientists
+Agricultural and food scientists,19-1012,100.0,broad group,Food Scientists and Technologists
+Agricultural and food scientists,19-1013,100.0,broad group,Soil and Plant Scientists
+Biological scientists,19-1021,100.0,broad group,Biochemists and Biophysicists
+Biological scientists,19-1022,100.0,broad group,Microbiologists
+Biological scientists,19-1023,100.0,broad group,Zoologists and Wildlife Biologists
+Biological scientists,19-1029,100.0,broad group,"Biological Scientists, All Other"
+Conservation scientists and foresters,19-1031,100.0,broad group,Conservation Scientists
+Conservation scientists and foresters,19-1032,100.0,broad group,Foresters
+Medical scientists,19-1041,100.0,broad group,Epidemiologists
+Medical scientists,19-1042,100.0,broad group,"Medical Scientists, Except Epidemiologists"
+Astronomers and physicists,19-2011,100.0,broad group,Astronomers
+Astronomers and physicists,19-2012,100.0,broad group,Physicists
+Atmospheric and space scientists,19-2021,100.0,exact,Atmospheric and Space Scientists
+Chemists and materials scientists,19-2031,100.0,broad group,Chemists
+Chemists and materials scientists,19-2032,100.0,broad group,Materials Scientists
+"Environmental scientists and specialists, including health",19-2041,100.0,exact,"Environmental Scientists and Specialists, Including Health"
+"Geoscientists and hydrologists, except geographers",19-2042,100.0,exact,"Geoscientists, Except Hydrologists and Geographers"
+"Physical scientists, all other",19-2099,100.0,exact,"Physical Scientists, All Other"
+Economists,19-3011,100.0,exact,Economists
+Survey researchers,19-3022,100.0,exact,Survey Researchers
+Clinical and counseling psychologists,19-3033,100.0,exact,Clinical and Counseling Psychologists
+School psychologists,19-3034,100.0,exact,School Psychologists
+Other psychologists,19-3039,100.0,other -> all other,"Psychologists, All Other"
+Sociologists,19-3041,100.0,exact,Sociologists
+Urban and regional planners,19-3051,100.0,exact,Urban and Regional Planners
+Miscellaneous social scientists and related workers,19-3091,100.0,broad group,Anthropologists and Archeologists
+Miscellaneous social scientists and related workers,19-3092,100.0,broad group,Geographers
+Miscellaneous social scientists and related workers,19-3093,100.0,broad group,Historians
+Miscellaneous social scientists and related workers,19-3094,100.0,broad group,Political Scientists
+Miscellaneous social scientists and related workers,19-3099,100.0,broad group,"Social Scientists and Related Workers, All Other"
+Agricultural and food science technicians,19-4012,100.0,broad group,Agricultural Technicians
+Agricultural and food science technicians,19-4013,100.0,broad group,Food Science Technicians
+Biological technicians,19-4021,100.0,exact,Biological Technicians
+Chemical technicians,19-4031,100.0,exact,Chemical Technicians
+Environmental science and geoscience technicians,19-4042,100.0,broad group,"Environmental Science and Protection Technicians, Including Health"
+Environmental science and geoscience technicians,19-4043,100.0,broad group,"Geological Technicians, Except Hydrologic Technicians"
+Environmental science and geoscience technicians,19-4044,100.0,broad group,Hydrologic Technicians
+Nuclear technicians,19-4051,100.0,exact,Nuclear Technicians
+Social science research assistants,19-4061,100.0,exact,Social Science Research Assistants
+"Other life, physical, and social science technicians",19-4099,100.0,other -> all other,"Life, Physical, and Social Science Technicians, All Other"
+Occupational health and safety specialists and technicians,19-5011,100.0,broad group,Occupational Health and Safety Specialists
+Occupational health and safety specialists and technicians,19-5012,100.0,broad group,Occupational Health and Safety Technicians
+"Educational, guidance, and career counselors and advisors",21-1012,100.0,exact,"Educational, Guidance, and Career Counselors and Advisors"
+Marriage and family therapists,21-1013,100.0,exact,Marriage and Family Therapists
+Rehabilitation counselors,21-1015,100.0,exact,Rehabilitation Counselors
+"Child, family, and school social workers",21-1021,100.0,exact,"Child, Family, and School Social Workers"
+Healthcare social workers,21-1022,100.0,exact,Healthcare Social Workers
+Mental health and substance abuse social workers,21-1023,100.0,exact,Mental Health and Substance Abuse Social Workers
+Probation officers and correctional treatment specialists,21-1092,100.0,exact,Probation Officers and Correctional Treatment Specialists
+Social and human service assistants,21-1093,100.0,exact,Social and Human Service Assistants
+Clergy,21-2011,100.0,exact,Clergy
+"Directors, religious activities and education",21-2021,100.0,exact,"Directors, Religious Activities and Education"
+Lawyers,23-1011,100.0,exact,Lawyers
+Judicial law clerks,23-1012,100.0,exact,Judicial Law Clerks
+"Judges, magistrates, and other judicial workers",23-1021,100.0,broad group,"Administrative Law Judges, Adjudicators, and Hearing Officers"
+"Judges, magistrates, and other judicial workers",23-1022,100.0,broad group,"Arbitrators, Mediators, and Conciliators"
+"Judges, magistrates, and other judicial workers",23-1023,100.0,broad group,"Judges, Magistrate Judges, and Magistrates"
+Paralegals and legal assistants,23-2011,100.0,exact,Paralegals and Legal Assistants
+"Title examiners, abstractors, and searchers",23-2093,100.0,exact,"Title Examiners, Abstractors, and Searchers"
+Preschool and kindergarten teachers,25-2011,100.0,broad group,"Preschool Teachers, Except Special Education"
+Preschool and kindergarten teachers,25-2012,100.0,broad group,"Kindergarten Teachers, Except Special Education"
+Elementary and middle school teachers,25-2021,100.0,broad group,"Elementary School Teachers, Except Special Education"
+Elementary and middle school teachers,25-2022,100.0,broad group,"Middle School Teachers, Except Special and Career/Technical Education"
+Elementary and middle school teachers,25-2023,100.0,broad group,"Career/Technical Education Teachers, Middle School"
+Secondary school teachers,25-2031,100.0,broad group,"Secondary School Teachers, Except Special and Career/Technical Education"
+Secondary school teachers,25-2032,100.0,broad group,"Career/Technical Education Teachers, Secondary School"
+Special education teachers,25-2051,100.0,broad group,"Special Education Teachers, Preschool"
+Special education teachers,25-2052,100.0,broad group,"Special Education Teachers, Kindergarten and Elementary School"
+Special education teachers,25-2057,100.0,broad group,"Special Education Teachers, Middle School"
+Special education teachers,25-2058,100.0,broad group,"Special Education Teachers, Secondary School"
+Special education teachers,25-2059,100.0,broad group,"Special Education Teachers, All Other"
+Tutors,25-3041,100.0,exact,Tutors
+"Archivists, curators, and museum technicians",25-4011,100.0,broad group,Archivists
+"Archivists, curators, and museum technicians",25-4012,100.0,broad group,Curators
+"Archivists, curators, and museum technicians",25-4013,100.0,broad group,Museum Technicians and Conservators
+Librarians and media collections specialists,25-4022,100.0,exact,Librarians and Media Collections Specialists
+Library technicians,25-4031,100.0,exact,Library Technicians
+Teaching assistants,25-9044,100.0,broad group,"Teaching Assistants, Postsecondary"
+Teaching assistants,25-9045,100.0,broad group,"Teaching Assistants, Except Postsecondary"
+Artists and related workers,27-1011,100.0,broad group,Art Directors
+Artists and related workers,27-1012,100.0,broad group,Craft Artists
+Artists and related workers,27-1013,100.0,broad group,"Fine Artists, Including Painters, Sculptors, and Illustrators"
+Artists and related workers,27-1014,100.0,broad group,Special Effects Artists and Animators
+Commercial and industrial designers,27-1021,100.0,exact,Commercial and Industrial Designers
+Fashion designers,27-1022,100.0,exact,Fashion Designers
+Floral designers,27-1023,100.0,exact,Floral Designers
+Graphic designers,27-1024,100.0,exact,Graphic Designers
+Interior designers,27-1025,100.0,exact,Interior Designers
+Merchandise displayers and window trimmers,27-1026,100.0,exact,Merchandise Displayers and Window Trimmers
+Actors,27-2011,100.0,exact,Actors
+Producers and directors,27-2012,100.0,exact,Producers and Directors
+Athletes and sports competitors,27-2021,100.0,exact,Athletes and Sports Competitors
+Coaches and scouts,27-2022,100.0,exact,Coaches and Scouts
+"Umpires, referees, and other sports officials",27-2023,100.0,exact,"Umpires, Referees, and Other Sports Officials"
+Dancers and choreographers,27-2031,100.0,broad group,Dancers
+Dancers and choreographers,27-2032,100.0,broad group,Choreographers
+Music directors and composers,27-2041,100.0,exact,Music Directors and Composers
+Musicians and singers,27-2042,100.0,exact,Musicians and Singers
+"Disc jockeys, except radio",27-2091,100.0,exact,"Disc Jockeys, Except Radio"
+Broadcast announcers and radio disc jockeys,27-3011,100.0,exact,Broadcast Announcers and Radio Disc Jockeys
+"News analysts, reporters, and journalists",27-3023,100.0,exact,"News Analysts, Reporters, and Journalists"
+Public relations specialists,27-3031,100.0,exact,Public Relations Specialists
+Editors,27-3041,100.0,exact,Editors
+Technical writers,27-3042,100.0,exact,Technical Writers
+Writers and authors,27-3043,100.0,exact,Writers and Authors
+Interpreters and translators,27-3091,100.0,exact,Interpreters and Translators
+Court reporters and simultaneous captioners,27-3092,100.0,exact,Court Reporters and Simultaneous Captioners
+"Broadcast, sound, and lighting technicians",27-4011,100.0,broad group,Audio and Video Technicians
+"Broadcast, sound, and lighting technicians",27-4012,100.0,broad group,Broadcast Technicians
+"Broadcast, sound, and lighting technicians",27-4014,100.0,broad group,Sound Engineering Technicians
+"Broadcast, sound, and lighting technicians",27-4015,100.0,broad group,Lighting Technicians
+Photographers,27-4021,100.0,exact,Photographers
+"Television, video, and film camera operators and editors",27-4031,100.0,broad group,"Camera Operators, Television, Video, and Film"
+"Television, video, and film camera operators and editors",27-4032,100.0,broad group,Film and Video Editors
+Chiropractors,29-1011,100.0,exact,Chiropractors
+Dentists,29-1021,100.0,broad group,"Dentists, General"
+Dentists,29-1022,100.0,broad group,Oral and Maxillofacial Surgeons
+Dentists,29-1023,100.0,broad group,Orthodontists
+Dentists,29-1024,100.0,broad group,Prosthodontists
+Dietitians and nutritionists,29-1031,100.0,exact,Dietitians and Nutritionists
+Optometrists,29-1041,100.0,exact,Optometrists
+Pharmacists,29-1051,100.0,exact,Pharmacists
+Emergency medicine physicians,29-1214,100.0,exact,Emergency Medicine Physicians
+Radiologists,29-1224,100.0,exact,Radiologists
+Other physicians,29-1229,100.0,other -> all other,"Physicians, All Other"
+Surgeons,29-1241,100.0,broad group,"Ophthalmologists, Except Pediatric"
+Surgeons,29-1242,100.0,broad group,"Orthopedic Surgeons, Except Pediatric"
+Surgeons,29-1243,100.0,broad group,Pediatric Surgeons
+Physician assistants,29-1071,100.0,exact,Physician Assistants
+Podiatrists,29-1081,100.0,exact,Podiatrists
+Audiologists,29-1181,100.0,exact,Audiologists
+Occupational therapists,29-1122,100.0,exact,Occupational Therapists
+Physical therapists,29-1123,100.0,exact,Physical Therapists
+Radiation therapists,29-1124,100.0,exact,Radiation Therapists
+Recreational therapists,29-1125,100.0,exact,Recreational Therapists
+Respiratory therapists,29-1126,100.0,exact,Respiratory Therapists
+Speech-language pathologists,29-1127,100.0,exact,Speech-Language Pathologists
+Exercise physiologists,29-1128,100.0,exact,Exercise Physiologists
+"Therapists, all other",29-1129,100.0,exact,"Therapists, All Other"
+Veterinarians,29-1131,100.0,exact,Veterinarians
+Registered nurses,29-1141,100.0,exact,Registered Nurses
+Nurse anesthetists,29-1151,100.0,exact,Nurse Anesthetists
+Nurse midwives,29-1161,100.0,exact,Nurse Midwives
+Nurse practitioners,29-1171,100.0,exact,Nurse Practitioners
+Acupuncturists,29-1291,100.0,exact,Acupuncturists
+"Healthcare diagnosing or treating practitioners, all other",29-1299,100.0,exact,"Healthcare Diagnosing or Treating Practitioners, All Other"
+Clinical laboratory technologists and technicians,29-2010,100.0,exact,Clinical Laboratory Technologists and Technicians
+Dental hygienists,29-1292,100.0,exact,Dental Hygienists
+Cardiovascular technologists and technicians,29-2031,100.0,exact,Cardiovascular Technologists and Technicians
+Diagnostic medical sonographers,29-2032,100.0,exact,Diagnostic Medical Sonographers
+Radiologic technologists and technicians,29-2034,100.0,exact,Radiologic Technologists and Technicians
+Magnetic resonance imaging technologists,29-2035,100.0,exact,Magnetic Resonance Imaging Technologists
+Emergency medical technicians,29-2042,100.0,exact,Emergency Medical Technicians
+Paramedics,29-2043,100.0,exact,Paramedics
+Pharmacy technicians,29-2052,100.0,exact,Pharmacy Technicians
+Psychiatric technicians,29-2053,100.0,exact,Psychiatric Technicians
+Surgical technologists,29-2055,100.0,exact,Surgical Technologists
+Veterinary technologists and technicians,29-2056,100.0,exact,Veterinary Technologists and Technicians
+Licensed practical and licensed vocational nurses,29-2061,100.0,exact,Licensed Practical and Licensed Vocational Nurses
+Medical records specialists,29-2072,100.0,exact,Medical Records Specialists
+"Opticians, dispensing",29-2081,100.0,exact,"Opticians, Dispensing"
+Miscellaneous health technologists and technicians,29-2091,100.0,broad group,Orthotists and Prosthetists
+Miscellaneous health technologists and technicians,29-2092,100.0,broad group,Hearing Aid Specialists
+Miscellaneous health technologists and technicians,29-2099,100.0,broad group,"Health Technologists and Technicians, All Other"
+Nursing assistants,31-1131,100.0,exact,Nursing Assistants
+Occupational therapy assistants and aides,31-2011,100.0,broad group,Occupational Therapy Assistants
+Occupational therapy assistants and aides,31-2012,100.0,broad group,Occupational Therapy Aides
+Physical therapist assistants and aides,31-2021,100.0,broad group,Physical Therapist Assistants
+Physical therapist assistants and aides,31-2022,100.0,broad group,Physical Therapist Aides
+Massage therapists,31-9011,100.0,exact,Massage Therapists
+Dental assistants,31-9091,100.0,exact,Dental Assistants
+Medical assistants,31-9092,100.0,exact,Medical Assistants
+Medical transcriptionists,31-9094,100.0,exact,Medical Transcriptionists
+Pharmacy aides,31-9095,100.0,exact,Pharmacy Aides
+Veterinary assistants and laboratory animal caretakers,31-9096,100.0,exact,Veterinary Assistants and Laboratory Animal Caretakers
+Phlebotomists,31-9097,100.0,exact,Phlebotomists
+Other healthcare support workers,31-9099,100.0,other -> all other,"Healthcare Support Workers, All Other"
+First-line supervisors of correctional officers,33-1011,100.0,exact,First-Line Supervisors of Correctional Officers
+First-line supervisors of police and detectives,33-1012,100.0,exact,First-Line Supervisors of Police and Detectives
+First-line supervisors of firefighting and prevention workers,33-1021,100.0,exact,First-Line Supervisors of Firefighting and Prevention Workers
+First-line supervisors of security workers,33-1091,100.0,exact,First-Line Supervisors of Security Workers
+Firefighters,33-2011,100.0,exact,Firefighters
+Fire inspectors,33-2021,100.0,broad group,Fire Inspectors and Investigators
+Fire inspectors,33-2022,100.0,broad group,Forest Fire Inspectors and Prevention Specialists
+Bailiffs,33-3011,100.0,exact,Bailiffs
+Correctional officers and jailers,33-3012,100.0,exact,Correctional Officers and Jailers
+Detectives and criminal investigators,33-3021,100.0,exact,Detectives and Criminal Investigators
+Fish and game wardens,33-3031,100.0,exact,Fish and Game Wardens
+Parking enforcement workers,33-3041,100.0,exact,Parking Enforcement Workers
+Police officers,33-3051,100.0,broad group,Police and Sheriff's Patrol Officers
+Police officers,33-3052,100.0,broad group,Transit and Railroad Police
+Animal control workers,33-9011,100.0,exact,Animal Control Workers
+Private detectives and investigators,33-9021,100.0,exact,Private Detectives and Investigators
+Security guards and gambling surveillance officers,33-9031,100.0,broad group,Gambling Surveillance Officers and Gambling Investigators
+Security guards and gambling surveillance officers,33-9032,100.0,broad group,Security Guards
+Crossing guards and flaggers,33-9091,100.0,exact,Crossing Guards and Flaggers
+Transportation security screeners,33-9093,100.0,exact,Transportation Security Screeners
+School bus monitors,33-9094,100.0,exact,School Bus Monitors
+Other protective service workers,33-9099,100.0,other -> all other,"Protective Service Workers, All Other"
+Chefs and head cooks,35-1011,100.0,exact,Chefs and Head Cooks
+First-line supervisors of food preparation and serving workers,35-1012,100.0,exact,First-Line Supervisors of Food Preparation and Serving Workers
+Cooks,35-2011,100.0,broad group,"Cooks, Fast Food"
+Cooks,35-2012,100.0,broad group,"Cooks, Institution and Cafeteria"
+Cooks,35-2013,100.0,broad group,"Cooks, Private Household"
+Cooks,35-2014,100.0,broad group,"Cooks, Restaurant"
+Cooks,35-2015,100.0,broad group,"Cooks, Short Order"
+Food preparation workers,35-2021,100.0,exact,Food Preparation Workers
+Bartenders,35-3011,100.0,exact,Bartenders
+Fast food and counter workers,35-3023,100.0,exact,Fast Food and Counter Workers
+Waiters and waitresses,35-3031,100.0,exact,Waiters and Waitresses
+"Food servers, nonrestaurant",35-3041,100.0,exact,"Food Servers, Nonrestaurant"
+Dining room and cafeteria attendants and bartender helpers,35-9011,100.0,exact,Dining Room and Cafeteria Attendants and Bartender Helpers
+Dishwashers,35-9021,100.0,exact,Dishwashers
+"Hosts and hostesses, restaurant, lounge, and coffee shop",35-9031,100.0,exact,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop"
+First-line supervisors of housekeeping and janitorial workers,37-1011,100.0,exact,First-Line Supervisors of Housekeeping and Janitorial Workers
+"First-line supervisors of landscaping, lawn service, and groundskeeping workers",37-1012,100.0,exact,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers"
+Maids and housekeeping cleaners,37-2012,100.0,exact,Maids and Housekeeping Cleaners
+Pest control workers,37-2021,100.0,exact,Pest Control Workers
+Landscaping and groundskeeping workers,37-3011,100.0,exact,Landscaping and Groundskeeping Workers
+Tree trimmers and pruners,37-3013,100.0,exact,Tree Trimmers and Pruners
+Animal trainers,39-2011,100.0,exact,Animal Trainers
+Animal caretakers,39-2021,100.0,exact,Animal Caretakers
+Gambling services workers,39-3011,100.0,broad group,Gambling Dealers
+Gambling services workers,39-3012,100.0,broad group,Gambling and Sports Book Writers and Runners
+"Ushers, lobby attendants, and ticket takers",39-3031,100.0,exact,"Ushers, Lobby Attendants, and Ticket Takers"
+"Morticians, undertakers, and funeral arrangers",39-4031,100.0,exact,"Morticians, Undertakers, and Funeral Arrangers"
+Barbers,39-5011,100.0,exact,Barbers
+"Hairdressers, hairstylists, and cosmetologists",39-5012,100.0,exact,"Hairdressers, Hairstylists, and Cosmetologists"
+Manicurists and pedicurists,39-5092,100.0,exact,Manicurists and Pedicurists
+Skincare specialists,39-5094,100.0,exact,Skincare Specialists
+"Baggage porters, bellhops, and concierges",39-6011,100.0,broad group,Baggage Porters and Bellhops
+"Baggage porters, bellhops, and concierges",39-6012,100.0,broad group,Concierges
+Tour and travel guides,39-7010,100.0,exact,Tour and Travel Guides
+Childcare workers,39-9011,100.0,exact,Childcare Workers
+Exercise trainers and group fitness instructors,39-9031,100.0,exact,Exercise Trainers and Group Fitness Instructors
+Recreation workers,39-9032,100.0,exact,Recreation Workers
+Residential advisors,39-9041,100.0,exact,Residential Advisors
+First-line supervisors of retail sales workers,41-1011,100.0,exact,First-Line Supervisors of Retail Sales Workers
+First-line supervisors of non-retail sales workers,41-1012,100.0,exact,First-Line Supervisors of Non-Retail Sales Workers
+Cashiers,41-2011,100.0,exact,Cashiers
+Counter and rental clerks,41-2021,100.0,exact,Counter and Rental Clerks
+Parts salespersons,41-2022,100.0,exact,Parts Salespersons
+Retail salespersons,41-2031,100.0,exact,Retail Salespersons
+Advertising sales agents,41-3011,100.0,exact,Advertising Sales Agents
+Insurance sales agents,41-3021,100.0,exact,Insurance Sales Agents
+"Securities, commodities, and financial services sales agents",41-3031,100.0,exact,"Securities, Commodities, and Financial Services Sales Agents"
+Travel agents,41-3041,100.0,exact,Travel Agents
+"Sales representatives of services, except advertising, insurance, financial services, and travel",41-3091,100.0,exact,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel"
+"Sales representatives, wholesale and manufacturing",41-4011,100.0,broad group,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products"
+"Sales representatives, wholesale and manufacturing",41-4012,100.0,broad group,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+"Models, demonstrators, and product promoters",41-9011,100.0,broad group,Demonstrators and Product Promoters
+"Models, demonstrators, and product promoters",41-9012,100.0,broad group,Models
+Real estate brokers and sales agents,41-9021,100.0,broad group,Real Estate Brokers
+Real estate brokers and sales agents,41-9022,100.0,broad group,Real Estate Sales Agents
+Sales engineers,41-9031,100.0,exact,Sales Engineers
+Telemarketers,41-9041,100.0,exact,Telemarketers
+"Door-to-door sales workers, news and street vendors, and related workers",41-9091,100.0,exact,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+First-line supervisors of office and administrative support workers,43-1011,100.0,exact,First-Line Supervisors of Office and Administrative Support Workers
+"Switchboard operators, including answering service",43-2011,100.0,exact,"Switchboard Operators, Including Answering Service"
+Telephone operators,43-2021,100.0,exact,Telephone Operators
+Bill and account collectors,43-3011,100.0,exact,Bill and Account Collectors
+Billing and posting clerks,43-3021,100.0,exact,Billing and Posting Clerks
+"Bookkeeping, accounting, and auditing clerks",43-3031,100.0,exact,"Bookkeeping, Accounting, and Auditing Clerks"
+Gambling cage workers,43-3041,100.0,exact,Gambling Cage Workers
+Payroll and timekeeping clerks,43-3051,100.0,exact,Payroll and Timekeeping Clerks
+Procurement clerks,43-3061,100.0,exact,Procurement Clerks
+Tellers,43-3071,100.0,exact,Tellers
+Brokerage clerks,43-4011,100.0,exact,Brokerage Clerks
+Correspondence clerks,43-4021,100.0,exact,Correspondence Clerks
+"Court, municipal, and license clerks",43-4031,100.0,exact,"Court, Municipal, and License Clerks"
+"Credit authorizers, checkers, and clerks",43-4041,100.0,exact,"Credit Authorizers, Checkers, and Clerks"
+Customer service representatives,43-4051,100.0,exact,Customer Service Representatives
+"Eligibility interviewers, government programs",43-4061,100.0,exact,"Eligibility Interviewers, Government Programs"
+File Clerks,43-4071,100.0,exact,File Clerks
+"Hotel, motel, and resort desk clerks",43-4081,100.0,exact,"Hotel, Motel, and Resort Desk Clerks"
+"Interviewers, except eligibility and loan",43-4111,100.0,exact,"Interviewers, Except Eligibility and Loan"
+"Library assistants, clerical",43-4121,100.0,exact,"Library Assistants, Clerical"
+Loan interviewers and clerks,43-4131,100.0,exact,Loan Interviewers and Clerks
+New accounts clerks,43-4141,100.0,exact,New Accounts Clerks
+Order clerks,43-4151,100.0,exact,Order Clerks
+"Human resources assistants, except payroll and timekeeping",43-4161,100.0,exact,"Human Resources Assistants, Except Payroll and Timekeeping"
+Receptionists and information clerks,43-4171,100.0,exact,Receptionists and Information Clerks
+Reservation and transportation ticket agents and travel clerks,43-4181,100.0,exact,Reservation and Transportation Ticket Agents and Travel Clerks
+Cargo and freight agents,43-5011,100.0,exact,Cargo and Freight Agents
+Couriers and messengers,43-5021,100.0,exact,Couriers and Messengers
+Public safety telecommunicators,43-5031,100.0,exact,Public Safety Telecommunicators
+"Dispatchers, except police, fire, and ambulance",43-5032,100.0,exact,"Dispatchers, Except Police, Fire, and Ambulance"
+"Meter readers, utilities",43-5041,100.0,exact,"Meter Readers, Utilities"
+Postal service clerks,43-5051,100.0,exact,Postal Service Clerks
+Postal service mail carriers,43-5052,100.0,exact,Postal Service Mail Carriers
+"Postal service mail sorters, processors, and processing machine operators",43-5053,100.0,exact,"Postal Service Mail Sorters, Processors, and Processing Machine Operators"
+"Production, planning, and expediting clerks",43-5061,100.0,exact,"Production, Planning, and Expediting Clerks"
+"Shipping, receiving, and inventory clerks",43-5071,100.0,exact,"Shipping, Receiving, and Inventory Clerks"
+"Weighers, measurers, checkers, and samplers, recordkeeping",43-5111,100.0,exact,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping"
+Executive secretaries and executive administrative assistants,43-6011,100.0,exact,Executive Secretaries and Executive Administrative Assistants
+Legal secretaries and administrative assistants,43-6012,100.0,exact,Legal Secretaries and Administrative Assistants
+Medical secretaries and administrative assistants,43-6013,100.0,exact,Medical Secretaries and Administrative Assistants
+"Secretaries and administrative assistants, except legal, medical, and executive",43-6014,100.0,exact,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+Data entry keyers,43-9021,100.0,exact,Data Entry Keyers
+Word processors and typists,43-9022,100.0,exact,Word Processors and Typists
+Desktop publishers,43-9031,100.0,exact,Desktop Publishers
+Insurance claims and policy processing clerks,43-9041,100.0,exact,Insurance Claims and Policy Processing Clerks
+"Mail clerks and mail machine operators, except postal service",43-9051,100.0,exact,"Mail Clerks and Mail Machine Operators, Except Postal Service"
+"Office clerks, general",43-9061,100.0,exact,"Office Clerks, General"
+"Office machine operators, except computer",43-9071,100.0,exact,"Office Machine Operators, Except Computer"
+Proofreaders and copy markers,43-9081,100.0,exact,Proofreaders and Copy Markers
+Statistical assistants,43-9111,100.0,exact,Statistical Assistants
+"First-line supervisors of farming, fishing, and forestry workers",45-1011,100.0,exact,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+Agricultural inspectors,45-2011,100.0,exact,Agricultural Inspectors
+Animal breeders,45-2021,100.0,exact,Animal Breeders
+"Graders and sorters, agricultural products",45-2041,100.0,exact,"Graders and Sorters, Agricultural Products"
+Miscellaneous agricultural workers,45-2091,100.0,broad group,Agricultural Equipment Operators
+Miscellaneous agricultural workers,45-2092,100.0,broad group,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+Miscellaneous agricultural workers,45-2093,100.0,broad group,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+Fishing and hunting workers,45-3031,100.0,exact,Fishing and hunting workers
+Forest and conservation workers,45-4011,100.0,exact,Forest and Conservation Workers
+Logging workers,45-4021,100.0,broad group,Fallers
+Logging workers,45-4022,100.0,broad group,Logging Equipment Operators
+Logging workers,45-4023,100.0,broad group,Log Graders and Scalers
+First-line supervisors of construction trades and extraction workers,47-1011,100.0,exact,First-Line Supervisors of Construction Trades and Extraction Workers
+Boilermakers,47-2011,100.0,exact,Boilermakers
+"Brickmasons, blockmasons, and stonemasons",47-2021,100.0,broad group,Brickmasons and Blockmasons
+"Brickmasons, blockmasons, and stonemasons",47-2022,100.0,broad group,Stonemasons
+Carpenters,47-2031,100.0,exact,Carpenters
+"Carpet, floor, and tile installers and finishers",47-2041,100.0,broad group,Carpet Installers
+"Carpet, floor, and tile installers and finishers",47-2042,100.0,broad group,"Floor Layers, Except Carpet, Wood, and Hard Tiles"
+"Carpet, floor, and tile installers and finishers",47-2043,100.0,broad group,Floor Sanders and Finishers
+"Carpet, floor, and tile installers and finishers",47-2044,100.0,broad group,Tile and Stone Setters
+"Cement masons, concrete finishers, and terrazzo workers",47-2051,100.0,broad group,Cement Masons and Concrete Finishers
+"Cement masons, concrete finishers, and terrazzo workers",47-2053,100.0,broad group,Terrazzo Workers and Finishers
+Construction laborers,47-2061,100.0,exact,Construction Laborers
+Construction equipment operators,47-2071,100.0,broad group,"Paving, Surfacing, and Tamping Equipment Operators"
+Construction equipment operators,47-2072,100.0,broad group,Pile Driver Operators
+Construction equipment operators,47-2073,100.0,broad group,Operating Engineers and Other Construction Equipment Operators
+"Drywall installers, ceiling tile installers, and tapers",47-2081,100.0,broad group,Drywall and Ceiling Tile Installers
+"Drywall installers, ceiling tile installers, and tapers",47-2082,100.0,broad group,Tapers
+Electricians,47-2111,100.0,exact,Electricians
+Glaziers,47-2121,100.0,exact,Glaziers
+Insulation workers,47-2131,100.0,broad group,"Insulation Workers, Floor, Ceiling, and Wall"
+Insulation workers,47-2132,100.0,broad group,"Insulation Workers, Mechanical"
+Painters and paperhangers,47-2141,100.0,broad group,"Painters, Construction and Maintenance"
+Painters and paperhangers,47-2142,100.0,broad group,Paperhangers
+Pipelayers,47-2151,100.0,exact,Pipelayers
+"Plumbers, pipefitters, and steamfitters",47-2152,100.0,exact,"Plumbers, Pipefitters, and Steamfitters"
+Plasterers and stucco masons,47-2161,100.0,exact,Plasterers and Stucco Masons
+Reinforcing iron and rebar workers,47-2171,100.0,exact,Reinforcing Iron and Rebar Workers
+Roofers,47-2181,100.0,exact,Roofers
+Sheet metal workers,47-2211,100.0,exact,Sheet Metal Workers
+Structural iron and steel workers,47-2221,100.0,exact,Structural Iron and Steel Workers
+Solar photovoltaic installers,47-2231,100.0,exact,Solar Photovoltaic Installers
+"Helpers, construction trades",47-3011,100.0,broad group,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters"
+"Helpers, construction trades",47-3012,100.0,broad group,Helpers--Carpenters
+"Helpers, construction trades",47-3013,100.0,broad group,Helpers--Electricians
+"Helpers, construction trades",47-3014,100.0,broad group,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons"
+"Helpers, construction trades",47-3015,100.0,broad group,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters"
+"Helpers, construction trades",47-3016,100.0,broad group,Helpers--Roofers
+Construction and building inspectors,47-4011,100.0,exact,Construction and Building Inspectors
+Elevator and escalator installers and repairers,47-4021,100.0,exact,Elevator and Escalator Installers and Repairers
+Fence erectors,47-4031,100.0,exact,Fence Erectors
+Hazardous materials removal workers,47-4041,100.0,exact,Hazardous Materials Removal Workers
+Highway maintenance workers,47-4051,100.0,exact,Highway Maintenance Workers
+Rail-track laying and maintenance equipment operators,47-4061,100.0,exact,Rail-Track Laying and Maintenance Equipment Operators
+Septic tank servicers and sewer pipe cleaners,47-4071,100.0,exact,Septic Tank Servicers and Sewer Pipe Cleaners
+Miscellaneous construction and related workers,47-4090,100.0,exact,Miscellaneous Construction and Related Workers
+"Derrick, rotary drill, and service unit operators, oil and gas",47-5011,100.0,broad group,"Derrick Operators, Oil and Gas"
+"Derrick, rotary drill, and service unit operators, oil and gas",47-5012,100.0,broad group,"Rotary Drill Operators, Oil and Gas"
+"Derrick, rotary drill, and service unit operators, oil and gas",47-5013,100.0,broad group,"Service Unit Operators, Oil and Gas"
+"Excavating and loading machine and dragline operators, surface mining",47-5022,100.0,exact,"Excavating and Loading Machine and Dragline Operators, Surface Mining"
+"Earth drillers, except oil and gas",47-5023,100.0,exact,"Earth Drillers, Except Oil and Gas"
+"Explosives workers, ordnance handling experts, and blasters",47-5032,100.0,exact,"Explosives Workers, Ordnance Handling Experts, and Blasters"
+Underground mining machine operators,47-5041,100.0,broad group,Continuous Mining Machine Operators
+Underground mining machine operators,47-5043,100.0,broad group,"Roof Bolters, Mining"
+Underground mining machine operators,47-5044,100.0,broad group,"Loading and Moving Machine Operators, Underground Mining"
+"Roustabouts, oil and gas",47-5071,100.0,exact,"Roustabouts, Oil and Gas"
+"First-line supervisors of mechanics, installers, and repairers",49-1011,100.0,exact,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+"Computer, automated teller, and office machine repairers",49-2011,100.0,exact,"Computer, Automated Teller, and Office Machine Repairers"
+Radio and telecommunications equipment installers and repairers,49-2021,100.0,broad group,"Radio, Cellular, and Tower Equipment Installers and Repairers"
+Radio and telecommunications equipment installers and repairers,49-2022,100.0,broad group,"Telecommunications Equipment Installers and Repairers, Except Line Installers"
+Avionics technicians,49-2091,100.0,exact,Avionics Technicians
+"Electric motor, power tool, and related repairers",49-2092,100.0,exact,"Electric Motor, Power Tool, and Related Repairers"
+"Electrical and electronics installers and repairers, transportation equipment",49-2093,100.0,exact,"Electrical and Electronics Installers and Repairers, Transportation Equipment"
+"Electronic equipment installers and repairers, motor vehicles",49-2096,100.0,exact,"Electronic Equipment Installers and Repairers, Motor Vehicles"
+Audiovisual equipment installers and repairers,49-2097,100.0,exact,Audiovisual Equipment Installers and Repairers
+Security and fire alarm systems installers,49-2098,100.0,exact,Security and Fire Alarm Systems Installers
+Aircraft mechanics and service technicians,49-3011,100.0,exact,Aircraft Mechanics and Service Technicians
+Automotive body and related repairers,49-3021,100.0,exact,Automotive Body and Related Repairers
+Automotive glass installers and repairers,49-3022,100.0,exact,Automotive Glass Installers and Repairers
+Automotive service technicians and mechanics,49-3023,100.0,exact,Automotive Service Technicians and Mechanics
+Bus and truck mechanics and diesel engine specialists,49-3031,100.0,exact,Bus and Truck Mechanics and Diesel Engine Specialists
+Heavy vehicle and mobile equipment service technicians and mechanics,49-3041,100.0,broad group,Farm Equipment Mechanics and Service Technicians
+Heavy vehicle and mobile equipment service technicians and mechanics,49-3042,100.0,broad group,"Mobile Heavy Equipment Mechanics, Except Engines"
+Heavy vehicle and mobile equipment service technicians and mechanics,49-3043,100.0,broad group,Rail Car Repairers
+Small engine mechanics,49-3051,100.0,broad group,Motorboat Mechanics and Service Technicians
+Small engine mechanics,49-3052,100.0,broad group,Motorcycle Mechanics
+Small engine mechanics,49-3053,100.0,broad group,Outdoor Power Equipment and Other Small Engine Mechanics
+"Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",49-3091,100.0,broad group,Bicycle Repairers
+"Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",49-3092,100.0,broad group,Recreational Vehicle Service Technicians
+"Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",49-3093,100.0,broad group,Tire Repairers and Changers
+Control and valve installers and repairers,49-9011,100.0,broad group,Mechanical Door Repairers
+Control and valve installers and repairers,49-9012,100.0,broad group,"Control and Valve Installers and Repairers, Except Mechanical Door"
+"Heating, air conditioning, and refrigeration mechanics and installers",49-9021,100.0,exact,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
+Home appliance repairers,49-9031,100.0,exact,Home Appliance Repairers
+"Maintenance and repair workers, general",49-9071,100.0,exact,"Maintenance and Repair Workers, General"
+"Maintenance workers, machinery",49-9043,100.0,exact,"Maintenance Workers, Machinery"
+Millwrights,49-9044,100.0,exact,Millwrights
+Electrical power-line installers and repairers,49-9051,100.0,exact,Electrical Power-Line Installers and Repairers
+Telecommunications line installers and repairers,49-9052,100.0,exact,Telecommunications Line Installers and Repairers
+Precision instrument and equipment repairers,49-9061,100.0,broad group,Camera and Photographic Equipment Repairers
+Precision instrument and equipment repairers,49-9062,100.0,broad group,Medical Equipment Repairers
+Precision instrument and equipment repairers,49-9063,100.0,broad group,Musical Instrument Repairers and Tuners
+Precision instrument and equipment repairers,49-9064,100.0,broad group,Watch and Clock Repairers
+Wind turbine service technicians,49-9081,100.0,exact,Wind Turbine Service Technicians
+"Coin, vending, and amusement machine servicers and repairers",49-9091,100.0,exact,"Coin, Vending, and Amusement Machine Servicers and Repairers"
+Commercial divers,49-9092,100.0,exact,Commercial Divers
+Locksmiths and safe repairers,49-9094,100.0,exact,Locksmiths and Safe Repairers
+Manufactured building and mobile home installers,49-9095,100.0,exact,Manufactured Building and Mobile Home Installers
+Riggers,49-9096,100.0,exact,Riggers
+"Helpers--installation, maintenance, and repair workers",49-9098,100.0,exact,"Helpers--Installation, Maintenance, and Repair Workers"
+"Other installation, maintenance, and repair workers",49-9099,100.0,other -> all other,"Installation, Maintenance, and Repair Workers, All Other"
+First-line supervisors of production and operating workers,51-1011,100.0,exact,First-Line Supervisors of Production and Operating Workers
+"Aircraft structure, surfaces, rigging, and systems assemblers",51-2011,100.0,exact,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers"
+"Electrical, electronics, and electromechanical assemblers",51-2021,100.0,broad group,"Coil Winders, Tapers, and Finishers"
+"Electrical, electronics, and electromechanical assemblers",51-2028,100.0,broad group,"Electrical, Electronic, and Electromechanical Assemblers, Except Coil Winders, Tapers, and Finishers"
+Engine and other machine assemblers,51-2031,100.0,exact,Engine and Other Machine Assemblers
+Structural metal fabricators and fitters,51-2041,100.0,exact,Structural Metal Fabricators and Fitters
+Bakers,51-3011,100.0,exact,Bakers
+"Butchers and other meat, poultry, and fish processing workers",51-3021,100.0,broad group,Butchers and Meat Cutters
+"Butchers and other meat, poultry, and fish processing workers",51-3022,100.0,broad group,"Meat, Poultry, and Fish Cutters and Trimmers"
+"Butchers and other meat, poultry, and fish processing workers",51-3023,100.0,broad group,Slaughterers and Meat Packers
+"Food and tobacco roasting, baking, and drying machine operators and tenders",51-3091,100.0,exact,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+Food batchmakers,51-3092,100.0,exact,Food Batchmakers
+Food cooking machine operators and tenders,51-3093,100.0,exact,Food Cooking Machine Operators and Tenders
+Computer numerically controlled tool operators and programmers,51-9161,100.0,broad group,Computer Numerically Controlled Tool Operators
+Computer numerically controlled tool operators and programmers,51-9162,100.0,broad group,Computer Numerically Controlled Tool Programmers
+"Forming machine setters, operators, and tenders, metal and plastic",51-4021,100.0,broad group,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic"
+"Forming machine setters, operators, and tenders, metal and plastic",51-4022,100.0,broad group,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic"
+"Forming machine setters, operators, and tenders, metal and plastic",51-4023,100.0,broad group,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic"
+"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",51-4031,100.0,exact,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic"
+"Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",51-4033,100.0,exact,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+Machinists,51-4041,100.0,exact,Machinists
+"Metal furnace operators, tenders, pourers, and casters",51-4051,100.0,broad group,Metal-Refining Furnace Operators and Tenders
+"Metal furnace operators, tenders, pourers, and casters",51-4052,100.0,broad group,"Pourers and Casters, Metal"
+"Model makers and patternmakers, metal and plastic",51-4061,100.0,broad group,"Model Makers, Metal and Plastic"
+"Model makers and patternmakers, metal and plastic",51-4062,100.0,broad group,"Patternmakers, Metal and Plastic"
+"Molders and molding machine setters, operators, and tenders, metal and plastic",51-4071,100.0,broad group,Foundry Mold and Coremakers
+"Molders and molding machine setters, operators, and tenders, metal and plastic",51-4072,100.0,broad group,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic"
+Tool and die makers,51-4111,100.0,exact,Tool and Die Makers
+"Welding, soldering, and brazing workers",51-4121,100.0,broad group,"Welders, Cutters, Solderers, and Brazers"
+"Welding, soldering, and brazing workers",51-4122,100.0,broad group,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders"
+Prepress technicians and workers,51-5111,100.0,exact,Prepress Technicians and Workers
+Printing press operators,51-5112,100.0,exact,Printing Press Operators
+Print binding and finishing workers,51-5113,100.0,exact,Print Binding and Finishing Workers
+Laundry and dry-cleaning workers,51-6011,100.0,exact,Laundry and Dry-Cleaning Workers
+"Pressers, textile, garment, and related materials",51-6021,100.0,exact,"Pressers, Textile, Garment, and Related Materials"
+Sewing machine operators,51-6031,100.0,exact,Sewing Machine Operators
+Shoe and leather workers,51-6041,100.0,broad group,Shoe and Leather Workers and Repairers
+Shoe and leather workers,51-6042,100.0,broad group,Shoe Machine Operators and Tenders
+"Tailors, dressmakers, and sewers",51-6051,100.0,broad group,"Sewers, Hand"
+"Tailors, dressmakers, and sewers",51-6052,100.0,broad group,"Tailors, Dressmakers, and Custom Sewers"
+"Textile machine setters, operators, and tenders",51-6061,100.0,broad group,Textile Bleaching and Dyeing Machine Operators and Tenders
+"Textile machine setters, operators, and tenders",51-6062,100.0,broad group,"Textile Cutting Machine Setters, Operators, and Tenders"
+"Textile machine setters, operators, and tenders",51-6063,100.0,broad group,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders"
+"Textile machine setters, operators, and tenders",51-6064,100.0,broad group,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
+Upholsterers,51-6093,100.0,exact,Upholsterers
+Cabinetmakers and bench carpenters,51-7011,100.0,exact,Cabinetmakers and Bench Carpenters
+Furniture finishers,51-7021,100.0,exact,Furniture Finishers
+"Sawing machine setters, operators, and tenders, wood",51-7041,100.0,exact,"Sawing Machine Setters, Operators, and Tenders, Wood"
+"Woodworking machine setters, operators, and tenders, except sawing",51-7042,100.0,exact,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
+"Power plant operators, distributors, and dispatchers",51-8011,100.0,broad group,Nuclear Power Reactor Operators
+"Power plant operators, distributors, and dispatchers",51-8012,100.0,broad group,Power Distributors and Dispatchers
+"Power plant operators, distributors, and dispatchers",51-8013,100.0,broad group,Power Plant Operators
+Stationary engineers and boiler operators,51-8021,100.0,exact,Stationary Engineers and Boiler Operators
+Water and wastewater treatment plant and system operators,51-8031,100.0,exact,Water and Wastewater Treatment Plant and System Operators
+Miscellaneous plant and system operators,51-8091,100.0,broad group,Chemical Plant and System Operators
+Miscellaneous plant and system operators,51-8092,100.0,broad group,Gas Plant Operators
+Miscellaneous plant and system operators,51-8093,100.0,broad group,"Petroleum Pump System Operators, Refinery Operators, and Gaugers"
+Miscellaneous plant and system operators,51-8099,100.0,broad group,"Plant and System Operators, All Other"
+"Chemical processing machine setters, operators, and tenders",51-9011,100.0,broad group,Chemical Equipment Operators and Tenders
+"Chemical processing machine setters, operators, and tenders",51-9012,100.0,broad group,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders"
+"Crushing, grinding, polishing, mixing, and blending workers",51-9021,100.0,broad group,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders"
+"Crushing, grinding, polishing, mixing, and blending workers",51-9022,100.0,broad group,"Grinding and Polishing Workers, Hand"
+"Crushing, grinding, polishing, mixing, and blending workers",51-9023,100.0,broad group,"Mixing and Blending Machine Setters, Operators, and Tenders"
+Cutting workers,51-9031,100.0,broad group,"Cutters and Trimmers, Hand"
+Cutting workers,51-9032,100.0,broad group,"Cutting and Slicing Machine Setters, Operators, and Tenders"
+"Extruding, forming, pressing, and compacting machine setters, operators, and tenders",51-9041,100.0,exact,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+"Furnace, kiln, oven, drier, and kettle operators and tenders",51-9051,100.0,exact,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+"Inspectors, testers, sorters, samplers, and weighers",51-9061,100.0,exact,"Inspectors, Testers, Sorters, Samplers, and Weighers"
+Jewelers and precious stone and metal workers,51-9071,100.0,exact,Jewelers and Precious Stone and Metal Workers
+Dental and ophthalmic laboratory technicians and medical appliance technicians,51-9081,100.0,broad group,Dental Laboratory Technicians
+Dental and ophthalmic laboratory technicians and medical appliance technicians,51-9082,100.0,broad group,Medical Appliance Technicians
+Dental and ophthalmic laboratory technicians and medical appliance technicians,51-9083,100.0,broad group,Ophthalmic Laboratory Technicians
+Packaging and filling machine operators and tenders,51-9111,100.0,exact,Packaging and Filling Machine Operators and Tenders
+Painting workers,51-9123,100.0,broad group,"Painting, Coating, and Decorating Workers"
+Painting workers,51-9124,100.0,broad group,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders"
+Photographic process workers and processing machine operators,51-9151,100.0,exact,Photographic Process Workers and Processing Machine Operators
+Adhesive bonding machine operators and tenders,51-9191,100.0,exact,Adhesive Bonding Machine Operators and Tenders
+Etchers and engravers,51-9194,100.0,exact,Etchers and Engravers
+"Molders, shapers, and casters, except metal and plastic",51-9195,100.0,exact,"Molders, Shapers, and Casters, Except Metal and Plastic"
+"Paper goods machine setters, operators, and tenders",51-9196,100.0,exact,"Paper Goods Machine Setters, Operators, and Tenders"
+Tire builders,51-9197,100.0,exact,Tire Builders
+Helpers--production workers,51-9198,100.0,exact,Helpers--Production Workers
+Aircraft pilots and flight engineers,53-2011,100.0,broad group,"Airline Pilots, Copilots, and Flight Engineers"
+Aircraft pilots and flight engineers,53-2012,100.0,broad group,Commercial Pilots
+Air traffic controllers and airfield operations specialists,53-2021,100.0,broad group,Air Traffic Controllers
+Air traffic controllers and airfield operations specialists,53-2022,100.0,broad group,Airfield Operations Specialists
+Flight attendants,53-2031,100.0,exact,Flight Attendants
+"Ambulance drivers and attendants, except emergency medical technicians",53-3011,100.0,exact,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians"
+"Bus drivers, school",53-3051,100.0,exact,"Bus Drivers, School"
+"Bus drivers, transit and intercity",53-3052,100.0,exact,"Bus Drivers, Transit and Intercity"
+Driver/sales workers and truck drivers,53-3031,100.0,broad group,Driver/Sales Workers
+Driver/sales workers and truck drivers,53-3032,100.0,broad group,Heavy and Tractor-Trailer Truck Drivers
+Driver/sales workers and truck drivers,53-3033,100.0,broad group,Light Truck Drivers
+Shuttle drivers and chauffeurs,53-3053,100.0,exact,Shuttle Drivers and Chauffeurs
+Taxi drivers,53-3054,100.0,exact,Taxi Drivers
+Locomotive engineers and operators,53-4011,100.0,broad group,Locomotive Engineers
+Locomotive engineers and operators,53-4013,100.0,broad group,"Rail Yard Engineers, Dinkey Operators, and Hostlers"
+Railroad conductors and yardmasters,53-4031,100.0,exact,Railroad Conductors and Yardmasters
+Sailors and marine oilers,53-5011,100.0,exact,Sailors and Marine Oilers
+Ship and boat captains and operators,53-5021,100.0,broad group,"Captains, Mates, and Pilots of Water Vessels"
+Ship and boat captains and operators,53-5022,100.0,broad group,Motorboat Operators
+Ship engineers,53-5031,100.0,exact,Ship Engineers
+Parking attendants,53-6021,100.0,exact,Parking Attendants
+Transportation service attendants,53-6031,100.0,broad group,Automotive and Watercraft Service Attendants
+Transportation service attendants,53-6032,100.0,broad group,Aircraft Service Attendants
+Transportation inspectors,53-6051,100.0,exact,Transportation Inspectors
+Passenger attendants,53-6061,100.0,exact,Passenger Attendants
+Crane and tower operators,53-7021,100.0,exact,Crane and Tower Operators
+Industrial truck and tractor operators,53-7051,100.0,exact,Industrial Truck and Tractor Operators
+Cleaners of vehicles and equipment,53-7061,100.0,exact,Cleaners of Vehicles and Equipment
+"Laborers and freight, stock, and material movers, hand",53-7062,100.0,exact,"Laborers and Freight, Stock, and Material Movers, Hand"
+Machine feeders and offbearers,53-7063,100.0,exact,Machine Feeders and Offbearers
+"Packers and packagers, hand",53-7064,100.0,exact,"Packers and Packagers, Hand"
+Stockers and order fillers,53-7065,100.0,exact,Stockers and Order Fillers
+Pumping station operators,53-7071,100.0,broad group,Gas Compressor and Gas Pumping Station Operators
+Pumping station operators,53-7072,100.0,broad group,"Pump Operators, Except Wellhead Pumpers"
+Pumping station operators,53-7073,100.0,broad group,Wellhead Pumpers
+Refuse and recyclable material collectors,53-7081,100.0,exact,Refuse and Recyclable Material Collectors
