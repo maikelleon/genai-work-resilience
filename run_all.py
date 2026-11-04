@@ -15,11 +15,13 @@ STEPS = [
     ("08_validation_agreement.py", ["output/validation"]),   # kappa, majority adjudications
     ("02_build_dataset.py", []),                              # occupation file, final coding
     ("03_estimate_weights.py", []),                           # resilience weights, tests, cross-validation
-    ("04_figures_activity.py", []),                           # figures 1 to 3, activity usage
+    ("04_figures_activity.py", []),                           # figures 2 to 4, activity usage
     ("05_oews_panel.py", []),                                 # OEWS panel, long differences, event study
     ("06_cps_entry.py", []),                                  # CPS share of workers aged 20 to 24
     ("09_literature_search.py", ["rules"]),                   # literature search screening rules
-    ("09_literature_search.py", ["prisma"]),                  # screening counts
+    ("09_literature_search.py", ["studies"]),                 # merge versions, add other sources
+    ("09_literature_search.py", ["prisma"]),                  # screening counts and flow figure
+    ("10_paper_tables.py", []),                               # LaTeX rows for Tables 3 and 4
 ]
 
 

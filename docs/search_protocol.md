@@ -52,7 +52,8 @@ Exclusion reasons (one per excluded record, the first that applies):
 - E5 Human-resources or recruiting technology built with LLMs (job recommendation, matching, résumé parsing, job-title classification) with no worker outcome.
 - E6 Attitudes, perceptions, intentions, or acceptance only, with no measured use, exposure, productivity, or labor-market outcome.
 - E7 Clinical or domain accuracy of model outputs (for example medical exam or diagnosis performance) with no labor outcome.
-- E8 Other (state why).
+- E8 Other (state why). In the released decision files, E8 carries no free-text reason; most E8 records are qualitative studies (interviews, diaries, case studies) that fail criterion 4.
+- E9 No abstract available and the title alone does not establish eligibility (abstract stage only).
 
 ## Screening stages
 

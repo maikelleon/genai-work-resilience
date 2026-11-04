@@ -15,3 +15,5 @@ data_raw/bls/oesm25/
 data_raw/openalex/*_rerun.json
 # returned workbooks are kept by the author; their codes are in output/validation/returned/*.csv
 output/validation/returned/*.xlsx
+# abstracts read from OpenAlex for screening (not redistributed)
+data_local/

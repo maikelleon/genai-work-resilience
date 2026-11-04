@@ -2,6 +2,7 @@
   "n_occupations": 324,
   "employment_share_matched_2022": 0.9052064859386876,
   "employment_2022_in_sample_m": 138.691,
+  "employment_share_in_sample_2022": 0.8784583227767925,
   "event_study": {
     "beta_human_z": {
       "2020": [

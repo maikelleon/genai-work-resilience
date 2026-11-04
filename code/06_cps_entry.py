@@ -127,7 +127,9 @@ def main():
         panel[v + "_z"] = (panel[v] - s.mean()) / s.std()
     out = {"n_occupations": int(panel["title"].nunique()),
            "employment_share_matched_2022": float(cov),
-           "employment_2022_in_sample_m": float(panel.drop_duplicates("title")["emp22k"].sum() / 1e3)}
+           "employment_2022_in_sample_m": float(panel.drop_duplicates("title")["emp22k"].sum() / 1e3),
+           "employment_share_in_sample_2022": float(panel.drop_duplicates("title")["emp22k"].sum()
+                                                    / emp_by_title.sum())}
 
     es = {}
     for v in ["beta_human_z", "aei_observed_z"]:
@@ -174,7 +176,7 @@ def main():
                          "legend.fontsize": 7.5, "xtick.labelsize": 7.5, "ytick.labelsize": 7.5})
     fig, ax = plt.subplots(figsize=(372 / 72.27, 2.6))
     styles = {"beta_human_z": ("Technical exposure", "#6250d6", "o", -0.08),
-              "aei_observed_z": ("Observed exposure (Claude usage)", "#e34948", "D", 0.08)}
+              "aei_observed_z": ("Observed exposure, Claude", "#e34948", "D", 0.08)}
     yrs = list(range(2020, 2026))
     for v, (lab, col, mk, off) in styles.items():
         x = np.array(yrs) + off
@@ -186,9 +188,11 @@ def main():
                 label=lab, linestyle="none")
     ax.axhline(0, color="#52514e", linewidth=0.6)
     ax.axvline(2022.5, color="#52514e", linewidth=0.6, linestyle=(0, (3, 2)))
+    ax.text(2022.55, ax.get_ylim()[1] * 0.95, "ChatGPT released\n(Nov. 2022)", fontsize=7,
+            color="#52514e", va="top")
     ax.set_xticks(yrs)
     ax.set_xticklabels([str(y) for y in yrs])
-    ax.set_ylabel("Change in share aged 20 to 24\n(percentage points per 1 SD)")
+    ax.set_ylabel("Share aged 20 to 24, percentage\npoints per SD (relative to 2022)")
     for s in ["top", "right"]:
         ax.spines[s].set_visible(False)
     ax.grid(axis="y", color="#e4e3df", linewidth=0.5)

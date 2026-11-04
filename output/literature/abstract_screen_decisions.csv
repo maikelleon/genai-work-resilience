@@ -1,0 +1,874 @@
+id,decision,reason,category,design,finding
+W4323345726,exclude,E9,,,
+W4367156698,include,,C4,China labor market evidence (title only),No abstract in OpenAlex; the title establishes eligibility but states no result.
+W4381832461,exclude,E4,,,
+W4384820163,exclude,E9,,,
+W4386070983,exclude,E4,,,
+W4387469165,exclude,E3,,,
+W4388489043,exclude,E9,,,
+W4390832325,exclude,E2,,,
+W4392012031,exclude,E4,,,
+W4392575311,exclude,E6,,,
+W4393285549,exclude,E9,,,
+W4393994740,exclude,E4,,,
+W4394824472,exclude,E3,,,
+W4396699325,exclude,E4,,,
+W4396982059,exclude,E9,,,
+W4399388885,include,,C3,"corporate case study, copywriter time logs","ChatGPT significantly reduced copywriting time and effort, and its content was of similar or better quality than human copywriters' content."
+W4399765025,exclude,E9,,,
+W4400112488,include,,C3,"startup funding dynamics, firm level (title only)",No abstract in OpenAlex; the title establishes eligibility but states no result.
+W4400912966,exclude,E6,,,
+W4401957861,exclude,E7,,,
+W4402366265,exclude,E9,,,
+W4402982816,exclude,E3,,,
+W4403429068,include,,C3,"experiment, ad copywriting, click-based quality","Using LLMs as sounding boards improved non-experts' ad quality, while using them as ghostwriters gave no significant benefit and harmed experts."
+W4403870668,exclude,E9,,,
+W4404260724,exclude,E2,,,
+W4404537000,exclude,E9,,,
+W4404958152,exclude,E9,,,
+W4405769520,include,,C3,"randomized experiment, 63 participants, office tasks","Tool users showed significant productivity gains of 3.3% to 69% across office tasks, largest for summarization, and produced higher-quality content."
+W4405996538,exclude,E2,,,
+W4406166339,include,,C3,"field experiment, e-commerce customer service (title only)",No abstract in OpenAlex; the title establishes eligibility but states no result.
+W4407035102,exclude,E4,,,
+W4407207992,exclude,E6,,,
+W4407750501,include,,C1,"task-level occupation exposure index, Poland","Occupations were grouped into automation potential, augmentation potential, big unknown, and not affected, identifying Polish occupational groups most at risk from generative AI."
+W4408093683,exclude,E9,,,
+W4408727030,exclude,E6,,,
+W4409143105,exclude,E9,,,
+W4409365901,exclude,E2,,,
+W4409721543,exclude,E9,,,
+W4409767054,exclude,E9,,,
+W4410049863,exclude,E3,,,
+W4410483239,exclude,E6,,,
+W4410816621,include,,C2,"survey with PLS-SEM, female entrepreneurs, Pakistan","Generative AI use was associated with greater social and economic mobility of female entrepreneurs, with mobility differing between groups by AI access and use."
+W4411015731,include,,C2;C3,"field experiment, 66 firms, 7,137 knowledge workers",Treated workers who used the tool spent two fewer hours weekly on email and less time outside regular hours; no task composition shifts were detected.
+W4411195072,exclude,E8,,,
+W4411271702,exclude,E4,,,
+W4411522061,exclude,E9,,,
+W4411721391,exclude,E9,,,
+W4412405798,exclude,E6,,,
+W4412654088,include,,C2,"mixed-methods survey, 45 school nurses, Taiwan","The survey found universal ChatGPT adoption among the nurses, mainly for information retrieval, and perceived usefulness significantly influenced its workplace use."
+W4412825041,include,,C4,difference-in-differences on AI exposure (title only),No abstract in OpenAlex; the title establishes eligibility but states no result.
+W4413066547,exclude,E3,,,
+W4413425601,include,,C2,"two-wave survey, 291 employee pairs, China","Generative AI adoption positively influenced job crafting, which mediated its link to career commitment, in turn shaping voice quality, cyberloafing, and cheating."
+W4414058795,exclude,E2,,,
+W4414424370,exclude,E5,,,
+W4414697270,include,,C4,occupation-level synthetic difference-in-differences,"Workers in highly exposed occupations saw earnings increases after ChatGPT's introduction, while unemployment rates remained unchanged."
+W4414870315,include,,C4,UK labor market evidence (title only),No abstract in OpenAlex; the title establishes eligibility but states no result.
+W4415096112,exclude,E1,,,
+W4415256060,include,,C3,"field experiments, online retail (title only)",No abstract in OpenAlex; the title establishes eligibility but states no result.
+W4415401963,exclude,E4,,,
+W4415847716,exclude,E6,,,
+W4416159856,include,,C2,"survey and interviews, US occupational medicine clinicians","Most surveyed clinicians (70%) did not use LLMs in clinical practice, and trust significantly predicted intention to use them."
+W4416389604,include,,C4,"occupation difference-in-differences, BLS OEWS, US","Occupations more exposed to ChatGPT experienced notably slower wage growth than less exposed occupations, suggesting widening wage disparities."
+W4416905076,exclude,E4,,,
+W4417056942,exclude,E6,,,
+W4417181563,exclude,E9,,,
+W4417464965,exclude,E9,,,
+W7106647655,exclude,E4,,,
+W7108980034,exclude,E3,,,
+W7112643669,exclude,E3,,,
+W7115580630,exclude,E9,,,
+W7117316011,include,,C3,"preregistered experiment, 500+ professionals, 13 LLMs","Each year of AI model progress reduced professional task time by 8%, with larger gains for non-agentic analytical than agentic tasks."
+W7118809834,include,,C2;C3,"multi-phase field study and experiment, employees","Generative AI usage aided work goal progress by reducing surface acting but hindered it by evoking organizational nostalgia, moderated by attachment styles."
+W7123347133,exclude,E9,,,
+W7124446601,exclude,E1,,,
+W7125473215,exclude,E4,,,
+W7125677342,exclude,E9,,,
+W7125956772,include,,C1,"survey of 162 AEC professionals, O*NET occupations",Exposure was moderate in design-oriented roles (architectural drafters 0.16) and minimal for site-based manual work (construction laborers -0.89).
+W7127073708,exclude,E4,,,
+W7127238203,exclude,E8,,,
+W7128041793,exclude,E8,,,
+W7128523287,exclude,E9,,,
+W7130571780,exclude,E9,,,
+W7131638708,exclude,E8,,,
+W7133197056,exclude,E3,,,
+W7133482002,exclude,E4,,,
+W7134188388,exclude,E4,,,
+W7135179644,exclude,E3,,,
+W7137845729,exclude,E3,,,
+W7139117425,exclude,E2,,,
+W7140245855,exclude,E9,,,
+W7141629777,exclude,E9,,,
+W7144164774,exclude,E9,,,
+W7148555697,exclude,E9,,,
+W7152018716,include,,C2,"two-wave survey, South Korean employees","Perceived generative AI support was associated with job crafting through self-efficacy, and greater generative AI usage strengthened this indirect effect."
+W7154201620,exclude,E8,,,
+W7154436095,exclude,E2,,,
+W7154901526,include,,C1,"metro-level occupational exposure measure, US","Urban, educated, coastal US metropolitan areas face the highest potential disruption from generative AI exposure."
+W7155489494,exclude,E9,,,
+W7157966791,include,,C2,"cross-sectional survey, 241 knowledge workers","Generative AI usage frequency was not significantly related to satisficing pressure, while reliance showed a small positive association and drove sharing intentions."
+W7160218717,exclude,E6,,,
+W7160465145,exclude,E9,,,
+W7160778862,exclude,E9,,,
+W7160880200,exclude,E9,,,
+W7161159261,exclude,E9,,,
+W7161498619,exclude,E9,,,
+W7162072043,exclude,E4,,,
+W7162264592,include,,C3,"online lab experiment, human-AI co-creation",Human-first co-creation raised responsibility but reduced participation intensity; high-performing AI diffused responsibility; experienced responsibility mitigated errors in work outcomes.
+W7162617095,exclude,E8,,,
+W7162935758,exclude,E4,,,
+W7163224326,exclude,E9,,,
+W7163686391,exclude,E8,,,
+W7163873214,exclude,E4,,,
+W7164184220,exclude,E8,,,
+W7164706203,exclude,E8,,,
+W7165058489,exclude,E4,,,
+W7165635275,exclude,E8,,,
+W7166068921,exclude,E6,,,
+W7166293717,exclude,E9,,,
+W7166867331,exclude,E9,,,
+W7167359304,exclude,E6,,,
+W7167696701,exclude,E9,,,
+W7167789132,exclude,E9,,,
+W7167825992,exclude,E9,,,
+W7168156638,exclude,E9,,,
+W7168298375,exclude,E6,,,
+W7169761667,include,,C4,"job postings corpus, 2018-2025","AI-related skill mentions rose significantly after 2021, while routine-task skills such as data entry and manual coding declined."
+W7170036024,include,,C4,"regional evidence, Europe (title only)",No abstract in OpenAlex; the title establishes eligibility but states no result.
+W7171331135,include,,C2,"survey with PLS-SEM, 240 IT employees",Generative AI use improved job performance through the sequential pathway of task optimization and job meaningfulness.
+W7171646381,exclude,E9,,,
+W7171738405,exclude,E9,,,
+W7172410069,exclude,E9,,,
+W7201869030,exclude,E2,,,
+W7202144774,exclude,E4,,,
+W7203442473,exclude,E9,,,
+W7203616534,include,,C2,"Anthropic Economic Index usage data, O*NET tasks","A ten-point shift from personal to work-related use was associated with 2.76 and 1.45 point increases in specified delegation (API, Claude.ai)."
+W7203828170,exclude,E9,,,
+W7203968230,include,,C2,"cross-sectional survey, 179 employees, Singapore","ChatGPT-use frequency and perceived effectiveness were positively associated with internal work locus of control, which related to idea promotion and implementation."
+W7204215838,include,,C2,"nationally representative worker survey, task-level adoption","Generative AI adoption is widespread but shallow: used across many occupations and tasks, yet fewer than half of workers adopt within most."
+W7204571530,exclude,E8,,,
+W7204888027,include,,C2,"pulse survey, legal information professionals","The abstract reports no results; the survey covered current use or exploration of generative AI, tools used, perceived benefits, and challenges."
+W7207521686,exclude,E8,,,
+W7208726607,include,,C2;C3,"developer survey, commit analysis, interviews","Generative AI use was associated with short-term productivity gains, but AI-assisted code had 37% higher technical-debt and 41% higher vulnerability density."
+W7211894052,exclude,E4,,,
+W7211995754,exclude,E8,,,
+W7212159941,exclude,E4,,,
+W7212423824,include,,C1;C4,"administrative records with ILO exposure, Türkiye","Since 2023, job growth weakened mainly for early-career workers in highly exposed occupations, with no comparable losses for workers over thirty."
+W7213389355,include,,C3,"experiment, 400 professionals, ideation configurations",No reliable gains were detected for unstructured collaboration or conventional generative AI seeding; a TC-based configuration improved novelty but lowered feasibility versus seeding.
+W7213543496,exclude,E9,,,
+W7213926855,exclude,E8,,,
+W7214109925,include,,C4,"occupation-level job postings, Japan (title only)",No abstract in OpenAlex; the title establishes eligibility but states no result.
+W7214440827,include,,C2,"questionnaire survey, 322 university personnel, Iraq",The abstract describes questionnaire analysis of generative AI adoption and professional identity but reports no results.
+W7214608053,exclude,E8,,,
+W7214898741,exclude,E9,,,
+W7214934116,exclude,E4,,,
+W7215390218,exclude,E3,,,
+W7216207586,exclude,E9,,,
+W7217282057,include,,C2,"questionnaire survey with regression, HR practices","Adopting generative AI in HR practices improved operational efficiency, which positively affected organizational performance and resource use."
+W7218174830,exclude,E4,,,
+W7220012742,exclude,E8,,,
+W7220292435,exclude,E4,,,
+W7220452103,exclude,E9,,,
+W7220860533,exclude,E9,,,
+W7221118017,exclude,E4,,,
+W7221463541,exclude,E9,,,
+W7221575775,include,,C2,"cross-sectional survey, 331 employees and HR staff","Generative AI adoption significantly predicted productivity (β=.57), job satisfaction (β=.43), and trust (β=.36); trust was rated lowest."
+W7222098789,include,,C3,"exploratory workflow comparison, 3D design visualization","After pipeline setup, generative AI background creation greatly reduced added production time, with quality scores close to the traditional method (4.42 vs 4.44)."
+W7222834314,exclude,E9,,,
+W7222997324,exclude,E9,,,
+W7223133433,exclude,E9,,,
+W7223472776,exclude,E4,,,
+W7223772106,exclude,E8,,,
+W7224682407,exclude,E6,,,
+W7225042715,exclude,E4,,,
+W7225152277,include,,C4,"QWI employment by age, five industries, US states","Between 2022Q4 and 2025Q4, young employment fell 27.0% in computer services and 19.4% in consulting; the analysis does not establish AI causation."
+W7225196391,exclude,E4,,,
+W4330336443,include,,C1,"occupation exposure measure, O*NET tasks, human and GPT-4 ratings","About 80% of US workers could have at least 10% of tasks affected by LLMs, and about 19% at least half their tasks."
+W4367359043,exclude,E9,,,
+W4383033453,exclude,E8,,,
+W4385385289,exclude,E3,,,
+W4386150291,exclude,E8,,,
+W4387774216,include,,C1,"global job exposure analysis (title only, no abstract)",No abstract in OpenAlex; the title reports a global analysis of generative AI's potential effects on job quantity and quality.
+W4389419901,include,,C1,"occupation exposure measure, text mining of ISCO","32.8% of occupations could be fully impacted by ChatGPT, 36.5% partially impacted, and 30.7% likely unaffected."
+W4390833375,exclude,E8,,,
+W4392345400,exclude,E4,,,
+W4392887150,include,,C1,exposure scores applied to EU Labour Force Survey,"Under both exposure measures, jobs held by women, highly educated, and younger workers in Europe are more exposed to generative AI."
+W4393437520,exclude,E8,,,
+W4394002003,exclude,E9,,,
+W4394862672,exclude,E9,,,
+W4396740492,exclude,E6,,,
+W4398165034,exclude,E8,,,
+W4399442045,exclude,E4,,,
+W4399816789,exclude,E4,,,
+W4400484629,exclude,E8,,,
+W4401215132,exclude,E6,,,
+W4402115616,include,,C2,"survey of researchers, regression on use frequency","Female researchers use generative AI 7% less and advanced-career researchers 19% less, while researchers in for-profit companies use it 19% more."
+W4402468042,include,,C1,"occupation exposure measure, O*NET crosswalk, Chile, Mexico, Peru","In Mexico, Chile, and Peru, 74% to 76% of jobs exceed 10% task exposure, which is higher for women, the highly educated, and higher-income groups."
+W4403160079,include,,C3,"preregistered online experiment, professional translators, 13 LLMs","A tenfold increase in LLM compute raised translators' speed 12.3%, grades 0.18 standard deviations, and earnings per minute 16.1%, with larger gains for lower-skilled workers."
+W4403430763,exclude,E4,,,
+W4403963120,exclude,E9,,,
+W4404297643,exclude,E4,,,
+W4404567008,exclude,E4,,,
+W4405090927,include,,C1,"regional exposure estimates, OECD regions","Unlike earlier automation, concentrated in semi-urban and rural areas, generative AI is impacting higher-skilled jobs located in urban areas."
+W4405846570,exclude,E2,,,
+W4405999141,exclude,E6,,,
+W4406611744,include,,C1,task exposure ratings by software developers,"All programming tasks would see some generative AI impact: 65% considerably, 12% moderately, and 18% minimally impacted."
+W4407074503,exclude,E6,,,
+W4407208042,include,,C2,CHAID and ANOVA analysis of developers' GitHub Copilot use,"Using GitHub Copilot boosted developers' productivity and sense of flourishing, reduced their frustration, and increased their satisfaction at work."
+W4407759089,exclude,E2,,,
+W4408160449,exclude,E4,,,
+W4408911804,exclude,E2,,,
+W4409177204,include,,C2,"survey of employed adults, latent profile analysis","In a latent profile analysis, 56.6% of workers showed low AI use and passive anxiety; higher-use profiles scored higher on career sustainability and job satisfaction."
+W4409472832,exclude,E9,,,
+W4409736297,exclude,E2,,,
+W4409884298,exclude,E6,,,
+W4410128125,exclude,E4,,,
+W4410491571,exclude,E9,,,
+W4410822547,exclude,E2,,,
+W4411016119,include,,C2;C4,"adoption surveys linked to Danish administrative records, difference-in-differences","Despite widespread chatbot adoption, difference-in-differences estimates show precise null effects on earnings and hours, ruling out effects above 2% two years after ChatGPT's launch."
+W4411196068,exclude,E4,,,
+W4411283552,exclude,E6,,,
+W4411542757,include,,C4,"randomized field experiment, freelancers (title only, no abstract)",No abstract in OpenAlex; the title reports a randomized field experiment on generative AI's impact on freelancer job preferences and bidding.
+W4411894482,exclude,E8,,,
+W4412483562,exclude,E4,,,
+W4412729063,exclude,E3,,,
+W4412848407,exclude,E4,,,
+W4413068741,exclude,E9,,,
+W4413449174,exclude,E6,,,
+W4414087284,exclude,E8,,,
+W4414464351,exclude,E4,,,
+W4414783208,include,,C3,lab experiments with students and field tests with professional designers,"Generative AI boosted ideation creativity for all users; in implementation, novice designers still benefited while expert designers spent more time without creativity gains."
+W4414897355,include,,C3,"observational study, frontline health workers, Nigeria (title only, no abstract)",No abstract in OpenAlex; the title reports an observational comparison of health workers' responses to patient inquiries with and without LLM support.
+W4415152293,include,,C3,"observational live-operations data, cybersecurity and endpoint management","Generative AI adoption is associated with statistically and practically significant improvements in four security and endpoint management metrics, though not causally identified."
+W4415262827,include,,C3,"randomized field experiments, online retail platform","Generative AI in seven retail workflows increased sales in most, with effects from no detectable impact to 16.3%, mainly through higher conversion rates."
+W4415665180,include,,C1,"workforce exposure measure, Mexico (title only, no abstract)",No abstract in OpenAlex; the title reports stratified cognitive exposure to generative AI across the Mexican workforce.
+W4415945028,include,,C2,"survey of 1,341 participants, regression and latent profile analysis","Among 1,341 participants (326 users), higher socioeconomic status, education, and enriched work were linked to positive AI attitudes; access and use results were mixed."
+W4416194271,exclude,E8,,,
+W4416409554,exclude,E4,,,
+W4416917718,exclude,E9,,,
+W4417063314,include,,C1;C2,Bing Copilot conversation logs mapped to O*NET work activities,"The most common and successful AI-assisted work activities involve information work, and AI applicability is widespread across occupations and sectors."
+W4417195452,exclude,E4,,,
+W4417509160,exclude,E4,,,
+W7106847079,exclude,E9,,,
+W7110484943,include,,C2,ECB survey of leading firms,"Firms report significant take-up of generative AI over the past 18 months, motivated mainly by the wish to increase employee access to information."
+W7112998851,exclude,E4,,,
+W7116842932,exclude,E8,,,
+W7117450972,exclude,E6,,,
+W7119178440,include,,C4,"unemployment insurance records, LinkedIn profiles, and syllabi, US","Unemployment risk in AI-exposed occupations rose from early 2022, before ChatGPT, and graduates from 2021 onward entered exposed jobs at lower rates."
+W7123591196,exclude,E6,,,
+W7124463836,include,,C2,two-wave survey of 441 project managers,Job crafting mediated the link between project managers' mindfulness and the frequency and effectiveness of their generative AI use.
+W7125506603,include,,C2,survey of 366 employees,"Cognitive and social uses of generative AI tools significantly enhanced employees' innovative performance, through knowledge transfer, resource acquisition, and job satisfaction."
+W7125685556,exclude,E9,,,
+W7126020715,exclude,E4,,,
+W7127091288,exclude,E9,,,
+W7127444385,exclude,E5,,,
+W7128219148,include,,C2,"survey of 576 professionals, Recife, Brazil","While 81.0% of professionals had interacted with generative AI, only 22.6% worked in organizations that had formally adopted AI tools."
+W7128921346,exclude,E8,,,
+W7130598206,exclude,E9,,,
+W7131645522,exclude,E1,,,
+W7133197660,include,,C3,"enterprise dataset of 100,000 records (source unstated), mediation model","Employee training mediated between AI adoption and firm performance; generative AI could boost output 15% to 40% in content-heavy sectors, contingent on AI literacy."
+W7133495983,include,,C2,"survey of 314 HR employees, UK, PLS-SEM",Work-related generative AI use directly influenced human resources effectiveness and explorative and exploitative learning; learning did not mediate this relationship.
+W7134252431,exclude,E8,,,
+W7135203653,exclude,E9,,,
+W7138841827,exclude,E4,,,
+W7139119155,exclude,E4,,,
+W7140300078,exclude,E9,,,
+W7141907945,exclude,E4,,,
+W7144368938,exclude,E8,,,
+W7148629188,exclude,E9,,,
+W7153006068,include,,C2,"two-wave tracking survey of employees, Czech News Agency","Intensive generative AI use at the Czech News Agency increased from 2023 to 2024, in editorial and non-editorial positions alike."
+W7154243255,include,,C2,survey and one-week diary study of workers,"Women reported lower intentions and spent significantly less time using generative AI at work, with performance expectancy the strongest predictor."
+W7154619798,include,,C4,"job vacancy data, Flanders (title only, no abstract)",No abstract in OpenAlex; the title reports evidence on generative AI and labor demand from Flemish job vacancies.
+W7154973308,exclude,E3,,,
+W7155764603,include,,C1,"occupation exposure mapping, HR occupations (title only, no abstract)",No abstract in OpenAlex; the title reports a mapping of generative AI exposure across human resources occupations.
+W7158955166,include,,C1,"patent-based occupation analysis (title only, no abstract)",No abstract in OpenAlex; the title reports patent evidence that large language models are reshaping high-skilled occupations.
+W7160238259,exclude,E9,,,
+W7160486466,exclude,E3,,,
+W7160829794,exclude,E9,,,
+W7161017123,exclude,E3,,,
+W7161214834,exclude,E6,,,
+W7161537211,exclude,E9,,,
+W7162109225,exclude,E9,,,
+W7162282869,exclude,E7,,,
+W7162622034,exclude,E8,,,
+W7163027722,exclude,E9,,,
+W7163351214,include,,C1,"occupation LLM exposure linked to Canadian Labour Force Survey, regressions","Occupations with low precarity had significantly higher mean LLM exposure (0.386) than medium, high, or very high precarity occupations."
+W7163695729,exclude,E6,,,
+W7163928828,exclude,E3,,,
+W7164307830,exclude,E3,,,
+W7164709781,exclude,E4,,,
+W7165125352,exclude,E8,,,
+W7165651872,include,,C4,"freelance platform difference-in-differences, global","Early difference-in-differences evidence indicates AI is narrowing the productivity gap between beginner and expert workers, with potential to lower entry-level wages."
+W7166088356,exclude,E9,,,
+W7166559851,exclude,E8,,,
+W7166893492,exclude,E4,,,
+W7167456222,exclude,E8,,,
+W7167704694,exclude,E9,,,
+W7167802900,exclude,E4,,,
+W7168015917,include,,C3,"controlled experiment, industrial software development","In a controlled experiment on an industrial codebase, LLM-assisted developers saved 68.3% of feature implementation time, with defect rates falling 50%."
+W7168158196,exclude,E9,,,
+W7168447343,exclude,E4,,,
+W7169797830,exclude,E4,,,
+W7170074367,exclude,E9,,,
+W7171496804,exclude,E4,,,
+W7171658070,exclude,E9,,,
+W7171739237,exclude,E9,,,
+W7172516273,exclude,E9,,,
+W7201958320,exclude,E9,,,
+W7202179778,exclude,E4,,,
+W7203496870,include,,C1,"task-based LLM exposure measure, China (title only, no abstract)",No abstract in OpenAlex; the title reports a task-based measure of LLM exposure and its occupational heterogeneity in China.
+W7203668306,include,,C2;C3,"Microsoft 365 digital trace data, difference-in-differences, large firms",Generative AI adoption was associated with 21.2% more productivity and 7.1% more communication application actions among users with over 100 AI uses.
+W7203892051,exclude,E9,,,
+W7204033501,exclude,E4,,,
+W7204230799,include,,C3,"household survey of 977 peanut farmers, China, control-function estimation",Generative AI use increased planted area and crop yield but had no statistically significant effect on total factor productivity.
+W7204621935,include,,C2,cross-sectional survey of 34 software team members,"Respondents perceived generative AI positively (means 3.54 to 3.78 of 5), but the regression on overall perceived impact was not significant."
+W7204948753,exclude,E9,,,
+W7207625536,exclude,E4,,,
+W7208751805,exclude,E8,,,
+W7211933695,exclude,E2,,,
+W7212016182,exclude,E6,,,
+W7212178498,exclude,E4,,,
+W7212463043,exclude,E2,,,
+W7213432754,exclude,E9,,,
+W7213571376,exclude,E9,,,
+W7213998656,exclude,E4,,,
+W7214155032,include,,C4,"13 million online job ads matched to listed firms, China","After ChatGPT, firms with more prior AI recruitment showed K-shaped demand: shares of middle-level positions fell while high- and low-level shares rose."
+W7214512811,exclude,E9,,,
+W7214617640,exclude,E4,,,
+W7214914715,include,,C3,"measurement study of coding assistants (title only, no abstract)","No abstract in OpenAlex; the title reports measuring generative AI coding assistants' impact on software quality, developer productivity, and technical debt."
+W7214969399,exclude,E4,,,
+W7215685692,include,,C2,"survey of 165 employees, moderated regression","Generative AI adoption significantly predicted employee productivity, and the relationship was stronger among employees with higher AI competence."
+W7216351555,include,,C2,"survey of 411 employees, Indonesia, PLS-SEM","Generative AI use had a positive, significant effect on employee productivity (beta 0.604) but no significant effect on AI anxiety or emotional exhaustion."
+W7217510634,exclude,E8,,,
+W7218284497,exclude,E4,,,
+W7220025862,exclude,E3,,,
+W7220336631,exclude,E4,,,
+W7220470579,exclude,E4,,,
+W7220992403,exclude,E9,,,
+W7221153160,exclude,E8,,,
+W7221478612,exclude,E2,,,
+W7221629881,exclude,E9,,,
+W7222461955,include,,C2,"longitudinal cross-country analysis of ChatGPT uses (title only, no abstract)","No abstract in OpenAlex; the title reports a longitudinal cross-country analysis of work and non-work ChatGPT uses, 2024 to 2026."
+W7222884311,include,,C2,"three-wave observational survey, 472 cases","Generative AI use intensity was associated with perceived time savings, which related to better work-life balance, while work intensification related to worse balance."
+W7223027749,exclude,E8,,,
+W7223173114,include,,C2;C3,"secondary data on 2,000 organizations (source unstated), regression","AI maturity, task automation, time savings, and adoption intensity were positively related to employee productivity, with AI maturity and task automation strongest."
+W7223509264,exclude,E6,,,
+W7224091519,include,,C4,"Canadian Labour Force Survey, hiring and separation rates by AI exposure",The abstract reports no results; it examines Canadian hiring and job separation rates from 2006 to 2026 by occupational AI exposure and complementarity.
+W7224785692,exclude,E2,,,
+W7225080242,include,,C4,"content analysis of 94 job ads, Georgia","Across 94 Georgian job ads, 38.3% named generative AI tools explicitly, 61.7% used implicit task language, and 81.9% framed requirements as mandatory."
+W7225154934,include,,C2,"survey of 306 nurses, China, PLS-SEM","Higher intensity of nurses' collaboration with generative AI was associated with lower work meaningfulness and higher emotional exhaustion, which were linked to work alienation."
+W7225199607,exclude,E8,,,
+W4366425800,include,,C1,"occupation exposure measure; title only, no abstract",No abstract in OpenAlex; the title indicates that exposure to generative AI differs across occupations.
+W4376614108,exclude,E4,,,
+W4383618776,exclude,E4,,,
+W4385611776,exclude,E2,,,
+W4386499024,exclude,E4,,,
+W4387984660,exclude,E8,,,
+W4389847864,exclude,E7,,,
+W4391270419,exclude,E4,,,
+W4392488894,include,,C3,"productivity effects estimate; title only, no abstract",No abstract in OpenAlex; the title indicates that the productivity effects of generative AI are heterogeneous.
+W4393039833,include,,C1,"function-level automation assessment, employment structure, Kazakhstan","Generative AI automation potential proved wider than assumed; forecasts put job replacement at 33% to 36%, first in large cities and industrial regions."
+W4393573751,exclude,E6,,,
+W4394015168,exclude,E8,,,
+W4394999651,exclude,E7,,,
+W4396827132,exclude,E8,,,
+W4398174550,exclude,E4,,,
+W4399713034,exclude,E2,,,
+W4399848789,include,,C1,"LLM exposure estimates; title-based, one-line abstract",Abstract reports no result; it states only that research is needed to estimate how jobs may be affected.
+W4400494907,exclude,E4,,,
+W4401285628,exclude,E2,,,
+W4402174908,exclude,E4,,,
+W4402758071,include,,C4,"online freelance platform, generative AI release events","Freelancers in highly affected occupations lost employment and earnings after generative AI releases, with suggestive evidence that top freelancers were more affected."
+W4403212792,exclude,E6,,,
+W4403576912,exclude,E2,,,
+W4403977760,exclude,E3,,,
+W4404320853,exclude,E9,,,
+W4404734388,exclude,E3,,,
+W4405112440,exclude,E9,,,
+W4405890418,include,,C2,"web survey of tax advisors, Poland","Polish tax advisors see generative AI as applicable, already use it, rate it useful, and report unmet demand for generative AI paralegal tools."
+W4406016372,include,,C4,"online job postings panel, China, 2018 to 2024","Generative AI had a nontrivial job displacement effect, larger for entry-level, high-wage, highly educated positions and in bigger, more developed cities."
+W4406798513,include,,C4,"freelance platform job posts, before and after ChatGPT",Automation-prone writing and coding job posts fell 21% versus manual-intensive jobs within eight months of ChatGPT; image generators cut image-creation posts 17%.
+W4407142724,include,,C3,"staggered rollout, 5,172 customer-support agents","AI assistance raised issues resolved per hour 15% on average; less experienced, lower-skilled agents improved speed and quality most."
+W4407245048,exclude,E8,,,
+W4407843052,exclude,E8,,,
+W4408464427,include,,C2,Claude conversation logs mapped to O*NET tasks,"Healthcare tasks were 2.58% of Claude interactions; digital adoption rates across healthcare occupations ranged from 13.33% to 65%, averaging 16.92%."
+W4408993659,exclude,E4,,,
+W4409181639,include,,C2,"survey of designers, structural model","Designers' attitudes and subjective norms significantly raised intention to adopt generative AI tools, which in turn increased actual usage."
+W4409494954,exclude,E8,,,
+W4409746147,exclude,E9,,,
+W4409885395,exclude,E6,,,
+W4410129659,exclude,E4,,,
+W4410512509,exclude,E8,,,
+W4410827305,exclude,E4,,,
+W4411093987,exclude,E8,,,
+W4411210152,exclude,E7,,,
+W4411447237,exclude,E2,,,
+W4411551959,exclude,E2,,,
+W4411968139,exclude,E9,,,
+W4412559973,exclude,E3,,,
+W4412738858,exclude,E9,,,
+W4413005131,exclude,E8,,,
+W4413126267,exclude,E9,,,
+W4413449452,exclude,E9,,,
+W4414105042,exclude,E9,,,
+W4414568307,exclude,E4,,,
+W4414811327,exclude,E6,,,
+W4415008631,exclude,E4,,,
+W4415153074,exclude,E9,,,
+W4415274490,exclude,E1,,,
+W4415777499,exclude,E9,,,
+W4415950057,exclude,E8,,,
+W4416330833,include,,C2,"survey of IT workers, software development","97% of IT workers use generative AI tools, mainly ChatGPT; organizational adoption correlates with perceived efficiency gains and job security concerns."
+W4416415404,exclude,E9,,,
+W4416966980,exclude,E4,,,
+W4417070826,exclude,E4,,,
+W4417213750,exclude,E1,,,
+W7104691291,exclude,E6,,,
+W7107943883,include,,C2,"survey of 301 employees with interviews, India",Survey and interviews indicate generative AI enhances employee productivity; digital literacy raised adoption but did not moderate the AI-productivity relationship.
+W7111485806,exclude,E9,,,
+W7113710488,include,,C3,"publication panel, difference-in-differences, US computer scientists","After LLMs' introduction, publication rates rose about 8%, more for junior scholars, while native English speakers gained more than non-native peers."
+W7117124129,include,,C2,survey of 868 scientists who program,Adoption was highest among students and less experienced programmers; accepted lines of generated code most strongly predicted perceived productivity.
+W7117573038,exclude,E2,,,
+W7122449380,exclude,E9,,,
+W7123672233,exclude,E3,,,
+W7125092013,include,,C4,occupation-level labor demand and skill requirements,Generative AI automation reduced labor demand and skill requirements in structured cognitive-task jobs but raised both in human-AI collaboration roles.
+W7125577519,include,,C4,"LinkedIn job adverts and Indeed salary data, 2022 to 2024","AI skills were needed in 27.8% of knowledge-worker jobs, growing 376% since ChatGPT, and AI-trained staff earned a 17.7% wage premium."
+W7125703358,exclude,E4,,,
+W7126150131,exclude,E6,,,
+W7127099602,include,,C2,"survey of 179 hotel workers, Philippines, PLS regression","Task-technology fit and integration behavior significantly influenced perceived work efficiency and accuracy; organizational influence contributed moderately, adoption motivation minimally."
+W7127580012,include,,C2,"survey of early-career scholars with interviews, mediation model","Use of generative AI search tools was positively associated with research productivity, mediated mainly by literature comprehension, self-confidence, and self-regulation."
+W7128393658,exclude,E4,,,
+W7128996657,include,,C2;C3,"representative survey of workers, South Korea","51.8% of Korean workers use generative AI for work, cutting working time 3.8%, but time savings are captured mainly as on-the-job leisure."
+W7130615545,exclude,E1,,,
+W7131799987,exclude,E6,,,
+W7133271082,exclude,E6,,,
+W7133512716,exclude,E7,,,
+W7134260317,exclude,E6,,,
+W7135242384,exclude,E4,,,
+W7138886211,exclude,E9,,,
+W7139948827,exclude,E9,,,
+W7140568106,exclude,E4,,,
+W7142985230,exclude,E9,,,
+W7147003473,exclude,E1,,,
+W7149703027,exclude,E6,,,
+W7153023707,exclude,E4,,,
+W7154254423,include,,C4,"field experiment, Upwork freelancers","Freelancers with generative AI skills applied more to IT jobs, more so men, giving preliminary evidence that generative AI widens the gender gap."
+W7154638947,exclude,E9,,,
+W7154994702,exclude,E9,,,
+W7155822863,exclude,E4,,,
+W7159896823,exclude,E8,,,
+W7160277997,exclude,E9,,,
+W7160522943,exclude,E7,,,
+W7160860845,exclude,E3,,,
+W7161102095,exclude,E4,,,
+W7161319219,include,,C2,"survey of 150 banking employees, Pakistan","Generative AI use positively influenced individual productivity but lowered intrinsic motivation, with boredom mediating the negative effect."
+W7161684770,exclude,E2,,,
+W7162114094,exclude,E4,,,
+W7162570002,exclude,E9,,,
+W7162714889,include,,C4,"freelance platform job posts, difference-in-differences, EPWK","After the platform introduced a logo-AI tool, logo job posts requested more diverse skills than other design jobs, partly via stronger freelancer competition."
+W7163145243,include,,C1,"task-level exposure framework, cross-country occupational structures","LLM-driven automation most affects information-processing, administrative, and managerial roles; knowledge-intensive sectors and clerical-reliant economies face higher exposure."
+W7163524665,exclude,E9,,,
+W7163710810,exclude,E3,,,
+W7164015332,exclude,E1,,,
+W7164482033,include,,C4,"Regional Employment Survey, unconditional quantile regression, Korea","AI exposure was associated with larger wage differentials at higher percentiles, with stronger associations for men, highly educated, permanent, senior, and large-firm workers."
+W7164728790,exclude,E8,,,
+W7165193576,exclude,E9,,,
+W7165759191,exclude,E6,,,
+W7166136675,exclude,E4,,,
+W7166567754,exclude,E4,,,
+W7167073983,exclude,E4,,,
+W7167469513,include,,C4,"job postings content analysis, Georgia",Generative AI is mostly integrated into existing roles and creates some new AI-focused positions; role redesign and merging remain less widespread.
+W7167711281,exclude,E6,,,
+W7167811632,include,,C2;C3,"enterprise log data, difference-in-differences, Korean manufacturer","Copilot users increased Microsoft 365 communication and document-sharing activity relative to non-users, with larger productivity gains in sales roles and heavy users."
+W7168080503,exclude,E4,,,
+W7168171420,exclude,E6,,,
+W7168793512,exclude,E4,,,
+W7169838218,include,,C3,"randomized experiment, business students on HR tasks","ChatGPT use raised expert-rated effectiveness 35.8%, cut completion time 53.9%, and raised efficiency 391.7%, with no difference between usage patterns."
+W7170157246,include,,C2,"national survey of 1,608 public employees, Korea","AI-friendly organizational climate positively affected public employees' generative AI work-use experience, partly mediated by their acceptance of AI work use."
+W7171548321,exclude,E3,,,
+W7171695867,exclude,E9,,,
+W7171740767,exclude,E9,,,
+W7172536451,exclude,E9,,,
+W7201998246,exclude,E9,,,
+W7202351529,exclude,E4,,,
+W7203537890,exclude,E9,,,
+W7203745422,include,,C2,"survey of 1,001 administrative employees, industrial firm",Generative AI usage frequency had small positive associations with work engagement and quantitative job performance; generative AI literacy moderated performance associations.
+W7203892061,exclude,E9,,,
+W7204082626,include,,C2,survey of 224 workers using ChatGPT at work,"Higher privacy concerns reduced the frequency and diversity of ChatGPT use at work, especially without organizational generative AI policies; privacy-related proficiency was low."
+W7204249094,exclude,E6,,,
+W7204865854,exclude,E9,,,
+W7204956175,exclude,E4,,,
+W7207829583,exclude,E9,,,
+W7208776617,include,,C2,"survey of employees, knowledge-based organizations","Survey results indicate generative AI use significantly improves employee productivity, job satisfaction, and engagement, alongside concerns about job security and privacy."
+W7211943773,include,,C4,"occupation panel, BLS wage and employment data, 2018 to 2025","From 2022 to 2025, employment grew 5.0% in low-exposure but 0.5% in high-exposure occupations, with no broad real wage premium for exposure."
+W7212050897,include,,C3,"within-worker comparison, frontline health workers, Nigeria","GPT-aided responses by frontline health workers outperformed human-only responses on all clinician-rated metrics, especially completeness, empathy, and overall preference."
+W7212387800,exclude,E9,,,
+W7212748751,exclude,E8,,,
+W7213435901,exclude,E2,,,
+W7213606981,exclude,E4,,,
+W7214013307,include,,C2,survey of 181 workforce development practitioners,"Generative AI use concentrated in learning and instruction, communication and design, and research; most use cases reflected augmentation or enhancement."
+W7214207052,exclude,E8,,,
+W7214547139,include,,C4,"listed-firm panel, factorial difference-in-differences, China","After ChatGPT, firms with R&D-tilted attention structures showed greater employment resilience and net workforce growth, more than offsetting clerical displacement."
+W7214620532,exclude,E4,,,
+W7214918062,exclude,E9,,,
+W7214998951,exclude,E8,,,
+W7215744878,include,,C3,user test of LLM interface for ERP tasks,The LLM-powered ERP interface reduced task completion time by 28% and lowered cognitive workload across all dimensions.
+W7216587484,exclude,E9,,,
+W7217631941,exclude,E2,,,
+W7218672872,exclude,E4,,,
+W7220034901,exclude,E2,,,
+W7220357899,include,,C2,daily diary study of 149 UK employees,"Dimensions of generative AI-driven job crafting were differentially associated with daily work engagement via need satisfaction and meaningfulness, most consistently through competence."
+W7220682298,exclude,E9,,,
+W7221041238,exclude,E9,,,
+W7221215575,exclude,E4,,,
+W7221542431,exclude,E3,,,
+W7221696092,exclude,E8,,,
+W7222468868,exclude,E4,,,
+W7222905845,exclude,E4,,,
+W7223091355,include,,C4,"online job postings, China, 2018 to 2025, task ontology","Routine-task demand showed no robust change, but exposure-related task reallocation appeared, within-job task-combination distance rose, and requested experience increased."
+W7223177151,include,,C1,"LLM-scored occupation exposure, 50 UK civil occupations","Digital documentation and estimation scored highest, field survey lowest; LLM rankings correlated with Felten's AI exposure index (rho 0.563), not clearly with ONS probabilities."
+W7223673621,exclude,E6,,,
+W7224112727,exclude,E4,,,
+W7224791519,exclude,E6,,,
+W7225086010,include,,C3,"pilot within-subject comparison, five health and safety professionals","With generative AI support, safety professionals' assessments scored slightly higher on key-aspect recognition (85% vs 80%), information needs, and control-measure adequacy."
+W7225173975,include,,C3,"randomized experiment, 90 participants, writing task","Generative AI users differed clearly from other groups, recalling little of what they wrote and reporting that they had outsourced thinking."
+W7225223038,exclude,E9,,,
+W4366731897,include,,C4,"job postings analysis, BOSS Zhipin, China","About 28% of occupations in Chinese job postings require ChatGPT-related skills, and a prediction model suggests a further 45% will require them."
+W4379511199,exclude,E7,,,
+W4384154918,include,,C2;C3,"online randomized experiment, professional writing tasks","ChatGPT cut task time by 40% and raised output quality by 18% among 453 professionals, while reducing inequality between workers."
+W4385707183,exclude,E6,,,
+W4386503124,exclude,E4,,,
+W4388194978,exclude,E9,,,
+W4390528475,exclude,E4,,,
+W4391610497,exclude,E8,,,
+W4392563725,exclude,E4,,,
+W4393233496,exclude,E4,,,
+W4393637106,exclude,E9,,,
+W4394063609,exclude,E6,,,
+W4396535895,exclude,E9,,,
+W4396832261,include,,C2,survey of enterprise knowledge workers,"Surveyed knowledge workers already used LLMs for tasks such as generating code and improving text, and envisioned deeper integration with workflows and data."
+W4399205189,include,,C2,"two-wave survey of crowdworkers, three platforms","Self-reported generative AI use by crowdworkers did not change over time but varied by platform, being much higher on MTurk than Clickworker or Prolific."
+W4399722062,exclude,E9,,,
+W4399913244,exclude,E8,,,
+W4400526042,exclude,E7,,,
+W4401473304,include,,C1,"occupation exposure measure, harmonized labor force surveys, Latin America","Exposure concentrates in urban, formal, higher-education, higher-income jobs, and the digital divide hampers nearly half of positions that could benefit from augmentation."
+W4402221136,include,,C3,empirical study of knowledge workers (no abstract; title only),No abstract available; the title reports that generative AI upskilled knowledge workers only temporarily.
+W4402800840,exclude,E3,,,
+W4403341054,exclude,E4,,,
+W4403674520,include,,C2,"survey of central bank employees, three banks (no abstract; title only)",No abstract available; the title reports survey evidence on generative AI use at work in three central banks.
+W4404128062,include,,C4,"empirical labor market analysis, Canada (no abstract; title only)",No abstract available; the title reports an empirical assessment of generative AI's impact on the Canadian labor market.
+W4404397043,exclude,E8,,,
+W4404852187,include,,C1,"task-level exposure ratings, 15 agricultural occupations","Data-reliant agricultural occupations are at greater risk of LLM substitution, manual tasks remain largely unaffected, and LLM exposure correlates negatively with robotization exposure."
+W4405155119,exclude,E8,,,
+W4405896613,include,,C2,"survey linked to register data, Denmark","ChatGPT use is widespread among exposed Danish workers, yet women are 16 percentage points less likely to have used it for work."
+W4406027085,exclude,E3,,,
+W4406881229,exclude,E4,,,
+W4407169443,exclude,E4,,,
+W4407263034,exclude,E4,,,
+W4407996151,exclude,E6,,,
+W4408522056,exclude,E4,,,
+W4409044322,include,,C4,"job ads, spatial analysis (no abstract; title only)",No abstract available; the title reports spatial evidence from job ads on how large language models relate to the labour market.
+W4409182284,include,,C2,"experience sampling study, 229 service employees","Daily employee collaboration with generative AI increased work alienation, which in turn drove employee expediency, especially under high digital job demands."
+W4409494959,exclude,E3,,,
+W4409759044,exclude,E2,,,
+W4410011030,include,,C2,"conversation log analysis, Anthropic Economic Index, O*NET tasks","Health care tasks were 2.58% of Claude conversations, concentrated in specific, often patient-facing roles, with task adoption averaging 16.92% versus 21.13% globally."
+W4410292214,exclude,E6,,,
+W4410531793,include,,C3,"randomized controlled trial, physicians and medical students, occupational medicine cases","ChatGPT users performed better on specific research questions, but clinical decisions such as filing occupational disease reports were more often correct with own research."
+W4410866127,exclude,E4,,,
+W4411125826,include,,C4,"difference-in-discontinuity, apprenticeship vacancy searches, Switzerland","ChatGPT's launch sharply reduced young people's searches for apprenticeship vacancies, especially in cognitive, language-intensive occupations, without reducing signed contracts, though applicant quality declined."
+W4411219823,include,,C4,"synthetic difference-in-differences, Finnish population data","Two years after ChatGPT's launch, wages and employment in more-exposed Finnish occupations showed no statistically significant changes relative to less-exposed occupations."
+W4411468269,exclude,E4,,,
+W4411629119,exclude,E9,,,
+W4412082463,exclude,E4,,,
+W4412597568,exclude,E9,,,
+W4412765563,exclude,E3,,,
+W4413005142,exclude,E8,,,
+W4413136265,exclude,E9,,,
+W4413776554,exclude,E9,,,
+W4414261129,include,,C2;C3,quantitative analysis of six organizations,"In six organizations, generative AI improved task efficiency by 15-40%, while fully automated processes had 22% higher error or rework rates than augmented ones."
+W4414581856,exclude,E8,,,
+W4414814413,exclude,E2,,,
+W4415016698,exclude,E6,,,
+W4415230402,exclude,E1,,,
+W4415312076,exclude,E8,,,
+W4415780609,include,,C1,"occupation exposure from vacancy data with GPT-4o task ratings, Russia","No Russian tasks or occupations are fully automatable; augmentation potential is highest in culture and entertainment, real estate, and ICT, and rises with wages."
+W4416013061,exclude,E3,,,
+W4416358524,include,,C2,"PLS-SEM survey, 221 professional generative AI users","AI empathy and technology optimism raised perceived performance and benefits, utilitarian benefits alone did not raise usage, and organizational culture moderated effects on usage."
+W4416701508,include,,C2,quantitative association study of workers (no abstract; title only),"No abstract available; the title reports associations between generative AI usage, job demands, job control, and burnout."
+W4417001452,include,,C3,"descriptive and clustering analysis, 100,000-company dataset, 14 countries","Across 100,000 companies in 14 countries, generative AI adoption raised productivity about 18.47% on average, varying by industry, with no significant link to training hours."
+W4417105822,exclude,E9,,,
+W4417314346,include,,C1;C4,"cross-sectional occupation analysis, US white-collar occupations, 2024","Across U.S. white-collar occupations in 2024, generative AI substitutability was significantly negatively correlated with average wage levels."
+W7105583140,include,,C2,"survey-based mediation model, BPO workers (no abstract; title only)","No abstract available; the title reports determinants of generative AI usage behavior among BPO workers, mediated by behavioral intent and moderated by demographics."
+W7108334021,exclude,E9,,,
+W7111634463,exclude,E9,,,
+W7114895590,exclude,E9,,,
+W7117151783,exclude,E9,,,
+W7117737698,include,,C4,"city-occupation-week vacancy panel, staggered difference-in-differences and shift-share IV","Generative AI diffusion reshaped urban labor markets mainly through skill reallocation rather than job destruction, shifting task bundles toward collaborative and coordination-intensive activities."
+W7122852497,exclude,E6,,,
+W7124240871,include,,C2,quantitative mediation study of employees (no abstract; title only),No abstract available; the title reports how generative AI usage relates to job performance through job crafting and work engagement.
+W7125223924,exclude,E2,,,
+W7125582670,exclude,E3,,,
+W7125890920,exclude,E6,,,
+W7126220791,exclude,E4,,,
+W7127127252,include,,C3,"industry panel, 18 industries, South Korea, 2013-2025","Korean industries more exposed to AI-augmentable tasks, many in services, saw short-run productivity increases after 2023, while routine-intensive manufacturing changed little."
+W7127742570,exclude,E9,,,
+W7128422179,exclude,E3,,,
+W7129086711,include,,C3,"randomized online experiment, 1,174 adults, business problem-solving task","AI raised performance for all participants, especially lower-education ones, closing three-quarters of the education gap; lower-education participants retained part of the gain without AI."
+W7131119722,exclude,E4,,,
+W7131835936,exclude,E6,,,
+W7133429020,exclude,E4,,,
+W7133571812,include,,C2,"survey of 385 professionals in coaching, IT programming, and research","ChatGPT was seen as a valuable complementary tool for structured, content-driven tasks across coaching, IT, and research, but not a substitute for expertise."
+W7134286537,exclude,E8,,,
+W7135457643,exclude,E3,,,
+W7138887196,include,,C4,"longitudinal mixed-methods study with surveys, 2020-2024","Professionals shifted from technical execution toward strategic oversight, and statistical analysis shows a 47% increase in demand for hybrid skill sets across industries."
+W7139952938,include,,C1;C3,"mixed methods: survey, occupational econometrics, controlled experiment","Unrestricted AI access led to full task delegation and cut task completion time by 78.6%; routine-task intensity predicted higher automation risk, moderated by wages."
+W7140584470,include,,C2,"cross-sectional online survey, 164 knowledge workers","Generative AI usage frequency showed no significant association with well-being, self-efficacy, or stress, regardless of use context or controls."
+W7143339189,exclude,E3,,,
+W7147135947,include,,C4,"difference-in-differences and event study, Lightcast job postings, US","Postings for occupations with above-median AI substitution scores fell 12% on average after ChatGPT's launch, rising from 6% to 18% by year three."
+W7150714463,include,,C2;C4,"firm-level evidence, US and European service firms (no abstract; title only)",No abstract available; the title reports evidence on LLM adoption and workforce reconfiguration in US and European service firms during macroeconomic shocks.
+W7153117012,exclude,E3,,,
+W7154259751,include,,C4,"text mining of 22,352 Stepstone job postings","Generative AI roles demand 32 distinct competency topics, combining new generative AI-specific skills with established technical and business expertise."
+W7154691056,include,,C4,"job postings corpus text analysis, 2018-2025","AI-related skill mentions such as prompt engineering rose sharply after 2021 in job postings, while routine tasks like data entry declined."
+W7155413231,include,,C3,quasi-experiment on coding (no abstract; title only),No abstract available; the title reports quasi-experimental evidence on generative AI and labour productivity in coding.
+W7156040631,exclude,E9,,,
+W7160159314,include,,C2,"online survey of programmers, structural equation modeling","Programmers who used generative AI more often at work reported higher occupational self-efficacy and sense of agency, with agency partially mediating the link."
+W7160338000,include,,C2;C3,"survey of 200 SME decision-makers, PLS-SEM and double machine learning","Organizational support most strongly predicted SME productivity gains, while the double machine learning effect of generative AI adoption alone was positive but modest."
+W7160554447,exclude,E4,,,
+W7160865191,exclude,E4,,,
+W7161111143,exclude,E4,,,
+W7161332129,exclude,E4,,,
+W7161706146,exclude,E3,,,
+W7162226869,exclude,E6,,,
+W7162608884,exclude,E8,,,
+W7162764973,exclude,E2,,,
+W7163197365,exclude,E6,,,
+W7163545718,exclude,E3,,,
+W7163768392,exclude,E9,,,
+W7164024408,include,,C4,"labor market evidence, Brazil (no abstract; title only)",No abstract available; the title reports evidence on early labor-market responses to generative AI in Brazil.
+W7164502890,include,,C2,"quantitative moderation study, Ghanaian public sector employees (no abstract; title only)","No abstract available; the title reports how generative AI tool usage relates to employee productivity in Ghana's public sector, moderated by prompt engineering."
+W7164825729,exclude,E4,,,
+W7165540920,exclude,E4,,,
+W7165775905,exclude,E6,,,
+W7166229471,exclude,E8,,,
+W7166692775,include,,C2,"survey of 120 hybrid employees, East Java, regression",Higher generative AI usage intensity significantly reduced burnout and increased job satisfaction among hybrid employees.
+W7167270328,include,,C2;C3,"mixed-methods field study, professional developers","In-code suggestions and chat prompting each improved developers' task efficiency and reduced perceived workload, but combining both within a task diminished benefits."
+W7167480657,exclude,E6,,,
+W7167717960,include,,C4,"job postings panel, UK, 2017-2025","After ChatGPT's release, demand for creativity and AI skills became more positively associated in UK postings, especially in high-skill areas and creative clusters."
+W7167813174,exclude,E3,,,
+W7168141894,include,,C2,"UTAUT2 survey of Bangladeshi freelancers, structural equation modeling","Hedonic motivation and facilitating conditions drove freelancers' generative AI adoption, and adoption strongly increased perceived success, amplified by digital support systems."
+W7168240497,exclude,E9,,,
+W7169493062,exclude,E9,,,
+W7169839230,include,,C3,"longitudinal multi-case study with telemetry, three agile teams","After generative AI adoption, three agile teams showed sharply higher performance and perceived efficiency with flat developer activity over 13 months."
+W7170596143,exclude,E9,,,
+W7171619200,exclude,E9,,,
+W7171708252,exclude,E9,,,
+W7171790314,exclude,E6,,,
+W7196943340,exclude,E3,,,
+W7202027162,exclude,E8,,,
+W7202370372,include,,C2;C3,"regression analysis of public enterprise adoption dataset, 2022-2024","Organizations implementing generative AI saw productivity gains of up to 28%, with skill requirements shifting toward digital literacy, problem-solving, and AI tool administration."
+W7203564577,include,,C1;C4,"occupation-level exposure and wage growth analysis, US (no abstract; title only)",No abstract available; the title reports how LLM-related AI exposure relates to wage growth across U.S. occupations since 2019/2022.
+W7203746319,exclude,E8,,,
+W7203920161,include,,C3,"online randomized experiment, 505 German workers","LLM use reduced decision-making autonomy, information processing, and decision-making performance but decreased role overload; voluntary use mitigated the negative effects."
+W7204167092,include,,C2,"survey of 482 online gig workers, SEM and logistic regression","Among 482 online gig workers, higher AI usage proportion and longer AI experience mitigated substitution anxiety, while liability ambiguity heightened concerns."
+W7204279390,include,,C3,empirical comparison of coding assistants (no abstract; title only),"No abstract available; the title reports an empirical comparison of generative AI coding assistants on development efficiency, code quality, and developer productivity."
+W7204871436,include,,C3,firm-level data analysis (no abstract; title only),"No abstract available; the title reports firm-level evidence on generative AI, net productivity, and firm valuation."
+W7204973624,exclude,E4,,,
+W7208065196,exclude,E4,,,
+W7208781049,include,,C4,descriptive survey of 80 freelance and professional artists,"Many artists reported no effect of AI on their work yet, but nearly one-third experienced a decline in client opportunities."
+W7211965845,exclude,E8,,,
+W7212071369,exclude,E9,,,
+W7212396498,exclude,E8,,,
+W7213218698,exclude,E8,,,
+W7213444759,exclude,E4,,,
+W7213655271,exclude,E9,,,
+W7214070818,exclude,E8,,,
+W7214227335,include,,C1,"occupation exposure measure, 674 O*NET tasks scored by LLMs","Many civil and environmental engineering occupations score high on technical AI suitability but remain heavily constrained by liability, compliance, and sign-off requirements."
+W7214571042,exclude,E4,,,
+W7214679474,exclude,E8,,,
+W7214925417,exclude,E4,,,
+W7215041518,exclude,E9,,,
+W7215855118,include,,C3,"mixed methods: leader interviews, survey of 157 knowledge workers, 18 case studies","Organizations using comprehensive strategic approaches achieved 3.2 times higher ROI, and higher-status knowledge workers gained 27% more augmentation benefits than routine workers."
+W7216645778,exclude,E3,,,
+W7217837316,exclude,E3,,,
+W7219712766,include,,C2,"three-wave time-lagged survey, 350 knowledge workers, Pakistan","Professional self-efficacy and meaningful work decreased with greater generative AI reliance, with self-efficacy mediating half the effect and AI literacy buffering it."
+W7220089978,exclude,E4,,,
+W7220398433,include,,C4,"single-firm case study, WARN layoff notices and job postings, Amazon IT workforce","Amazon tech layoffs concentrated in software development and program management, while openings shifted toward IT support, machine learning, security, and hardware roles."
+W7220806448,exclude,E6,,,
+W7221052119,include,,C4,"continuous difference-in-differences, worker panel, Korea, 2018-2024",Workers in occupations with higher LLM exposure saw statistically significant relative declines in real hourly wages in 2023 and 2024.
+W7221317782,exclude,E6,,,
+W7221566418,include,,C3,"field experiment, 673 IT apprentices, German vocational schools","AI access raised productivity across task types, including 26-31 percentage points on tasks beyond apprentices' formal training, without reducing task comprehension."
+W7222039953,include,,C4,"online job advertisements, India (no abstract; title only)",No abstract available; the title reports evidence from large-scale online job advertisements on generative AI and the restructuring of skill demand in India.
+W7222497803,exclude,E4,,,
+W7222926333,include,,C4,job postings analysis (no abstract; title only),No abstract available; the title reports that generative AI raised experience requirements in job postings.
+W7223122708,exclude,E9,,,
+W7223287849,exclude,E8,,,
+W7223686125,exclude,E4,,,
+W7224112738,exclude,E4,,,
+W7225004129,include,,C2,"survey of 250 employees across sectors, regression and mediation","Generative AI adoption, task automation, and decision support significantly enhanced workforce productivity, which mediated the link between adoption and organizational performance."
+W7225110992,exclude,E8,,,
+W7225183184,exclude,E4,,,
+W4366826103,exclude,E8,,,
+W4380715494,include,,C2,"MTurk summarization task, keystroke and synthetic-text detection",An estimated 33-46% of crowd workers used LLMs when completing an abstract summarization task on Amazon Mechanical Turk.
+W4384341179,exclude,E6,,,
+W4385711176,exclude,E9,,,
+W4387272432,exclude,E9,,,
+W4388240551,include,,C3,"experiment, UK labor market (title only)",No abstract; title reports experimental evidence that generative AI's productivity effects are not a great equalizer in the UK labor market.
+W4390671601,exclude,E6,,,
+W4391761853,exclude,E2,,,
+W4392568859,exclude,E4,,,
+W4393234096,include,,C3,"field experiments, Microsoft and Accenture developers","Developers given Copilot access completed 12.92-21.83% more pull requests weekly at Microsoft and 7.51-8.69% at Accenture, though estimates are imprecise."
+W4393934962,exclude,E7,,,
+W4394805530,exclude,E2,,,
+W4396554471,exclude,E9,,,
+W4396885258,exclude,E9,,,
+W4399374709,exclude,E2,,,
+W4399723222,include,,C3,"lab user study, 24 programmers",Programmers completing Python tasks with Copilot or a GPT-3 conversational system showed significantly higher productivity metrics than with a web browser alone.
+W4399969696,exclude,E2,,,
+W4400862659,exclude,E7,,,
+W4401783754,exclude,E9,,,
+W4402263641,include,,C2;C3,developer survey and lab study,"Survey found widespread adoption of AI coding assistants; in the lab, developers using a poisoned ChatGPT-like tool included more insecure code."
+W4402960095,exclude,E3,,,
+W4403423340,exclude,E6,,,
+W4403802075,exclude,E6,,,
+W4404217197,exclude,E8,,,
+W4404405278,include,,C3,"observational, live security operations data","Generative AI tool adoption was associated with a 30.13% reduction in security incident mean time to resolution, though causal identification is limited."
+W4404916120,exclude,E3,,,
+W4405255040,include,,C4,"job advertisements text mining, US 2023","US job advertisements from May to December 2023 sought five ChatGPT-related skill sets, from general familiarity to prompt engineering and product development."
+W4405950481,exclude,E8,,,
+W4406042038,exclude,E9,,,
+W4406893601,include,,C4,"freelance platform job postings, counterfactual trend","After ChatGPT's launch, freelance demand fell 20-50% for substitutable skills like writing and translation, and rose only in complementary or unaffected clusters."
+W4407195883,exclude,E2,,,
+W4407687648,include,,C2,crowd work study of LLM use prevalence,"Crowd workers often use LLMs, and this use can homogenize their output."
+W4408086402,exclude,E9,,,
+W4408652739,exclude,E9,,,
+W4409069825,exclude,E9,,,
+W4409338548,exclude,E9,,,
+W4409523018,include,,C4,labor market effects study (title only),No abstract; title reports that large language models have had small labor market effects.
+W4409766592,include,,C2,"survey, interviews, and usage data, US national laboratory",Usage data for the lab's internal generative AI interface showed small but increasing use by Science and Operations employees.
+W4410015324,exclude,E9,,,
+W4410302022,exclude,E6,,,
+W4410802360,exclude,E9,,,
+W4410958249,include,,C2,"three-wave employee survey, China","In a three-wave Chinese survey, employee collaboration with generative AI was negatively related to helping behavior and positively related to family involvement."
+W4411156322,include,,C3,"experiment, 320 small business users","AI assistance increased completion likelihood and speed for text-heavy tasks, not other tasks, with larger completion gains for less proficient users."
+W4411243997,exclude,E9,,,
+W4411505864,exclude,E9,,,
+W4411652299,exclude,E9,,,
+W4412357824,exclude,E9,,,
+W4412647175,exclude,E8,,,
+W4412800640,exclude,E4,,,
+W4413051191,exclude,E8,,,
+W4413343127,exclude,E6,,,
+W4414051678,include,,C4,US résumé and job posting data (title only),No abstract; title reports evidence from US résumé and job posting data that generative AI is seniority-biased technological change.
+W4414359645,exclude,E1,,,
+W4414696196,exclude,E9,,,
+W4414827119,exclude,E3,,,
+W4415022193,exclude,E4,,,
+W4415250194,include,,C2,two surveys of knowledge workers,"Knowledge workers reported using LLMs for tasks like generating code or improving text, and envisioned future LLM integration into workflows and data."
+W4415371944,exclude,E8,,,
+W4415780860,exclude,E4,,,
+W4416032042,include,,C1,RAG-grounded LLM scoring of US federal occupations,"Generative AI primarily complements and augments federal occupations, with limited substitution; even top-substitutivity occupations show only partial automation of routine subtasks."
+W4416368797,include,,C2,"survey, telemetry, and interviews, Microsoft product managers","Surveys and telemetry document Microsoft product managers' generative AI adoption rates and use cases, and how they decide which tasks to delegate."
+W4416885736,exclude,E9,,,
+W4417006772,include,,C4,Freelancer.com job posts and users,"Analysis of 1.8 million Freelancer.com job posts identifies emerging generative AI jobs, with ChatGPT holding the leading position among them."
+W4417180585,exclude,E6,,,
+W4417455063,exclude,E4,,,
+W7105701980,exclude,E6,,,
+W7108469439,exclude,E6,,,
+W7112366578,exclude,E6,,,
+W7114917319,exclude,E9,,,
+W7117161394,exclude,E8,,,
+W7117882442,exclude,E3,,,
+W7123344029,exclude,E4,,,
+W7124241248,exclude,E4,,,
+W7125368620,include,,C3,"quasi-experimental, public administration (title only)","No abstract; title indicates a quasi-experimental analysis of generative AI and bureaucratic productivity, with results not stated."
+W7125672850,exclude,E9,,,
+W7125947003,include,,C1,"LLM exposure, Canadian labor force (title only)",No abstract; title indicates an analysis of how LLM exposure relates to precarious occupations in the Canadian labor force.
+W7126242248,exclude,E8,,,
+W7127133016,exclude,E4,,,
+W7127816259,exclude,E8,,,
+W7128509825,exclude,E9,,,
+W7129753391,exclude,E4,,,
+W7131414630,exclude,E6,,,
+W7131867455,include,,C2;C3,"three field experiments, software developers","Across three experiments with 4,867 developers, the AI coding assistant raised completed tasks 26.08%; less experienced developers adopted more and gained more."
+W7133434046,exclude,E9,,,
+W7134102770,exclude,E4,,,
+W7134956476,exclude,E9,,,
+W7136882846,include,,C4,EU Labour Force Survey (title only),"No abstract; title reports EU-LFS evidence on seniority bias, framing generative AI as an equalizer in cognitive work."
+W7138903189,exclude,E6,,,
+W7140233004,exclude,E6,,,
+W7140804385,exclude,E4,,,
+W7143393640,include,,C2,three-wave employee survey,"Interactions with generative AI raised creative performance through harmonious passion and lowered it through obsessive passion, with AI knowledge as moderator."
+W7147656113,exclude,E9,,,
+W7150961886,exclude,E6,,,
+W7153124636,exclude,E9,,,
+W7154324117,include,,C2,"survey of US professionals, fsQCA","The extent of workplace LLM use is age-sensitive, shaped by AI literacy, autonomy, and tenure, while innovative use depends more on contextual conditions."
+W7154824962,exclude,E6,,,
+W7155422337,exclude,E9,,,
+W7156054945,include,,C1;C4,"multi-model LLM exposure replication, difference-in-differences","Three frontier models scoring identical tasks yield a 3.6-fold divergence in mean exposure, and downstream difference-in-differences estimates vary 2.4-fold or flip sign."
+W7160184820,include,,C4,"content analysis of 703 job postings, North America, EEA, UK","In 703 generative AI job postings, cloud infrastructure, model deployment, and security and compliance skills formed a shared backbone; prompt-interaction skills stayed niche."
+W7160419386,exclude,E6,,,
+W7160617243,exclude,E6,,,
+W7160869437,exclude,E9,,,
+W7161111796,exclude,E4,,,
+W7161472773,exclude,E8,,,
+W7161852120,exclude,E4,,,
+W7162230543,include,,C4,"job postings panel, US, difference-in-differences","Following generative AI diffusion, occupational hard-skill portfolio size contracted and soft-skill diversity increased; reconfiguring occupations earned a 23.6% wage premium."
+W7162611053,exclude,E8,,,
+W7162770264,include,,C2,survey of 276 corporate R&D employees,"Workload and organizational support positively influenced R&D employees' generative AI usage, which in turn enhanced innovative performance."
+W7163212377,exclude,E9,,,
+W7163611439,exclude,E6,,,
+W7163849724,exclude,E6,,,
+W7164121664,include,,C3,"performance metrics, 150 software engineers",AI assistance accelerated routine coding and boilerplate generation by up to 45% but increased code review duration by 15%.
+W7164570945,include,,C1;C4,exposure indices mapped to India PLFS 2025,"Among 83,000 employed Indian graduates, Scheduled Caste and Tribe graduates are 0.24-0.37 standard deviations less exposed to generative AI than upper-caste graduates."
+W7164898989,exclude,E4,,,
+W7165617728,exclude,E9,,,
+W7165940931,exclude,E9,,,
+W7166277759,exclude,E3,,,
+W7166802770,include,,C4,"job postings, Latin America, interrupted time series","After ChatGPT, AI job openings did not substantially increase; instead, AI skill labels shifted, with traditional skills declining and generative AI labels expanding."
+W7167339362,exclude,E6,,,
+W7167517485,exclude,E6,,,
+W7167736818,exclude,E8,,,
+W7167825875,include,,C4,"administrative registers, Norway, difference-in-differences",Norwegian register data show no robust employment displacement of young workers in highly AI-exposed occupations after ChatGPT's release.
+W7168144916,exclude,E4,,,
+W7168288426,exclude,E9,,,
+W7169675894,exclude,E6,,,
+W7169921001,exclude,E8,,,
+W7171222967,exclude,E9,,,
+W7171643112,exclude,E9,,,
+W7171717920,include,,C4,online job market data (title only),"No abstract; title reports evidence from online job markets on generative AI and labor demand, with results not stated."
+W7172318278,include,,C3,"author publication panel, multiple quasi-experimental designs",A positive association between LLM adoption and authors' scientific productivity persists across designs immune to stopping-time selection; pre-ChatGPT placebos return nulls.
+W7201850661,include,,C2,"survey of 200 Indonesian MSMEs, PLS-SEM","Perceived usefulness and technological readiness raised generative AI adoption intensity, but adoption intensity showed no direct effect on MSME productivity."
+W7202118768,exclude,E9,,,
+W7202388112,exclude,E3,,,
+W7203570702,exclude,E6,,,
+W7203785573,exclude,E9,,,
+W7203928855,exclude,E2,,,
+W7204188904,exclude,E2,,,
+W7204455976,exclude,E6,,,
+W7204874247,include,,C2,survey of 412 knowledge workers,"Intensity of generative AI use was strongly and positively associated with self-reported productivity, partly mediated by knowledge-management effectiveness."
+W7205509152,exclude,E9,,,
+W7208096698,exclude,E8,,,
+W7211215750,include,,C2,"usage telemetry, 23,563 employees, professional services firm",Telemetry identified five stable generative AI user archetypes; training completion was associated with 22% higher odds of upward archetype transition.
+W7211976430,exclude,E4,,,
+W7212131247,include,,C3,"experiment, 30 veterinarians, RAG-based LLM agent","Veterinarians' clinical records written with the LLM agent scored significantly higher on quality metrics, and cognitive load fell by over 40%."
+W7212397657,exclude,E4,,,
+W7213222861,exclude,E6,,,
+W7213485553,include,,C1,"occupation exposure from AI benchmarks, Europe 2008-2024","AI exposure rose exponentially across all occupational categories from 2008 to 2024, with high-skilled occupations more exposed than elementary ones."
+W7213772427,exclude,E9,,,
+W7214073623,exclude,E6,,,
+W7214325741,exclude,E4,,,
+W7214596259,include,,C2,"scale validation, two German employee samples",The nine-item motives scale showed acceptable reliability and validity; hedonic-social motives predicted momentary and later generative AI use beyond AI literacy.
+W7214795574,include,,C2,"association study, office workers (title only)",No abstract; title indicates a study of the association between ChatGPT usage and perceived stress among Ho Chi Minh City office workers.
+W7214926983,exclude,E6,,,
+W7215097774,include,,C2,"survey of 404 employees, Kabul, SEM","Frequency and depth of generative AI adoption were positively associated with employee productivity, partly through digital skills; AI trust did not moderate."
+W7216207537,include,,C1,"patent-task semantic matching, 923 occupations","LLM patent exposure is highest for high-skill, knowledge-intensive occupations, exceeding 50% in computer and mathematical fields, and lowest for physical roles."
+W7217158225,exclude,E4,,,
+W7217990282,exclude,E9,,,
+W7219941863,exclude,E4,,,
+W7220261405,include,,C2,"descriptive survey, 365 academic staff",Academic staff were aware of ChatGPT in only some areas and did not utilize it to enhance their job performance.
+W7220444759,exclude,E2,,,
+W7220857460,exclude,E3,,,
+W7221092959,exclude,E6,,,
+W7221454191,exclude,E8,,,
+W7221571957,include,,C2,"cross-sectional survey, 384 employees","Employees reported very high ChatGPT-assisted work, which positively predicted task efficiency, partly mediated through lower cognitive workload."
+W7222058490,include,,C2,"survey of 1,275 content-industry freelancers","Among 528 generative AI users, higher weekly use frequency was associated with more positive ratings of time savings and productivity."
+W7222778378,exclude,E4,,,
+W7222953082,include,,C4,"Quarterly Workforce Indicators, US industries","After 2022, young workers' stable hires fell relative to older workers in exposed industries, concentrated in an employment-base trend predating ChatGPT."
+W7223123316,exclude,E6,,,
+W7223376392,include,,C4,"two field experiments, cover letters","LLMs improved cover-letter signal quality, especially for lower-quality applicants, but did not increase interview invitations, reducing signal informativeness."
+W7223702796,include,,C2,"Copilot rollout behavioral data, staggered difference-in-differences","Generative AI increased collaboration time across channels; users interacted with more colleagues, with less clustered networks concentrated on stronger prior ties."
+W7224237360,exclude,E9,,,
+W7225018889,exclude,E4,,,
+W7225129904,include,,C3,"industrial data, 1,400 engineers with control group","Generative AI tool use can raise productivity and often narrows output dispersion among engineers, varying by seniority, after an initial adoption dip."
+W7225188844,exclude,E4,,,

@@ -33,7 +33,7 @@ DIM_NAME = {"P": "Physical embodiment", "S": "Social and emotional context",
             "C": "Novel creativity", "J": "High-stakes judgment", "R": "Routine information work"}
 MEASURES = [("beta_human", "Technical exposure (Eloundou et al.)", "#6250d6", "o"),
             ("automation", "Automation potential (Eloundou et al.)", "#008300", "s"),
-            ("copilot_applic", "Observed AI use (Tomlinson et al.)", "#e87ba4", "D")]
+            ("copilot_applic", "Copilot applicability (Tomlinson et al.)", "#e87ba4", "D")]
 
 
 def weighted_pct(x, w):
@@ -83,7 +83,7 @@ def figure_exposure(df, rng):
              "Business and financial operations": "Business and financial operations",
              "Educational instruction and library": "Education and library"}
     legend_label = {"beta_human": "Technical exposure", "automation": "Automation potential",
-                    "copilot_applic": "Observed AI use"}
+                    "copilot_applic": "Copilot applicability"}
     fig, ax = plt.subplots(figsize=(TEXTWIDTH_IN, 4.7))
     offs = [0.24, 0.0, -0.24]
     for (m, label, col, mk), off in zip(MEASURES, offs):
@@ -125,12 +125,16 @@ def figure_weights():
               "beta_gpt4": "Technical exposure, GPT-4 raters",
               "lm_aioe": "Language-modeling AIOE",
               "automation": "Automation potential",
-              "copilot_applic": "Observed AI use, overall",
-              "copilot_applic_user": "Observed use: AI assists worker",
-              "copilot_applic_ai": "Observed use: AI performs activity",
-              "aei_observed": "Observed exposure, Claude usage"}
+              "copilot_applic": "Copilot applicability, overall",
+              "copilot_applic_user": "Copilot applicability, AI assists",
+              "copilot_applic_ai": "Copilot applicability, AI performs",
+              "aei_observed": "Observed exposure, Claude"}
     fig, axes = plt.subplots(1, 4, figsize=(TEXTWIDTH_IN, 3.2), sharey=True, sharex=True)
     y = np.arange(len(order))[::-1]
+    # common axis wide enough for every interval (no clipping)
+    lo_all = min(res.loc[order, f"lo_x{k}"].min() for k in "PSCJ")
+    hi_all = max(res.loc[order, f"hi_x{k}"].max() for k in "PSCJ")
+    xlim = (min(-1.0, np.floor(lo_all * 5) / 5 - 0.1), max(4.4, np.ceil(hi_all * 5) / 5 + 0.1))
     for ax, k in zip(axes, "PSCJ"):
         est = res.loc[order, f"w_x{k}"].to_numpy()
         lo = res.loc[order, f"lo_x{k}"].to_numpy()
@@ -142,7 +146,7 @@ def figure_weights():
         ax.set_title(DIM_NAME[k].replace(" and ", " and\n") if k == "S" else DIM_NAME[k].replace(" ", "\n", 1),
                      pad=4)
         style_axis(ax)
-        ax.set_xlim(-1.0, 4.4)
+        ax.set_xlim(*xlim)
         ax.set_xticks([0, 1, 2, 3, 4])
     axes[0].set_yticks(y)
     axes[0].set_yticklabels([labels[o] for o in order])

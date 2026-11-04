@@ -15,7 +15,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "output/validation"
 KEY = Path(sys.argv[3]) if len(sys.argv) > 3 else ROOT / "output/answer_key"
-CODERS = ["coder_A", "coder_B"]  # coder A is the author; coder B is a colleague
+CODERS = ["coder_A", "coder_B"]  # coder A is the author; coder B is the research assistant
 
 RUBRIC = [
     ("P", "Physical embodiment",

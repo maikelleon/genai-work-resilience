@@ -10,9 +10,12 @@ Search (run 4 November 2026 through the OpenAlex REST API; see docs/search_proto
   API filter: publication_year:2023-2026,title.search:<query>, 200 records per page.
 
 Usage
-  python -I code/09_literature_search.py <root> fetch    # re-run the search (needs network)
-  python -I code/09_literature_search.py <root> rules    # deterministic screening rules
-  python -I code/09_literature_search.py <root> prisma   # counts after title/abstract screening
+  python -I code/09_literature_search.py <root> fetch       # re-run the search (needs network)
+  python -I code/09_literature_search.py <root> rules       # deterministic screening rules
+  python -I code/09_literature_search.py <root> studies     # merge versions, add other sources
+  python -I code/09_literature_search.py <root> prisma      # counts and flow figure after screening
+  python -I code/09_literature_search.py <root> checkbook   # blind sample for a human screening check
+  python -I code/09_literature_search.py <root> checkstats  # agreement once the check is returned
 
 The retrieved record list (data_raw/openalex/openalex_search_2026-11-04.json) is the
 snapshot used in the paper. OpenAlex is updated continuously, so a new run returns a
@@ -111,27 +114,208 @@ def rules():
 
 
 def prisma():
+    """Screening counts (PRISMA 2020 flow) and the flow figure."""
     allr = pd.read_csv(OUT / "records_all.csv")
     ts = pd.read_csv(OUT / "title_screen_decisions.csv")
     ab = pd.read_csv(OUT / "abstract_screen_decisions.csv")
-    other = pd.read_csv(OUT / "other_sources.csv") if (OUT / "other_sources.csv").exists() else None
+    studies = pd.read_csv(OUT / "included_studies.csv")
+    rules_out = allr.loc[allr["rule_decision"] == "exclude", "rule_reason"].value_counts()
+    inc = ab[ab["decision"] == "include"]
     out = {
         "identified_openalex": int(len(allr)),
-        "excluded_by_rules": allr.loc[allr["rule_decision"] == "exclude", "rule_reason"].value_counts().to_dict(),
+        "excluded_by_rules": {k: int(v) for k, v in rules_out.items()},
         "title_screened": int(len(ts)),
         "title_excluded": int((ts["decision"] == "exclude").sum()),
+        "title_exclusion_reasons": {k: int(v) for k, v in
+                                    ts.loc[ts["decision"] == "exclude", "reason"].value_counts().items()},
         "abstract_screened": int(len(ab)),
         "abstract_excluded": int((ab["decision"] == "exclude").sum()),
-        "abstract_exclusion_reasons": ab.loc[ab["decision"] == "exclude", "reason"].value_counts().to_dict(),
-        "included_openalex": int((ab["decision"] == "include").sum()),
+        "abstract_exclusion_reasons": {k: int(v) for k, v in
+                                       ab.loc[ab["decision"] == "exclude", "reason"].value_counts().items()},
+        "records_included": int(len(inc)),
+        "studies_from_search": int((studies["source"] == "search").sum()),
+        "studies_from_other_sources": int((studies["source"] == "other").sum()),
+        "studies_included": int(len(studies)),
+        "studies_by_category": {k: int(studies["category"].str.contains(k).sum()) for k in ["C1", "C2", "C3", "C4"]},
     }
-    inc = ab[ab["decision"] == "include"]
-    out["included_by_category"] = inc["category"].value_counts().to_dict()
-    if other is not None:
-        out["other_sources_included"] = int(len(other))
     json.dump(out, open(OUT / "prisma_counts.json", "w"), indent=2)
     print(json.dumps(out, indent=1))
+    flow_figure(out)
+
+
+def flow_figure(c):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import FancyBboxPatch
+    plt.rcParams.update({"font.family": "serif", "font.serif": ["cmr10"], "mathtext.fontset": "cm",
+                         "font.size": 7.2, "pdf.fonttype": 42, "axes.unicode_minus": False})
+    edge, fill, accent, accent_fill = "#52514e", "#f3f2ee", "#2a78d6", "#eaf2fc"
+    fig, ax = plt.subplots(figsize=(372.0 / 72.27, 3.0))
+    ax.set_xlim(0, 100)
+    ax.set_ylim(1, 99)
+    ax.axis("off")
+
+    def box(x, y, w, h, text, color=edge, face=fill):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.3,rounding_size=1.0",
+                                    linewidth=0.7, edgecolor=color, facecolor=face))
+        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", linespacing=1.3)
+
+    def arrow(x0, y0, x1, y1):
+        ax.annotate("", xy=(x1, y1), xytext=(x0, y0),
+                    arrowprops=dict(arrowstyle="-|>", color=edge, lw=0.7, shrinkA=0, shrinkB=0,
+                                    mutation_scale=7))
+
+    names = {"E1": "not generative AI", "E2": "no work outcome", "E3": "education setting",
+             "E4": "not empirical", "E5": "HR technology", "E6": "attitudes only",
+             "E7": "model accuracy", "E8": "other reason", "E9": "no abstract"}
+
+    def reasons(d):
+        items = sorted(d.items(), key=lambda kv: -kv[1])
+        top = [f"{names[k]} {v:,}" for k, v in items[:2]]
+        nxt = [f"{names[k]} {v:,}" for k, v in items[2:4]]
+        rest = sum(v for _, v in items[4:])
+        if rest:
+            nxt.append(f"further reasons {rest:,}")
+        return "; ".join(top) + "\n" + "; ".join(nxt)
+
+    r = c["excluded_by_rules"]
+    lx, lw, rx, rw, h = 2, 34, 43, 55, 16
+    rows = [80, 55, 30, 5]
+    box(lx, rows[0], lw, h, f"Records identified in OpenAlex\ntitle search, 2023 to 2026\n(n = {c['identified_openalex']:,})")
+    box(rx, rows[0], rw, h, f"Removed before screening (n = {sum(r.values()):,})\n"
+        f"document type {r.get('R1 document type', 0):,}; duplicate title {r.get('R3 duplicate title', 0):,}\n"
+        f"not English {r.get('R2 not English', 0):,}")
+    box(lx, rows[1], lw, h, f"Titles screened\n(n = {c['title_screened']:,})")
+    box(rx, rows[1], rw, h, f"Excluded at title stage (n = {c['title_excluded']:,})\n"
+        + reasons(c["title_exclusion_reasons"]))
+    box(lx, rows[2], lw, h, f"Abstracts screened\n(n = {c['abstract_screened']:,})")
+    box(rx, rows[2], rw, h, f"Excluded at abstract stage (n = {c['abstract_excluded']:,})\n"
+        + reasons(c["abstract_exclusion_reasons"]))
+    box(lx, rows[3], lw, h, f"Studies included (n = {c['studies_included']:,})\n"
+        f"{c['studies_from_search']:,} studies from {c['records_included']:,} records\n"
+        f"plus {c['studies_from_other_sources']:,} from other sources", color=accent, face=accent_fill)
+    box(rx, rows[3], rw, h, f"Studies from other sources (n = {c['studies_from_other_sources']:,})\n"
+        "data sources of this paper and\nreference lists of included studies")
+    for y0, y1 in zip(rows[:-1], rows[1:]):
+        arrow(lx + lw / 2, y0 - 0.6, lx + lw / 2, y1 + h + 0.6)
+    for y in rows[:3]:
+        arrow(lx + lw + 0.6, y + h / 2, rx - 0.6, y + h / 2)
+    arrow(rx - 0.6, rows[3] + h / 2, lx + lw + 0.6, rows[3] + h / 2)
+    fig.subplots_adjust(left=0.005, right=0.995, top=0.995, bottom=0.005)
+    fig.savefig(ROOT / "output/figures/fig_prisma.pdf")
+    fig.savefig(ROOT / "output/figures/fig_prisma.png", dpi=200)
+    plt.close(fig)
+
+
+def studies():
+    """Merge versions of one study among the included records and add the studies identified
+    from other sources (docs/other_sources.csv)."""
+    from rapidfuzz import fuzz
+    rec = pd.read_csv(OUT / "records_all.csv")
+    ab = pd.read_csv(OUT / "abstract_screen_decisions.csv")
+    inc = ab[ab["decision"] == "include"].merge(
+        rec[["id", "doi", "title", "year", "type", "venue", "cited_by", "first_author"]], on="id")
+    inc["norm"] = inc["title"].map(normalize)
+    inc["surname"] = inc["first_author"].fillna("").str.split().str[-1].str.lower()
+    inc["type_rank"] = inc["type"].map(TYPE_PRIORITY).fillna(9)
+    inc = inc.sort_values(["type_rank", "cited_by"], ascending=[True, False]).reset_index(drop=True)
+    group = list(range(len(inc)))
+    for i in range(len(inc)):
+        for j in range(i):
+            same_author = inc.at[i, "surname"] == inc.at[j, "surname"] and inc.at[i, "surname"] != ""
+            if same_author and fuzz.token_sort_ratio(inc.at[i, "norm"], inc.at[j, "norm"]) >= 85:
+                group[i] = group[j]
+                break
+    # versions with different titles, merged after manual review (docs/study_merges.csv)
+    merges = pd.read_csv(ROOT / "docs/study_merges.csv")
+    pos = {rid: k for k, rid in enumerate(inc["id"])}
+    for _, m in merges.iterrows():
+        if m["keep"] in pos and m["merge"] in pos:
+            target = group[pos[m["keep"]]]
+            src = group[pos[m["merge"]]]
+            group = [target if g == src else g for g in group]
+    inc["group"] = group
+    rows = []
+    for g, sub in inc.groupby("group", sort=False):
+        lead = sub.iloc[0]
+        rows.append({"study": f"S{len(rows) + 1:03d}", "source": "search", "id": lead["id"],
+                     "records": ";".join(sub["id"]), "first_author": lead["first_author"],
+                     "year": int(lead["year"]), "title": lead["title"], "venue": lead["venue"],
+                     "doi": lead["doi"], "cited_by": int(sub["cited_by"].max()),
+                     "category": ";".join(sorted(set(";".join(sub["category"].fillna("")).split(";")) - {""})),
+                     "design": lead["design"], "finding": lead["finding"]})
+    other = pd.read_csv(ROOT / "docs/other_sources.csv")
+    for _, r in other.iterrows():
+        rows.append({"study": f"S{len(rows) + 1:03d}", "source": "other", "id": "", "records": "",
+                     "first_author": r["first_author"], "year": int(r["year"]), "title": r["title"],
+                     "venue": r["venue"], "doi": r["doi"], "cited_by": None, "category": r["category"],
+                     "design": r["design"], "finding": r["finding"]})
+    out = pd.DataFrame(rows)
+    out.to_csv(OUT / "included_studies.csv", index=False)
+    print("included records:", len(inc), "studies from search:", (out["source"] == "search").sum(),
+          "from other sources:", (out["source"] == "other").sum())
+
+
+def checkbook():
+    """Blind sample for a human check of the AI-assisted screening: 50 records included at the
+    abstract stage, 25 excluded at the abstract stage, 25 excluded at the title stage."""
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Font, PatternFill
+    from openpyxl.worksheet.datavalidation import DataValidation
+    rec = pd.read_csv(OUT / "records_all.csv")
+    ts = pd.read_csv(OUT / "title_screen_decisions.csv")
+    ab = pd.read_csv(OUT / "abstract_screen_decisions.csv")
+    a_inc = ab[ab["decision"] == "include"].sample(n=50, random_state=20261104)
+    a_exc = ab[ab["decision"] == "exclude"].sample(n=25, random_state=20261104)
+    t_exc = ts[ts["decision"] == "exclude"].sample(n=25, random_state=20261104)
+    key = pd.concat([a_inc.assign(stage="abstract"), a_exc.assign(stage="abstract"),
+                     t_exc.assign(stage="title")])[["id", "decision", "reason", "stage"]]
+    key = key.sample(frac=1, random_state=7).reset_index(drop=True)
+    key = key.merge(rec[["id", "title", "year", "venue", "doi"]], on="id", how="left")
+    key.insert(0, "item", range(1, len(key) + 1))
+    key.to_csv(OUT / "screening_check_answer_key.csv", index=False)
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "Screening"
+    ws["A1"] = "Screening check: decide include or exclude for each record using docs/search_protocol.md"
+    ws["A1"].font = Font(bold=True)
+    head = ["#", "Title", "Year", "Venue", "DOI or OpenAlex ID", "Your decision", "Reason code (if exclude)"]
+    for j, h in enumerate(head, start=1):
+        c = ws.cell(row=3, column=j, value=h)
+        c.font = Font(bold=True, color="FFFFFF")
+        c.fill = PatternFill("solid", fgColor="1F4E79")
+    dv = DataValidation(type="list", formula1='"include,exclude"', allow_blank=True)
+    ws.add_data_validation(dv)
+    for i, r in key.iterrows():
+        row = 4 + i
+        vals = [r["item"], r["title"], r["year"], r["venue"],
+                r["doi"] if isinstance(r["doi"], str) else "https://openalex.org/" + r["id"]]
+        for j, v in enumerate(vals, start=1):
+            ws.cell(row=row, column=j, value=v).alignment = Alignment(wrap_text=(j == 2), vertical="top")
+        dv.add(ws.cell(row=row, column=6))
+    for col, w in zip("ABCDEFG", [5, 80, 7, 30, 34, 14, 22]):
+        ws.column_dimensions[col].width = w
+    ws.freeze_panes = "A4"
+    wb.save(OUT / "screening_check.xlsx")
+    print("screening check workbook:", len(key), "records")
+
+
+def checkstats():
+    """Agreement between the returned screening check and the AI-assisted decisions."""
+    import openpyxl
+    from sklearn.metrics import cohen_kappa_score
+    key = pd.read_csv(OUT / "screening_check_answer_key.csv")
+    ws = openpyxl.load_workbook(OUT / "screening_check_returned.xlsx", data_only=True)["Screening"]
+    got = {r[0]: (r[5] or "").strip().lower() for r in ws.iter_rows(min_row=4, values_only=True) if r[0]}
+    key["human"] = key["item"].map(got)
+    k = key[key["human"].isin(["include", "exclude"])]
+    out = {"n": int(len(k)), "agreement": float((k["human"] == k["decision"]).mean()),
+           "kappa": float(cohen_kappa_score(k["human"], k["decision"]))}
+    json.dump(out, open(OUT / "screening_check_agreement.json", "w"), indent=2)
+    print(out)
 
 
 if __name__ == "__main__":
-    {"fetch": fetch, "rules": rules, "prisma": prisma}[MODE]()
+    {"fetch": fetch, "rules": rules, "studies": studies, "prisma": prisma, "checkbook": checkbook,
+     "checkstats": checkstats}[MODE]()

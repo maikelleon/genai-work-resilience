@@ -1,0 +1,438 @@
+id,decision,reason,note
+W4361018726,exclude,E7,ChatGPT performance on licensing exam questions
+W4366425800,include,,
+W4376454480,exclude,E6,perceptions survey only
+W4377943415,exclude,E4,opportunities and challenges discussion
+W4380715494,include,,crowd workers use of LLMs
+W4382175359,exclude,E4,reports ChatGPT replies on job loss
+W4384341179,include,,ambiguous; check design
+W4385707183,include,,
+W4386070983,include,,
+W4386503124,include,,may be discussion; check design
+W4387318908,exclude,E4,Addleton review-format article
+W4387774216,include,,
+W4387984660,include,,workers' experiences imply use
+W4388194978,include,,usage among office workers
+W4388684514,exclude,E5,LLM distillation for HR tasks
+W4389306429,exclude,E4,speculative essay
+W4389523857,exclude,E2,annotation work allocation method
+W4389983512,exclude,E2,chart QA prompting method
+W4390203863,exclude,E3,nursing students
+W4390493568,exclude,E5,LLM tools for employment practices
+W4390606984,exclude,E3,education conference paper on paper writing
+W4390832325,include,,seller productivity case study
+W4391150156,exclude,E4,Addleton review-format article
+W4391345688,exclude,E4,speculative analysis
+W4391801188,exclude,E2,membership inference attacks
+W4392394605,exclude,E7,licensing exam performance
+W4392640198,exclude,E3,students
+W4393036124,exclude,E5,job-matching chatbots
+W4393234096,include,,
+W4393368345,exclude,E2,LLMs in research data work
+W4393858006,exclude,E8,GenAI only a moderator; outcome is cybersecurity behavior
+W4394063609,include,,usability and adoption among healthcare workers
+W4394839018,exclude,E2,thematic analysis method
+W4396535895,include,,
+W4396653599,exclude,E3,secondary school students
+W4396827132,include,,use plus perceived productivity
+W4396833649,exclude,E2,clinical note system design
+W4398165034,include,,freelance content writers
+W4399210121,exclude,E2,prompting for document classification
+W4399388885,include,,corporate copywriting case study
+W4399578051,exclude,E4,how-to piece
+W4399765025,include,,
+W4399913499,exclude,E4,speculative position paper
+W4400104454,exclude,E5,LLM occupational representation method
+W4400363994,exclude,E4,opportunities and challenges discussion
+W4400508375,exclude,E3,instructional design in education venue
+W4400862659,include,,ambiguous; may test model outputs only
+W4400964656,exclude,E2,artwork creation report; work means artwork
+W4401132252,exclude,E2,bias in AI-written research papers; no work outcome
+W4401285628,include,,faculty workload as teachers' work
+W4401312700,exclude,E3,engineering students
+W4401489232,exclude,E3,students
+W4401754068,exclude,E3,worker learning tool; learning outcome
+W4401957861,include,,ambiguous; may evaluate outputs only
+W4402174908,include,,ambiguous; check design
+W4402366265,include,,
+W4402758071,include,,
+W4402928839,exclude,E3,higher education student work
+W4403021493,exclude,E3,graduate students
+W4403160079,include,,
+W4403423340,include,,game developers; design study; check design
+W4403526673,exclude,E4,how-to book chapter
+W4403667078,exclude,E2,legal case summarization method
+W4403729996,exclude,E2,therapy case report; no work outcome
+W4403884676,exclude,E6,occupational identity only
+W4403993707,exclude,E2,GDPR taskforce report; travail means working group
+W4404217197,include,,educators' work productivity
+W4404320853,include,,
+W4404405278,include,,
+W4404590772,exclude,E2,application demonstrations; no worker outcome
+W4404781557,exclude,E2,LLM safety mechanics
+W4404910512,exclude,E3,students
+W4404952388,exclude,E3,undergraduate assessment
+W4405112440,include,,
+W4405602165,exclude,E2,story point estimation method
+W4405686525,exclude,E2,LLM as prediction method
+W4405846570,include,,standardization engineers; check design
+W4405996538,include,,ambiguous; may be model benchmark
+W4406053127,exclude,E4,insights and research agendas
+W4406448525,exclude,E5,LLM feature extraction for talent data
+W4406798513,include,,
+W4407035102,include,,book chapter; check design
+W4407169443,include,,
+W4407208565,exclude,E5,resume de-identification for job classification
+W4407357709,exclude,E4,strategic approach piece
+W4407669470,exclude,E2,political content generation experiment
+W4407759089,include,,benchmark framed as freelance earnings; check C1
+W4407920009,exclude,E6,company perspectives only
+W4408080175,exclude,E3,students' earnings expectations
+W4408110100,exclude,E4,book chapter on displacement and ethics
+W4408281396,exclude,E2,music generation system
+W4408464427,include,,
+W4408652739,include,,
+W4408793542,exclude,E5,job vacancy extraction
+W4408854165,exclude,E5,occupation extraction tool
+W4408944068,exclude,E4,law practice essay
+W4409069825,include,,
+W4409182284,include,,
+W4409345350,exclude,E4,conversation with ChatGPT
+W4409502138,exclude,E5,interview question generation
+W4409721553,exclude,E5,job interview chatbot bias
+W4409742137,exclude,E3,pre-service teachers
+W4409763236,exclude,E2,XR application development
+W4409814895,exclude,E2,qualitative analysis method
+W4410011030,include,,
+W4410086960,exclude,E4,rapid review
+W4410129659,include,,ambiguous; likely overview
+W4410231965,exclude,E4,conceptual rethinking piece
+W4410323854,exclude,E4,framework
+W4410523141,exclude,E6,trust in remote work; GenAI as context
+W4410779824,exclude,E2,GPU feature extraction system
+W4410822547,include,,work efficiency in civil engineering
+W4410948485,exclude,E4,president's page editorial
+W4410987711,exclude,E3,education feedback tool
+W4411068020,exclude,E5,job description bias detection
+W4411120468,exclude,E2,model occupational bias
+W4411176980,exclude,E5,skill and occupation extraction tool
+W4411219823,include,,
+W4411283552,include,,
+W4411342824,exclude,E2,work order retrieval method
+W4411471116,exclude,E3,higher education ethics
+W4411542757,include,,
+W4411612605,exclude,E6,public sentiment only
+W4411783251,exclude,E2,job safety analysis system
+W4411876143,exclude,E2,image generation bias across occupations
+W4411968139,include,,work engagement trial; check outcome
+W4412044740,exclude,E3,student work evaluation
+W4412115801,exclude,E2,prompting for terminology
+W4412357343,exclude,E3,classroom
+W4412405798,include,,
+W4412483562,include,,ambiguous; likely overview
+W4412559973,include,,
+W4412626037,exclude,E4,book review
+W4412692319,exclude,E3,pedagogy
+W4412765563,include,,school leaders' work use
+W4412873507,exclude,E5,job search platform
+W4412933822,exclude,E2,image generation gender bias
+W4413005142,include,,
+W4413068741,include,,
+W4413177808,exclude,E2,job safety report generation
+W4413275800,exclude,E2,conversation synchrony analysis
+W4413386061,exclude,E3,engineering courses
+W4413390200,exclude,E3,learning review systems
+W4413449174,include,,
+W4413703571,exclude,E3,higher education
+W4413822886,exclude,E5,training management portal
+W4413939178,exclude,E7,legal analysis accuracy
+W4414105042,include,,ambiguous; may be conceptual
+W4414262269,exclude,E3,student work detection review
+W4414424370,include,,HR managers using ChatGPT
+W4414581155,exclude,E2,model social norm bias
+W4414697270,include,,
+W4414811327,include,,
+W4414852923,exclude,E5,occupation coding tool
+W4414964927,exclude,E2,systematic review search tool
+W4415022193,include,,book chapter; check design
+W4415115359,exclude,E3,OT students
+W4415156928,exclude,E6,therapists' views on potential
+W4415238079,exclude,E5,job recommendation
+W4415274490,include,,freelance hiring bias; check design
+W4415312076,include,,
+W4415371944,include,,university workforce productivity
+W4415445057,exclude,E5,job-seeking support tool misalignment
+W4415602515,exclude,E3,grading student work
+W4415780609,include,,
+W4415945028,include,,
+W4416013061,include,,academics' usage
+W4416036585,exclude,E2,agent sandbox
+W4416130606,exclude,E4,taxonomy
+W4416185668,exclude,E2,job shop scheduling
+W4416368583,exclude,E2,LLM method for injury claims
+W4416403453,exclude,E2,system design
+W4416567604,exclude,E4,framework
+W4416739170,exclude,E7,clinical extraction accuracy
+W4416847073,exclude,E3,workforce reskilling in education venue
+W4417001452,include,,
+W4417053124,exclude,E2,image generation bias
+W4417132713,exclude,E2,model bias mitigation
+W4417213750,include,,AI broadly; LLMs as method; check focus
+W4417314346,include,,
+W4417454775,exclude,E5,resume-job matching
+W7103903684,exclude,E3,students
+W7105689388,exclude,E4,theory integration
+W7106326041,exclude,E2,job shop scheduling
+W7106847079,include,,
+W7108980034,include,,students and faculty; check faculty outcome
+W7111484342,exclude,E2,LLM as prediction method
+W7112239469,exclude,E4,speech
+W7112998851,include,,
+W7114904966,exclude,E3,course
+W7115580630,include,,
+W7116842932,include,,
+W7117161394,include,,ambiguous; check design
+W7117367576,exclude,E4,bibliometric and conceptual analysis
+W7117599018,exclude,E5,job recommendation
+W7117979450,exclude,E2,LLM app testing
+W7118132907,exclude,E4,framework
+W7118809834,include,,
+W7119500985,exclude,E4,perspective on workforce equity
+W7122852497,include,,
+W7123658560,exclude,E7,legal subsumption accuracy
+W7124240871,include,,
+W7124446601,include,,ChatGPT as moderator of firm TFP
+W7125092013,include,,
+W7125390417,exclude,E2,quantization training
+W7125506603,include,,
+W7125582168,exclude,E5,competency graph from job postings
+W7125672850,include,,
+W7125890920,include,,
+W7125947003,include,,
+W7126037005,exclude,E5,job market analysis agent tool
+W7126214365,exclude,E3,STEM students
+W7126463655,exclude,E7,clinical scenario model evaluation
+W7127133016,include,,ambiguous; likely overview
+W7127580012,include,,scholars' research productivity
+W7128041793,include,,
+W7128393658,include,,
+W7128523287,include,,
+W7129086711,include,,
+W7130371407,exclude,E2,prediction method
+W7130946984,exclude,E5,GenAI candidate evaluation
+W7131283740,exclude,E6,perception and acceptance only
+W7131618214,exclude,E5,career coach tool
+W7131783764,exclude,E4,foundations and implications review
+W7132202005,exclude,E5,occupation coding tool
+W7133211127,exclude,E2,worker-supervisor LLM agents
+W7133482002,include,,book chapter; check design
+W7133923899,exclude,E2,work ticket accuracy method
+W7134211462,exclude,E4,commentary
+W7134278915,exclude,E2,model gender bias
+W7134967731,exclude,E4,polemical essay
+W7135088849,exclude,E2,training on social media data
+W7135223712,exclude,E2,LLM agents simulate labor market
+W7136144675,exclude,E5,resume-job scoring
+W7138841827,include,,ambiguous; likely overview
+W7138933292,exclude,E4,systematic review
+W7139931893,exclude,E2,work instruction system
+W7140056727,exclude,E5,career recommendation
+W7140172005,exclude,E2,image generation stereotypes
+W7140300078,include,,book chapter on upskilling; check design
+W7141629777,include,,
+W7143339189,include,,school leaders' GenAI integration
+W7144314322,exclude,E2,essay corpus comparison
+W7146979093,exclude,E2,learning how LLMs function
+W7147321896,exclude,E2,annotation method
+W7148629188,include,,
+W7150806042,exclude,E5,resume optimization
+W7151441576,exclude,E2,CSI prediction
+W7151854062,exclude,E2,agent benchmark
+W7153021077,exclude,E2,work tracking interface
+W7153558331,exclude,E5,job recommendation
+W7153886631,exclude,E6,perceptions only
+W7154103620,exclude,E2,delivery agents
+W7154243255,include,,
+W7154324117,include,,
+W7154638947,include,,
+W7154824061,exclude,E2,RAG financial advisory
+W7154897052,exclude,E5,resume generation
+W7154994702,include,,
+W7155422337,include,,artists' labour markets; check design
+W7155673295,exclude,E3,special education youths
+W7156040631,include,,
+W7158932703,exclude,E4,review
+W7159896823,include,,
+W7160159314,include,,
+W7160277997,include,,
+W7160419386,include,,
+W7160554447,include,,CGE simulation; check design
+W7160778862,include,,may be conceptual
+W7160865191,include,,
+W7160954190,exclude,E3,teen skill taxonomy; also non-empirical
+W7161111143,include,,
+W7161165958,exclude,E4,possibilities discussion
+W7161377002,exclude,E4,critical review
+W7161498619,include,,
+W7161684770,include,,ambiguous; may be position paper
+W7161852120,include,,
+W7162099138,exclude,E5,resume matching platform
+W7162226869,include,,
+W7162305506,exclude,E2,job safety analysis agents
+W7162570002,include,,
+W7162714889,include,,
+W7162872005,exclude,E3,vocational course
+W7163054887,exclude,E3,nursing students
+W7163204780,exclude,E5,LLM extraction from postings
+W7163368653,exclude,E2,LLM agent matching
+W7163545718,include,,educators' ChatGPT usage
+W7163611439,include,,scale development; check use measure
+W7163710810,include,,graduate employment; check design
+W7163827449,exclude,E2,product benchmark
+W7163928828,include,,graduate employment; may be conceptual
+W7164157359,exclude,E5,work log monitoring tool
+W7164323833,exclude,E4,policy proposal
+W7164516167,exclude,E2,model cultural bias
+W7164706203,include,,
+W7164810108,exclude,E5,LLM skill alignment method
+W7164986752,exclude,E6,perceptions only
+W7165131863,exclude,E5,interview scoring
+W7165466478,exclude,E3,higher education students
+W7165568394,exclude,E2,compute job forecasting
+W7165752043,exclude,E2,smart-home policy decisions
+W7165807435,exclude,E3,school students
+W7166088356,include,,academics' work practice
+W7166229471,include,,
+W7166503899,exclude,E5,job fraud detection
+W7166559851,include,,
+W7166692775,include,,
+W7166828437,exclude,E3,students
+W7166893492,include,,Big Four applications; check design
+W7167339362,include,,
+W7167480657,include,,
+W7167670252,exclude,E4,practical framework
+W7167717960,include,,
+W7167789132,include,,
+W7167802900,include,,book chapter; check design
+W7167825992,include,,book chapter; check design
+W7168015917,include,,
+W7168122643,exclude,E5,career path prediction
+W7168158196,include,,book chapter; check design
+W7168288426,include,,
+W7168793512,include,,
+W7169593097,exclude,E2,model calibration
+W7169675894,include,,
+W7169838218,include,,
+W7170074367,include,,
+W7171162051,exclude,E4,framework
+W7171300574,exclude,E5,HR operations system
+W7171455712,exclude,E6,attitudes only
+W7171575286,exclude,E2,how LLMs function
+W7171643112,include,,
+W7171677872,exclude,E4,systematic review
+W7171708252,include,,
+W7171790314,include,,
+W7171872689,exclude,E4,conceptual integration
+W7172103130,exclude,E5,labour market intelligence tool
+W7172214840,exclude,E3,academic outcomes
+W7172302378,exclude,E2,hallucination evaluation
+W7172495072,exclude,E2,job shop scheduling
+W7172520570,exclude,E2,system requirements and adoption strategy
+W7201852244,exclude,E3,schools
+W7201979705,exclude,E4,legal essay
+W7202097780,exclude,E2,model capabilities
+W7202169714,exclude,E5,job notice fairness
+W7202197021,exclude,E2,LLM agents in games
+W7202330978,exclude,E2,model personality
+W7203441149,exclude,E3,engineering education
+W7203537890,include,,displacement; may be legal essay
+W7203623473,exclude,E5,job matching
+W7203720028,exclude,E2,compute job scheduling
+W7203819992,exclude,E2,philosophy of LLM creativity
+W7203892051,include,,employer data; check design
+W7203951365,exclude,E3,student work
+W7204072914,exclude,E2,safety decision support
+W7204188904,include,,social workers; design study; check design
+W7204271015,exclude,E2,scheduling model
+W7204536214,exclude,E4,literature review
+W7204808601,exclude,E3,job-hunting students system
+W7204865854,include,,
+W7204934130,exclude,E2,model behavior
+W7205797199,exclude,E4,essay
+W7207697989,exclude,E4,survey and framework
+W7208096698,include,,
+W7208751805,include,,job candidates' use
+W7208781049,include,,
+W7211878969,exclude,E2,LLM behavioral simulation
+W7211943773,include,,
+W7211995754,include,,
+W7212071369,include,,
+W7212140331,exclude,E5,interview training tool
+W7212221240,exclude,E3,TVET curriculum
+W7212290242,exclude,E5,upskilling recommendation
+W7212421408,exclude,E2,prompt injection
+W7212748201,exclude,E2,fandom; no labor outcome
+W7213222861,include,,
+W7213308902,exclude,E5,employment assistance platform
+W7213432754,include,,
+W7213498947,exclude,E5,job matching assistant
+W7213596099,exclude,E2,LLM memory system case
+W7213761295,exclude,E4,design science framework
+W7213954086,exclude,E7,translation output comparison
+W7214013307,include,,
+W7214126514,exclude,E2,math proof; occupation time is probability term
+W7214227335,include,,
+W7214464922,exclude,E4,framework
+W7214571042,include,,
+W7214679474,include,,
+W7214723513,exclude,E3,social work students
+W7214795574,include,,
+W7214908180,exclude,E5,candidate-job matching
+W7214934116,include,,
+W7215041518,include,,
+W7215069544,exclude,E2,LLM team selection
+W7215137335,exclude,E3,secondary school students
+W7215855118,include,,
+W7216351555,include,,
+W7216645778,include,,faculty productivity
+W7217613279,exclude,E3,students
+W7217774622,exclude,E3,training program
+W7217903460,exclude,E7,translation tool comparison
+W7218262960,exclude,E8,qualitative study; design not quantitative
+W7219758629,exclude,E8,qualitative study; design not quantitative
+W7220089978,include,,
+W7220369590,exclude,E2,safety compliance application
+W7220460541,exclude,E2,LLM strategist-worker method
+W7220682438,exclude,E4,systematic review
+W7220857460,include,,
+W7221041238,include,,
+W7221141967,exclude,E4,framework
+W7221192248,exclude,E4,bibliometric analysis
+W7221337395,exclude,E3,students
+W7221409507,exclude,E4,job search how-to
+W7221530114,exclude,E4,review and framework
+W7221629881,include,,
+W7221767390,exclude,E5,recruitment plug-in
+W7222098789,include,,
+W7222487833,exclude,E2,LLM comparison for academic tasks
+W7222834314,include,,
+W7222926333,include,,
+W7222973562,exclude,E6,perspectives only
+W7222998308,exclude,E3,students
+W7223112018,exclude,E2,agent worker routing
+W7223133433,include,,
+W7223206068,exclude,E4,conceptual essay
+W7223241536,exclude,E4,meta-analysis review
+W7223405123,exclude,E2,interface requirements
+W7223571263,exclude,E3,postgraduate researchers
+W7223707129,exclude,E2,occupational safety risk analysis
+W7224009510,exclude,E2,agent team evaluation
+W7224112738,include,,
+W7224610645,exclude,E5,job posting tool usability
+W7224791519,include,,
+W7225018889,include,,ambiguous; likely overview
+W7225095387,exclude,E3,instructional design framework
+W7225121889,exclude,E2,LLM pipeline report
+W7225152277,include,,
+W7225188844,include,,
+W7225222084,exclude,E4,reappraisal essay

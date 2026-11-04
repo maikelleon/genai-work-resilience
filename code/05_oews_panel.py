@@ -213,13 +213,13 @@ def main():
                          "legend.fontsize": 7.5, "xtick.labelsize": 7.5, "ytick.labelsize": 7.5})
     fig, ax = plt.subplots(figsize=(372 / 72.27, 2.7))
     styles = {"beta_human_z": ("Technical exposure", "#6250d6", "o", -0.12),
-              "aei_observed_z": ("Observed exposure (Claude usage)", "#e34948", "D", 0.0),
+              "aei_observed_z": ("Observed exposure, Claude", "#e34948", "D", 0.0),
               "R_index_z": ("Composite resilience index $R$", "#3d3c3a", "s", 0.12)}
     for m, (lab, col, mk, off) in styles.items():
         x = np.array(YEARS) + off
-        b = np.array([es[m][y][0] for y in YEARS])
-        lo = np.array([es[m][y][1] for y in YEARS])
-        hi = np.array([es[m][y][2] for y in YEARS])
+        b = np.array([es[m][y][0] for y in YEARS]) * 100  # log points
+        lo = np.array([es[m][y][1] for y in YEARS]) * 100
+        hi = np.array([es[m][y][2] for y in YEARS]) * 100
         ax.vlines(x, lo, hi, color=col, linewidth=0.9)
         ax.plot(x, b, mk, color=col, markersize=4, markeredgecolor="white", markeredgewidth=0.5,
                 label=lab, linestyle="none")
@@ -229,7 +229,7 @@ def main():
             color="#52514e", va="top")
     ax.set_xticks(YEARS)
     ax.set_xticklabels([f"May {y}" for y in YEARS])
-    ax.set_ylabel("Effect on log employment\nper 1 SD (ref. May 2022)")
+    ax.set_ylabel("Log points of employment per SD\n(relative to May 2022)")
     for s in ["top", "right"]:
         ax.spines[s].set_visible(False)
     ax.grid(axis="y", color="#e4e3df", linewidth=0.5)

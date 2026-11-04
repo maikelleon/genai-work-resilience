@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this replication package, please cite the paper and the package."
-title: "Replication package for: Which Work Resists Generative AI? Estimating Task-Based Resilience from Exposure, Usage, and Employment Data"
+title: "Replication package for: Which Work Resists Generative AI? Estimating Task-Based Resilience from Exposure and Usage"
 type: software
 authors:
   - family-names: Leon

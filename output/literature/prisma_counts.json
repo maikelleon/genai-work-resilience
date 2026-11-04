@@ -1,0 +1,43 @@
+{
+  "identified_openalex": 2706,
+  "excluded_by_rules": {
+    "R1 document type": 361,
+    "R3 duplicate title": 123,
+    "R2 not English": 36
+  },
+  "title_screened": 2186,
+  "title_excluded": 1313,
+  "title_exclusion_reasons": {
+    "E2": 488,
+    "E3": 289,
+    "E4": 232,
+    "E5": 189,
+    "E6": 57,
+    "E7": 39,
+    "E8": 18,
+    "E1": 1
+  },
+  "abstract_screened": 873,
+  "abstract_excluded": 631,
+  "abstract_exclusion_reasons": {
+    "E9": 189,
+    "E4": 154,
+    "E8": 89,
+    "E6": 86,
+    "E3": 50,
+    "E2": 40,
+    "E7": 11,
+    "E1": 10,
+    "E5": 2
+  },
+  "records_included": 242,
+  "studies_from_search": 233,
+  "studies_from_other_sources": 5,
+  "studies_included": 238,
+  "studies_by_category": {
+    "C1": 34,
+    "C2": 101,
+    "C3": 61,
+    "C4": 66
+  }
+}
