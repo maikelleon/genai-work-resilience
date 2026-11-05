@@ -72,7 +72,7 @@ The search ran on 4 November 2026 through the OpenAlex API. The retrieved record
 
 ## Use of AI
 
-The activity coding, the screening of search records, and the code in this repository were produced with the assistance of an AI model (Claude, Anthropic). The coding was validated against two independent human coders (`output/validation/`). Sections 2.1 and 4.4 of the paper describe this use in full.
+The activity coding, the screening of search records, and the code in this repository were produced with the assistance of an AI model (Claude, Anthropic). The coding was validated against two independent human coders (`output/validation/`). The paper describes this use in full.
 
 ## License
 
