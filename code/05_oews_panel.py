@@ -195,8 +195,18 @@ def main():
             if y != 2022:
                 long[f"{m}_{y}"] = long[m] * (long["year"] == y)
                 terms.append(f"{m}_{y}")
-        ll = long.dropna(subset=[m, "lemp"])
-        r = smf.wls("lemp ~ " + " + ".join(terms) + " + C(unit) + C(year)", data=ll,
+        ll = long.dropna(subset=[m, "lemp"]).copy()
+        # Unit fixed effects are absorbed by within-unit demeaning (weights are constant within
+        # units, so the coefficients are unchanged). The fixed effects are nested within the
+        # minor-group clusters and are therefore not counted in the finite-sample correction of the
+        # clustered standard errors, which then agree with the long differences.
+        yd = []
+        for y in YEARS[1:]:
+            ll[f"yr{y}"] = (ll["year"] == y).astype(float)
+            yd.append(f"yr{y}")
+        for c in ["lemp"] + terms + yd:
+            ll[c] = ll[c] - ll.groupby("unit")[c].transform("mean")
+        r = smf.wls("lemp ~ " + " + ".join(terms + yd), data=ll,
                     weights=ll["w22"]).fit(cov_type="cluster",
                                                cov_kwds={"groups": pd.factorize(ll["minor"])[0]})
         es[m] = {y: (0.0, 0.0, 0.0) if y == 2022 else

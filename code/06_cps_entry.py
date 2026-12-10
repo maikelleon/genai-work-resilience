@@ -140,7 +140,16 @@ def main():
             if y != 2022:
                 p[f"x{y}"] = p[v] * (p["year"] == y)
                 terms.append(f"x{y}")
-        r = smf.wls("young ~ " + " + ".join(terms) + " + C(title) + C(year)", data=p,
+        # Occupation fixed effects are absorbed by within-occupation demeaning (weights are constant
+        # within occupations, so the coefficients are unchanged). The fixed effects are nested within
+        # the occupation clusters and are not counted in the finite-sample correction.
+        yd = []
+        for y in range(2021, 2026):
+            p[f"yr{y}"] = (p["year"] == y).astype(float)
+            yd.append(f"yr{y}")
+        for c in ["young"] + terms + yd:
+            p[c] = p[c] - p.groupby("title")[c].transform("mean")
+        r = smf.wls("young ~ " + " + ".join(terms + yd), data=p,
                     weights=p["emp22k"]).fit(cov_type="cluster",
                                              cov_kwds={"groups": pd.factorize(p["title"])[0]})
         es[v] = {y: (0.0, 0.0, 0.0) if y == 2022 else (r.params[f"x{y}"], *r.conf_int().loc[f"x{y}"])
