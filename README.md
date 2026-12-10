@@ -7,10 +7,10 @@ Data and code for the paper *Which Work Resists Generative AI? Estimating Task-B
 1. Codes the 332 O\*NET intermediate work activities (IWAs) into five dimensions: physical embodiment (P), high-stakes judgment (J), social and emotional context (S), novel creativity (C), and routine information work (R).
 2. Draws a blind stratified sample of 60 activities for two human coders, computes agreement, and applies the two-of-three majority code where the coders jointly depart from the first pass. The resulting majority-adjudicated coding is the primary coding; the first-pass coding is a robustness check.
 3. Builds dimension shares for 785 detailed 2018 SOC occupations and merges ten exposure and AI-use outcomes, wages, Job Zones, teleworkability, and O\*NET 31.0 descriptor indices.
-4. Estimates the resilience weights of R = w_P P + w_S S + w_C C + w_J J, tests equal weights, and compares out-of-sample fit with a single nonroutine share.
-5. Links OEWS May 2019 to May 2025 into an occupation panel and estimates long differences and event studies of employment and wages; uses CPS Table 11b for the share of workers aged 20 to 24.
+4. Estimates the resilience weights of R = w_P P + w_S S + w_C C + w_J J, tests equal weights, adjusts the tests of each weight for multiple testing (Holm), tests the ordering of the weights with contrasts, propagates the coders' reading of analytical activities to the activities outside the validation sample, and compares out-of-sample fit with a single nonroutine share using random and SOC-minor-group folds with a cluster bootstrap.
+5. Links OEWS May 2019 to May 2025 into an occupation panel and estimates long differences, a reconciliation and timing tests of the employment estimates, and event studies of employment and wages; uses CPS Table 11b for the share of workers aged 20 to 24 and decomposes its change. In both event studies, the fixed effects are nested within the clusters and are absorbed before clustering, so they are not counted in the finite-sample correction of the clustered standard errors.
 6. Documents the literature search (OpenAlex): the retrieved records, the screening rules and decisions, the merged list of included studies, the screening counts, and the flow figure.
-7. Writes the rows of the paper's estimate tables directly from the result files.
+7. Writes the rows of every estimate table (`output/tables/table_rows.tex`) and the PGFPlots and TikZ code of every figure (`output/figures/tex/`) directly from the result files, so that no number in a table or figure is typed by hand.
 
 ## How to run
 
@@ -19,7 +19,7 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-`run_all.py` runs the steps in this order: 00 (fetch, unzip, and verify inputs), 01, 07, 08, 02, 03, 04, 05, 06, 09, 10. A full run takes about one minute on a laptop. Step 00 downloads three small files from GitHub (see below); everything else is in `data_raw/`. Every input is checked against the SHA-256 hashes in `DATA_MANIFEST.tsv`.
+`run_all.py` runs the steps in this order: 00 (fetch, unzip, and verify inputs), 01, 07, 08, 02, 03, 04, 05, 06, 09, 11, 10, 12. A full run takes about two minutes on a laptop; the bootstrap and propagation draws use fixed seeds. Step 00 downloads three small files from GitHub (see below); everything else is in `data_raw/`. Every input is checked against the SHA-256 hashes in `DATA_MANIFEST.tsv`.
 
 ## Layout
 
@@ -30,7 +30,7 @@ python run_all.py
 | `docs/` | Literature search and screening protocol (`search_protocol.md`), studies added from other sources, merged versions of studies, and the commits of the GitHub data sources |
 | `output/intermediate/` | Activity coding (first pass and final), occupation file, OEWS panel |
 | `output/tables/` | Weights for every outcome and specification, cross-validation, validation agreement, panel and CPS results |
-| `output/figures/` | The six figures (PDF for the paper, PNG for viewing) |
+| `output/figures/` | The six figures as PDF and PNG for viewing, and in `tex/` the PGFPlots and TikZ code that the paper compiles |
 | `output/validation/` | Blank coding workbooks, answer key, and the two coders' returned codes |
 | `output/literature/` | Retrieved records, screening decisions with reasons, included studies, screening counts, and the blind screening check with its answer key |
 
@@ -38,18 +38,17 @@ python run_all.py
 
 | Paper | File |
 | --- | --- |
-| Figure 1, search and screening flow | `output/figures/fig_prisma.pdf` (step 09) |
-| Figure 2, resilience weights | `output/figures/fig_weights.pdf` (step 04, from `tables/weights_all_specs.csv`) |
-| Figure 3, exposure by occupational group | `output/figures/fig_exposure_by_group.pdf` (step 04) |
-| Figure 4, AI use by dimension | `output/figures/fig_activity_usage.pdf` (step 04) |
-| Figure 5, employment event study | `output/figures/fig_event_study.pdf` (step 05) |
-| Figure 6, workers aged 20 to 24 | `output/figures/fig_entry_level.pdf` (step 06) |
+| Figures 1 to 6, as compiled in the paper | `output/figures/tex/fig_prisma.tex`, `fig_weights.tex`, `fig_exposure_by_group.tex`, `fig_activity_usage.tex`, `fig_event_study.tex`, `fig_entry_level.tex`, with `figure_style.tex` (step 12, from the result files of steps 04 to 11) |
+| Figures 1 to 6, quick-look versions | `output/figures/*.pdf` and `*.png` (steps 04, 05, 06, 09) |
 | Weights, equality tests, robustness | `output/tables/weights_all_specs.csv`, `cv_results.json`, `descriptor_model.csv` (step 03) |
 | Coder agreement | `output/tables/validation_agreement.json` (step 08) |
 | Employment and wage regressions | `output/tables/oews_results.json` (step 05) |
 | Entry-level regressions | `output/tables/cps_entry_results.json` (step 06) |
 | Literature screening counts and included studies | `output/literature/prisma_counts.json`, `included_studies.csv` (step 09) |
-| Tables 3 and 4 | `output/tables/tab_robustness.tex`, `tab_employment.tex` (step 10) |
+| Holm-adjusted tests, contrasts (Table 6), full estimates (Table B1), propagation (Table B2), cross-validation (Table B3), common sample, robot exposure of physical work, coverage of the automation share | `output/tables/revision_results.json` (step 11) |
+| Reconciliation and timing of the employment estimates (Table 9) | `output/tables/oews_results.json`, key `timing` (step 05) |
+| Age-composition decomposition (Table 10) | `output/tables/cps_entry_results.json`, key `decomposition` (step 06) |
+| Rows of every estimate table | `output/tables/table_rows.tex` (step 10) |
 
 ## Data sources
 

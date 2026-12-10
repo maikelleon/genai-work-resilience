@@ -21,7 +21,9 @@ STEPS = [
     ("09_literature_search.py", ["rules"]),                   # literature search screening rules
     ("09_literature_search.py", ["studies"]),                 # merge versions, add other sources
     ("09_literature_search.py", ["prisma"]),                  # screening counts and flow figure
-    ("10_paper_tables.py", []),                               # LaTeX rows for Tables 3 and 4
+    ("11_revision_analyses.py", []),                          # Holm tests, contrasts, propagation, grouped CV
+    ("10_paper_tables.py", []),                               # LaTeX rows for every estimate table
+    ("12_paper_figures.py", []),                              # PGFPlots and TikZ code for every figure
 ]
 
 

@@ -119,7 +119,9 @@ def build_panel(occ):
 
 def r_index(occ):
     """Composite index with weights calibrated ex ante on technical exposure."""
-    d = occ.dropna(subset=["beta_human", "log_wage2021", "job_zone"]).copy()
+    # calibrated on all occupations with the human rating, standardized over the same
+    # occupations, as in the no-controls row of the robustness table
+    d = occ.dropna(subset=["beta_human"]).copy()
     for k in "PSCJ":
         d["x" + k] = d[k]
     d["y"] = (d["beta_human"] - d["beta_human"].mean()) / d["beta_human"].std()
@@ -180,6 +182,46 @@ def main():
         run(f"dpre ~ {m} + lwage22_z + job_zone_z + telework_z", f"emp_{m}_placebo_pre")
     run("dwage_post ~ xP + xS + xC + xJ + dwage_pre + lwage22_z + job_zone_z + telework_z", "wage_shares")
     run("dwage_post ~ beta_human_z + dwage_pre + lwage22_z + job_zone_z + telework_z", "wage_beta")
+
+    # Reconciliation and timing of the employment estimates (Table 9)
+    def wfit(formula, data):
+        return smf.wls(formula, data=data, weights=data["emp2022"]).fit(
+            cov_type="cluster", cov_kwds={"groups": pd.factorize(data["minor"])[0]})
+
+    def bse(r, v):
+        return {"b": float(r.params[v]), "se": float(r.bse[v]), "p": float(r.pvalues[v])}
+
+    controls = ["lwage22_z", "job_zone_z", "telework_z"]
+    timing = {}
+    for v in ["aei_observed_z", "copilot_applic_z", "beta_human_z", "R_index_z"]:
+        t = {}
+        es_s = d.dropna(subset=[v, "dpost"])
+        ld_s = d.dropna(subset=[v, "dpost", "dpre"] + controls)
+        t["n_event_sample"], t["n_long_sample"] = int(len(es_s)), int(len(ld_s))
+        t["event_sample_nocontrols"] = bse(wfit(f"dpost ~ {v}", es_s), v)
+        t["long_sample_nocontrols"] = bse(wfit(f"dpost ~ {v}", ld_s), v)
+        t["long_sample_controls"] = bse(wfit(f"dpost ~ {v} + " + " + ".join(controls), ld_s), v)
+        t["long_sample_full"] = bse(wfit(f"dpost ~ {v} + dpre + " + " + ".join(controls), ld_s), v)
+        for name, ypre, ypost in [("pooled", "dpre", "dpost"), ("annual", "dpre_short", None)]:
+            a = ld_s.dropna(subset=[ypre]).copy()
+            pre = a.assign(y=a[ypre], post=0.0)
+            post = a.assign(y=a["dpost"] / (3.0 if ypost is None else 1.0), post=1.0)
+            st = pd.concat([pre, post], ignore_index=True)
+            st["m"] = st[v]
+            st["m_post"] = st[v] * st["post"]
+            for c in controls:
+                st[c + "_post"] = st[c] * st["post"]
+            r = wfit("y ~ post + m + m_post + " + " + ".join(controls + [c + "_post" for c in controls]), st)
+            cv_ = r.cov_params()
+            t[name] = {"pre": {"b": float(r.params["m"]), "se": float(r.bse["m"])},
+                       "post": {"b": float(r.params["m"] + r.params["m_post"]),
+                                "se": float(np.sqrt(cv_.loc["m", "m"] + cv_.loc["m_post", "m_post"]
+                                                    + 2 * cv_.loc["m", "m_post"]))},
+                       "diff": bse(r, "m_post")}
+        t["single_code_full"] = bse(wfit(f"dpost ~ {v} + dpre + " + " + ".join(controls),
+                                         ld_s[ld_s["n_soc"] == 1]), v)
+        timing[v] = t
+    out["timing"] = timing
 
     # event study
     d = d.assign(w22=d["emp2022"])  # weight column must differ from the melted value columns

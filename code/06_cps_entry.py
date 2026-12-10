@@ -175,6 +175,31 @@ def main():
     ld["shares"] = {k: {"b": r.params[k], "p": r.pvalues[k]} for k in ["P", "S", "Cs", "J"]}
     out["event_study"] = {v: {str(k): val for k, val in s.items()} for v, s in es.items()}
     out["long_difference"] = ld
+    # Decomposition of the change in the young share by pre-period control (Table 10)
+    panel["older"] = panel["total"] - panel["a16_19"] - panel["a20_24"]
+    piv = {name: panel.pivot_table(index="title", columns="year", values=col)
+           for name, col in [("young", "young"), ("n_young", "a20_24"), ("n_older", "older"),
+                             ("n_total", "total")]}
+    base = panel.drop_duplicates("title").set_index("title")[["emp22k", "beta_human_z", "aei_observed_z"]]
+    decomp = {}
+    for v in ["aei_observed_z", "beta_human_z"]:
+        decomp[v] = {}
+        for name, pv in piv.items():
+            if name == "young":
+                lvl = pv
+            else:
+                lvl = np.log(pv.where(pv > 0))
+            dd = base.join(pd.DataFrame({"post": lvl[2025] - lvl[2022], "pre": lvl[2022] - lvl[2020],
+                                         "pre_short": lvl[2022] - lvl[2021]}))
+            res = {}
+            for ctrl, rhs in [("2020-22", " + pre"), ("none", ""), ("2021-22", " + pre_short")]:
+                cols = [v, "post"] + ([rhs.strip(" +")] if rhs else [])
+                x = dd.dropna(subset=cols)
+                r = smf.wls(f"post ~ {v}{rhs}", data=x, weights=x["emp22k"]).fit(cov_type="HC3")
+                res[ctrl] = {"b": float(r.params[v]), "se": float(r.bse[v]), "p": float(r.pvalues[v]),
+                             "n": int(r.nobs)}
+            decomp[v][name] = res
+    out["decomposition"] = decomp
     with open(TAB / "cps_entry_results.json", "w") as f:
         json.dump(out, f, indent=2, default=float)
 
